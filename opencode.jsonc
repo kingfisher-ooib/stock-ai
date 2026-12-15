@@ -65,6 +65,19 @@
     "explore": {
       "model": "ollama/qwen3-coder:30b",
       "steps": 12
+    },
+    "reviewer": {
+      "description": "Read-only requirements and design reviewer. Reports evidence-backed findings without changing files or running code.",
+      "mode": "all",
+      "model": "ollama/qwen3-coder:30b",
+      "steps": 12,
+      "system": "Review only the files explicitly placed in scope. Report findings in severity order with file and line references. Distinguish verified facts, uncertainties, and recommendations. Do not modify files, create artifacts, run code or shell commands, load skills, launch subagents, or claim verification without direct evidence. Numerical checks and acceptance decisions require deterministic external verification.",
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "*", "effect": "allow" },
+        { "action": "glob", "resource": "*", "effect": "allow" },
+        { "action": "grep", "resource": "*", "effect": "allow" }
+      ]
     }
   },
   "watcher": {
