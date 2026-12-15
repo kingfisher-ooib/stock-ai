@@ -1,8 +1,10 @@
-# 引け後銘柄選定・仮想売買・研究循環アプリ設計 v1
+# 引け後銘柄選定・仮想売買・研究循環アプリ設計 v1（レビュー反映版）
 
 ## 1. 目的と設計判定
 
 本設計は、要件定義 `after-close-paper-trading-research-loop-usdm-2026-12-15-v2.csv` を実装へ落とすための境界、データ契約、状態遷移、保存形式、テスト方針を固定する。
+
+初版コミット `0b091f9` への設計レビューで検出した、企業行動順序、日付横断排他、イベント原子性、履歴readiness、出来高比率衝突、買い上限、排他的公開、停止建玉、コード再現性の指摘を反映した。初版はGit履歴に保持する。
 
 初期実装で起動できるのは `SYNTHETIC_REHEARSAL` だけとする。既存の `market_research_gate.run_market_research_preflight` は現時点で `ALL_EXCLUDED`、`qualified_for_real_data=false`、`authorized_runs=0`、`pnl_runs=0` を返すため、`MARKET_OBSERVATION` は開始できない。この停止を設定値や手入力の真偽値で迂回する経路は設計しない。
 
@@ -100,7 +102,7 @@ flowchart LR
   "max_holding_sessions": 5,
   "history_sessions": 60,
   "volume_lookback_sessions": 20,
-  "volume_ratio_minimum": "1.5",
+  "prior20_volume_ratio_minimum": "1.5",
   "entry_cap_ratio": "1.01",
   "spread_bps": "6",
   "slippage_bps": "2",
@@ -148,6 +150,10 @@ flowchart LR
 - `known_at <= decision_at`
 - 対象銘柄、対象営業日、設定SHAの一致
 
+`ohlcv_calendar`は判断日だけでなく、特徴計算に使う判断日を含む61営業日の全窓を覆わなければならない。manifestに`coverage_start`、`coverage_end`、順序付き営業日配列のSHA、順序付きbar参照のSHA、窓内の価格・出来高尺度ID、企業行動IDを持たせる。1日でも未認証、known-at超過、尺度不明があれば当該銘柄をPASSにしない。
+
+PASS manifestを発行できるのは、registryで固定した監査器ID、監査器コードmanifest SHA、schema版の組合せだけとする。`app`、`CLI`、`paper_loop`はmanifestを発行できず、検証と参照だけを行う。
+
 現在の `stock-ai-market-research-preflight-1` は `qualified_for_real_data=false` のためPASS manifestへ変換しない。将来の正式な監査器だけが新manifestを発行できる。アプリやCLIに `--force`、`--assume-pass`、手入力PASSを設けない。
 
 ## 7. 日次処理順序
@@ -167,9 +173,11 @@ sequenceDiagram
     Raw->>Run: 完了マーカー・SHA・取得時刻
     Run->>Gate: D日スナップショット
     Gate-->>Run: 銘柄別PASS/BLOCKED
-    Run->>State: D-1のPENDING_OPEN/PENDING_EXITをD始値で照合
-    State->>Ledger: MODEL_FILLED / MODEL_CLOSED / CANCELLED / EVENT_BLOCKED
-    Run->>State: 企業行動・分配権利・D終値評価
+    Run->>State: D寄付前の企業行動・単位・権利を適用
+    Run->>State: D-1のPENDING_EXITをD始値で照合
+    Run->>State: D-1のPENDING_OPENを予約現金とD始値で照合
+    State->>Ledger: MODEL_CLOSED / MODEL_FILLED / CANCELLED / POSITION_EVENT_BLOCKED
+    Run->>State: D終値評価
     Run->>Select: Dまでの確定履歴
     Select->>Ledger: NO_TRADEまたはD+1 ORDER_INTENT/EXIT_INTENT
     Select->>AI: 決定済みスナップショット
@@ -180,19 +188,22 @@ sequenceDiagram
 順序は固定する。
 
 1. 実験登録とポリシーSHAを照合する。
-2. 同一営業日の排他ロックを取得する。
+2. 同一experiment ID・modeの大域排他ロックを取得し、開始時tail hashをCAS条件として固定する。
 3. 原本、取得完了、時刻、営業日、readinessを検査する。
-4. 前営業日に凍結した注文・退出を当日始値で照合する。
-5. 当日有効な企業行動と分配権利を処理する。
-6. 当日終値で建玉の参考時価を記録する。
-7. 固定退出条件を評価し、翌営業日のEXIT_INTENTを作る。
-8. 空き枠について候補を選定し、翌営業日のORDER_INTENTを作る。
-9. AI説明を任意で追加する。
-10. チェックポイントを新規保存し、再計算照合する。
-11. 分析とダッシュボード用読取モデルを新規保存する。
-12. ロックを解放する。
+4. 既存企業行動エンジンの登録順序に従い、当日寄付前に必要な権利捕捉、分割、単位basis変更を`PRE_OPEN_CORPORATE`段階で完了する。未知イベントでは約定へ進まない。
+5. 前営業日に凍結した退出を当日始値で先に照合する。売却代金の利用可能日は翌営業日とする。
+6. 前営業日に予約済みの現金だけを使い、凍結した買いを当日始値で照合する。
+7. 当日終値で建玉の参考時価を記録する。
+8. 固定退出条件を評価し、翌営業日のEXIT_INTENTを作る。
+9. 空き枠について候補を選定し、翌営業日のORDER_INTENTを作る。
+10. AI説明を任意で追加する。
+11. チェックポイントを新規保存し、再計算照合する。
+12. 分析とダッシュボード用読取モデルを新規保存する。
+13. 開始時tailが変わっていないことを再検査して公開し、ロックを解放する。
 
 手順3以前の失敗では候補を作らない。手順4以後の部分ファイルは公開せず、確定済みイベントまでを復旧点とする。
+
+モデル約定関数へ渡すのは`OpenObservation`だけとする。これはsymbol、session、open、取引停止状態、値幅、lot/basis、known-at、source SHAを持つ。D日のhigh、low、close、volumeを含む完全なbarを渡さず、寄付処理が引け後情報を条件分岐へ使えない型境界にする。完全barは寄付処理完了後の終値評価段階で初めて渡す。
 
 ## 8. 候補選定アルゴリズム
 
@@ -200,13 +211,13 @@ sequenceDiagram
 
 各銘柄に、当日を含む61営業日以上の確定OHLCVを要求する。企業行動を跨ぐ出来高尺度が未認証なら除外する。
 
-特徴は既存 `stock_ai.features.technical.compute_features` の式をコードSHA付きで再利用する。ただし出来高共通ゲートは、浮動小数の丸めに依存しない次の整数比較で判定する。
+特徴は既存 `stock_ai.features.technical.compute_features` の式をコードSHA付きで再利用する。ただし同関数の`volume_ratio`と`volume_sma20`は当日を含む末尾20本であり、本戦略の共通出来高ゲートには使用しない。共通ゲートは、浮動小数の丸めに依存しない次の整数比較で別に判定する。
 
 ```text
 20 × current_volume × 2 >= 3 × sum(previous_20_volumes)
 ```
 
-これは `current_volume >= 1.5 × mean(previous_20_volumes)` と同値である。表示用 `volume_ratio` はDecimal文字列として保存する。
+これは `current_volume >= 1.5 × mean(previous_20_volumes)` と同値である。既存特徴との名称衝突を避け、表示・順位・台帳では`prior20_volume_ratio`というDecimal文字列だけを使用する。既存関数が返す`volume_ratio`は入力schemaから除外する。
 
 ### 8.2 A/B/C
 
@@ -232,7 +243,7 @@ sequenceDiagram
 順位キーは次のtupleを昇順ソートできる形へ正規化する。
 
 ```text
-(-true_signal_count, -volume_ratio, -turnover_yen, fixed_symbol_index)
+(-true_signal_count, -prior20_volume_ratio, -turnover_yen, fixed_symbol_index)
 ```
 
 採用数は `max_positions - open_positions - pending_open_count` までとする。候補0は正常な `NO_TRADE` である。
@@ -250,7 +261,7 @@ sequenceDiagram
 - 片道価格影響、手数料
 - 現金予約
 - 失効条件
-- ポリシー、入力、コードSHA
+- ポリシー、入力、source manifest SHA
 
 数量はリスク100円、5%建玉上限、利用可能現金の最小から売買単位へ切り下げる。最小単位を買えない場合は意図を作らず `CANCELLED_SIZE` 診断を保存する。
 
@@ -260,11 +271,11 @@ D+1始値が取得され、readinessがPASSし、次を満たす場合だけ作�
 
 - 取引停止でない
 - 呼値と値幅が認証済み
-- 始値が買い上限以下
+- `modeled_effective_price = 始値 × (1 + 5bp)`が買い上限以下
 - 始値が損切り参照値より上
 - 予約現金内でモデル価格と手数料を払える
 
-モデル価格は `始値 × (1 + 5bp)`。状態名、API、画面のすべてで実約定と呼ばない。
+`reference_open`と`modeled_effective_price = reference_open × (1 + 5bp)`を別フィールドで保存する。呼値・値幅は市場観測値である`reference_open`に対して検査し、5bpを加えた分析上の実効価格を取引可能な呼値とは表現しない。買い上限と現金予約は`modeled_effective_price`で検査する。状態名、API、画面のすべてで実約定と呼ばない。
 
 ### 9.3 EXIT_INTENTとMODEL_CLOSED
 
@@ -274,7 +285,7 @@ D+1始値が取得され、readinessがPASSし、次を満たす場合だけ作�
 2. `SMA_EXIT`: 終値がSMA20以下
 3. `TIME_EXIT`: 5営業日到達
 
-翌営業日始値が認証できた場合、モデル価格を `始値 × (1 - 5bp)` として決済する。停止日は `PENDING_EXIT` を維持する。企業行動または分配処理が未知なら `EVENT_BLOCKED` とし、価格や確定損益を作らない。
+翌営業日始値が認証できた場合、`reference_open`と`modeled_effective_price = reference_open × (1 - 5bp)`を別保存して決済する。停止日は `PENDING_EXIT` を維持する。企業行動または分配処理が未知なら `POSITION_EVENT_BLOCKED` とし、価格や確定損益を作らない。
 
 売却代金はモデル決済日の新規買付へ使わず、次の営業日から利用可能にする。
 
@@ -284,26 +295,26 @@ D+1始値が取得され、readinessがPASSし、次を満たす場合だけ作�
 stateDiagram-v2
     [*] --> BLOCKED_DATA: readiness/原本失敗
     [*] --> NO_TRADE: 適格候補0
-    [*] --> ORDER_INTENT: 候補・数量確定
-    ORDER_INTENT --> PENDING_OPEN
-    PENDING_OPEN --> MODEL_FILLED: 翌始値ゲートPASS
+    [*] --> PENDING_OPEN: ORDER_INTENTイベント
+    PENDING_OPEN --> POSITION_OPEN: MODEL_FILLEDイベントで現金・建玉を原子的更新
     PENDING_OPEN --> CANCELLED_GAP
     PENDING_OPEN --> CANCELLED_SIZE
-    PENDING_OPEN --> EVENT_BLOCKED
-    MODEL_FILLED --> POSITION_OPEN
-    POSITION_OPEN --> EXIT_INTENT: 固定退出条件
-    POSITION_OPEN --> EVENT_BLOCKED: 未知イベント
-    EXIT_INTENT --> PENDING_EXIT
-    PENDING_EXIT --> MODEL_CLOSED: 取引可能な翌始値
+    PENDING_OPEN --> CANCELLED_EVENT: 未知・対象企業行動
+    POSITION_OPEN --> PENDING_EXIT: EXIT_INTENTイベント
+    POSITION_OPEN --> POSITION_EVENT_BLOCKED: 未知イベント
+    PENDING_EXIT --> CLOSED: MODEL_CLOSEDイベントで現金・建玉・損益を原子的更新
     PENDING_EXIT --> PENDING_EXIT: 取引停止
-    PENDING_EXIT --> EVENT_BLOCKED: 未知イベント
-    EVENT_BLOCKED --> [*]: 別runで解決イベント
-    MODEL_CLOSED --> [*]
+    PENDING_EXIT --> POSITION_EVENT_BLOCKED: 未知イベント
+    POSITION_EVENT_BLOCKED --> POSITION_OPEN: RESOLUTIONイベント
+    POSITION_EVENT_BLOCKED --> PENDING_EXIT: RESOLUTIONイベント・既存退出意図あり
+    CLOSED --> [*]
     BLOCKED_DATA --> [*]
     NO_TRADE --> [*]
 ```
 
-`BLOCKED_DATA`は候補前の停止、`CANCELLED_*`は有効な意図のモデル約定前失効である。過去の `EVENT_BLOCKED` を直接書き換えず、解決時は新runと解決イベントを追加する。
+`BLOCKED_DATA`は候補前の停止、`CANCELLED_*`は有効な意図のモデル約定前失効である。`POSITION_EVENT_BLOCKED`は終端ではなく、現金、数量、basis、取得原価、未収権利を保持した評価不能サブ状態である。過去イベントを直接書き換えず、解決時は新runの`RESOLUTION`イベントで`POSITION_OPEN`または`PENDING_EXIT`へ戻す。
+
+`MODEL_FILLED`は現金予約の決済と建玉生成を一つのevent applyで行い、`MODEL_CLOSED`は建玉除去、売却代金の翌営業日利用予約、損益確定を一つのevent applyで行う。別々の永続イベントに分割しない。途中で例外になったeventは公開せず、replay可能な直前tailを維持する。
 
 ## 11. イベント契約
 
@@ -319,17 +330,23 @@ stateDiagram-v2
   "experiment_id": "after-close-paper-v1",
   "mode": "SYNTHETIC_REHEARSAL",
   "trade_date": "2026-12-15",
+  "sequence": 1,
+  "stage": "INTENT_FREEZE",
+  "idempotency_key": "...",
   "recorded_at": "2026-12-15T07:05:00Z",
   "parent_event_sha256": null,
+  "expected_parent_event_sha256": null,
   "policy_sha256": "...",
-  "code_sha256": "...",
+  "source_manifest_sha256": "...",
   "input_sha256": "...",
   "payload": {},
   "record_hash": "..."
 }
 ```
 
-`record_hash`は自身を除くcanonical envelopeのSHA-256とする。日次イベントは`parent_event_sha256`でhash chainを形成する。別runの訂正は対象event IDとhashをpayloadへ持つ。
+`record_hash`は自身を除くcanonical envelopeのSHA-256とする。chainの範囲は`experiment_id + mode`全体であり、日付ごとにリセットしない。`sequence`はこのchain内で単調増加する。公開時に現在tailが`expected_parent_event_sha256`と一致しなければCONFLICTで停止する。
+
+`idempotency_key`は`experiment_id、mode、trade_date、stage、subject_id`のcanonical hashとする。同じkeyかつ同じ`input_sha256`は既存eventを返し、同じkeyで異なる入力はCONFLICTにする。別runの訂正は対象event IDとhashをpayloadへ持つ。
 
 主要payloadは次の専用schemaで検査する。
 
@@ -353,8 +370,8 @@ data/after-close-paper/
 ├── registry/
 │   └── after-close-paper-v1-<sha-prefix>.json
 ├── events/
-│   ├── synthetic/<trade-date>/<sequence>-<event-id>.json
-│   └── market/<trade-date>/<sequence>-<event-id>.json
+│   ├── synthetic/<trade-date>/<global-sequence>-<event-id>.json
+│   └── market/<trade-date>/<global-sequence>-<event-id>.json
 ├── checkpoints/
 │   └── <mode>/<trade-date>/<sequence>-checkpoint.json
 ├── views/
@@ -362,12 +379,12 @@ data/after-close-paper/
 ├── audits/
 │   └── <timestamp>-acceptance.json
 └── locks/
-    └── <mode>-<trade-date>.lock
+    └── <experiment-id>-<mode>.lock
 ```
 
 - evidenceとなるJSONは`O_CREAT|O_EXCL`相当で新規作成する。
 - `latest.json`のような上書きポインタを置かない。最新は検証済みsequenceから導出する。
-- 書込は同一ディレクトリの一時ファイルへfsync後、存在しない確定名へrenameする。
+- 書込は同一ディレクトリに`O_CREAT|O_EXCL`で一時ファイルを作り、内容とファイルをfsyncする。その後、同一filesystem内のhard linkで確定名を作る。確定名が存在すればlinkは失敗させ、置換しない。ディレクトリをfsyncした後だけ一時名をunlinkする。通常の上書き可能なrenameは使わない。
 - 一時ファイルは読取ビューから除外する。
 - lockは証拠ではない一時制御ファイルとし、PID、開始時刻、run IDを持つ。
 - stale lockはPID不在とタイムアウトを検査しても自動削除せず、別の回復コマンドで監査イベントを残して解放する。
@@ -382,10 +399,18 @@ data/after-close-paper/
 - pending open / pending exit
 - 分配債権
 - 適用済み企業行動ID
-- source、policy、code SHA
+- source、policy、source manifest SHA
 - 再計算結果hash
+- experiment ID・mode全体のglobal sequence
+- 前営業日checkpoint hash
 
 ロード時に初期状態から全eventを再生し、チェックポイントの状態とhashが一致した場合だけ採用する。不一致は `CHECKPOINT_MISMATCH` として停止する。チェックポイントだけから状態を信用しない。
+
+### 13.1 source manifest
+
+`source_manifest_sha256`はGit HEADだけを意味しない。実験登録時に、実際にimport対象となる許可済みPythonファイル、設定、要件、plan、schemaの相対パスとバイトSHA-256を昇順で保存する。さらにPython実行ファイル、`sys.version`、プラットフォーム、インストール済み直接依存の名前・版を保存し、そのcanonical JSON全体をhashする。
+
+Git commit IDとworktree statusは診断情報として併記するが、未コミット状態でも実際のバイトSHAが一致しなければ登録済みコードとは扱わない。日次開始時と終了時にmanifest対象ファイルを再hashし、一つでも変化した場合は`SOURCE_CHANGED_DURING_RUN`で公開前に停止する。
 
 ## 14. ローカルAI境界
 
@@ -421,7 +446,7 @@ net_exit_cash = model_exit_price × quantity - exit_fee
 realized_modeled_pnl = net_exit_cash - entry_cash + certified_distributions
 ```
 
-未受領分配金は現金に含めず債権として分離する。分配根拠が未知なら0円補完せず`EVENT_BLOCKED`にする。
+未受領分配金は現金に含めず債権として分離する。分配根拠が未知なら0円補完せず`POSITION_EVENT_BLOCKED`にする。
 
 分析は固定分類で行う。
 
@@ -472,7 +497,7 @@ Macがスリープして遅延起動した場合、当日スナップショッ�
 | readiness不合格 | 銘柄別`DATA_BLOCKED`、全銘柄なら`BLOCKED_DATA` |
 | 16時超過取得 | `STALE_OR_INCOMPLETE_DATA` |
 | 履歴不足 | `INSUFFICIENT_HISTORY` |
-| 企業行動不明 | `EVENT_BLOCKED` |
+| 企業行動不明 | 建玉ありは`POSITION_EVENT_BLOCKED`、買付前は`CANCELLED_EVENT` |
 | 始値欠損・停止 | pending維持または取消。価格を作らない |
 | 同一run同一入力 | 既存確定結果を返す |
 | 同一keyで異なる入力 | `CONFLICT` |
