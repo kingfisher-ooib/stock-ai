@@ -1,0 +1,21 @@
+{
+  "schema": "stock-ai-after-close-paper-policy-1",
+  "experiment_id": "after-close-paper-v1",
+  "allowed_symbols": ["1475", "1306", "1321", "1346", "2558"],
+  "initial_cash_yen": "100000",
+  "trade_risk_yen": "100",
+  "max_position_ratio": "0.05",
+  "max_positions": 3,
+  "max_holding_sessions": 5,
+  "history_sessions": 60,
+  "volume_lookback_sessions": 20,
+  "prior20_volume_ratio_minimum": "1.5",
+  "entry_cap_ratio": "1.01",
+  "spread_bps": "6",
+  "slippage_bps": "2",
+  "fee_per_side_yen": "0",
+  "decision_data_deadline_jst": "16:00:00",
+  "ai_may_change_decision": false,
+  "broker_adapter_allowed": false,
+  "automatic_promotion_allowed": false
+}
