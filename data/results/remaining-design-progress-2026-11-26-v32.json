@@ -1,0 +1,61 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T06:23:40.862951+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v31.json": "dc1ab96041154755b4a94241fd996084cc566e86df7fc6bd1653747c5c05c2ff",
+    "src/stock_ai/backtest/corporate_rehearsal.py": "ea0988e8dec4a8fd70ee354c5ae360bd0bbc942c05180e28db47d02767efdf3d",
+    "tests/test_corporate_rehearsal.py": "28f97744048881267d0fba2847fada248ec92d07e70ed2f2786163643dc12d06",
+    "docs/multi-etf/corporate-rehearsal-2026-11-26-v1.md": "3399a0b11a181c7bc1cae1d61841c13c754f0a0f0bac87cce19431c61e0910cd"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 5,
+    "full_passed": 945,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v31.json",
+  "partial_scope": "D1.4 actual synthetic snapshot interval audit and opt-in v4 engine entry; legacy parent entry and real-market corporate evidence remain unresolved"
+}

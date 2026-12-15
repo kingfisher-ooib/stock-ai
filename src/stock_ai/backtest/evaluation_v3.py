@@ -28,6 +28,8 @@ def expectancy_interval(trades,sessions):
         raise ValueError('invalid bootstrap trade')
     if len(trades)<30:return dict(interval=None,reason='fewer_than_30_trades',resamples=0)
     if len(sessions)<10:return dict(interval=None,reason='fewer_than_10_sessions',resamples=0)
+    if len({day for day,_ in trades})<2:
+        return dict(interval=None,reason='fewer_than_2_trade_exit_sessions',resamples=0)
     grouped=[[pnl for d,pnl in trades if d==day] for day in sessions]
     rng=Random(20261121);samples=[]
     for _ in range(1000):
@@ -38,8 +40,13 @@ def expectancy_interval(trades,sessions):
         values=[pnl for group in days[:len(sessions)] for pnl in group]
         if values:samples.append(float(sum(map(Fraction,values))/len(values)))
     samples.sort()
-    return dict(interval=[samples[int(.025*(len(samples)-1))],samples[int(.975*(len(samples)-1))]] if samples else None,
-                reason=None if samples else 'no_nonempty_resamples',resamples=len(samples))
+    # A draw with no trades has no defined per-trade mean. Discarding such
+    # draws silently conditions the distribution on trading and can produce a
+    # spuriously precise interval for sparse, clustered observations.
+    if len(samples)!=1000:
+        return dict(interval=None,reason='empty_bootstrap_resamples',resamples=len(samples))
+    return dict(interval=[samples[int(.025*(len(samples)-1))],samples[int(.975*(len(samples)-1))]],
+                reason=None,resamples=len(samples))
 
 
 def _risk(equities,initial):
@@ -57,7 +64,7 @@ def _risk(equities,initial):
     return dict(max_drawdown=dd,annual_return=annual,sharpe_annualized=sharpe)
 
 
-def evaluate_v3(snapshot,result,*,as_of):
+def evaluate_v3(snapshot,result,*,as_of,evaluation_sessions=None):
     _require(result.get('synthetic') is True and result.get('qualified_for_real_data') is False,
              'synthetic_result_required')
     if not result.get('complete'):
@@ -69,7 +76,12 @@ def evaluate_v3(snapshot,result,*,as_of):
     _require(state.cash.snapshot_sha256==rights.snapshot_sha256==_snapshot_hash(snapshot),'snapshot_mismatch')
     _require(not state.positions and not state.exits and not any(r.status=='pending' for r in state.cash.reservations),
              'nonterminal_portfolio')
-    sessions=tuple(d for d in snapshot.sessions if snapshot.evaluation_start_session<=d<=snapshot.evaluation_end_session)
+    default_sessions=tuple(d for d in snapshot.sessions if snapshot.evaluation_start_session<=d<=snapshot.evaluation_end_session)
+    sessions=default_sessions if evaluation_sessions is None else tuple(evaluation_sessions)
+    if evaluation_sessions is not None:
+        _require(bool(sessions) and sessions[0] in default_sessions
+                 and sessions==default_sessions[default_sessions.index(sessions[0]):],
+                 'invalid_evaluation_session_scope')
     _require(tuple(p['session'] for p in curve)==sessions and tuple(p['session'] for p in restated)==sessions,
              'incomplete_curves')
     initial=Decimal(str(result['config']['initial_cash']))
@@ -77,6 +89,11 @@ def evaluate_v3(snapshot,result,*,as_of):
     entries={p.position_id:p for p in state.entries};trades={t.position_id:t for t in state.trades}
     _require(len(entries)==len(state.entries) and len(trades)==len(state.trades) and entries.keys()==trades.keys(),
              'entry_trade_ownership_mismatch')
+    if evaluation_sessions is not None:
+        _require(not any(entry.entry_session<sessions[0] for entry in state.entries)
+                 and not any(instant(right.captured_at)<instant(sessions[0]+'T00:00:00Z') for right in rights.rights)
+                 and not any(instant(payment.recorded_at)<instant(sessions[0]+'T00:00:00Z') for payment in state.cash.payments),
+                 'activity_before_evaluation_scope')
     orders={r.request.order_id:r for r in state.cash.reservations}
     filled={k for k,r in orders.items() if r.status=='filled'}
     _require(filled==entries.keys(),'filled_orders_mismatch')

@@ -11,4 +11,9 @@ data/processed/
 data/predictions/
 data/trades/
 data/paper/
+data/automation/
 *.safetensors
+
+# Locally built macOS executables and ad-hoc signatures are reproducible.
+automation/macos/*.app/Contents/MacOS/*
+automation/macos/*.app/Contents/_CodeSignature/

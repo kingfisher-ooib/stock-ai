@@ -1,0 +1,65 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T00:14:22.049954+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v72.json": "aba95baa7895a309e439b4b19c26b27aca9c2e62a611665106aa311b88e3f5d9",
+    "data/results/progress-separated-2026-11-28-v10.json": "13c6a0c304bc542f69efafbf2f99cb7de911afaf12ec1ddc89eda948df319aab",
+    "src/stock_ai/backtest/forward_checkpoint_replay_synthetic.py": "d3dd60831c2b789acfbff9f8a63c50c49d8783ecbb26f75ecf50f801b11a4d19",
+    "tests/test_forward_checkpoint_replay_synthetic.py": "1d31d72198b91e0a3e3ced07f4a633b9f08d00554e14337a87217c531aac1ff9",
+    "tests/test_forward_open_synthetic.py": "9a05f8ceced19c763928182d4f64f3834956ed17ea0303907a3d2b0bf74391f7",
+    "docs/multi-etf/synthetic-forward-checkpoint-replay-2026-11-28-v1.md": "06327b5d55f0649ecc011c75e334e548f6f76a390be524f0aba025df2a407e66"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 2,
+    "full_passed": 1132,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v72.json",
+  "partial_scope": "D4.3 synthetic checkpoint-bound opening replay; atomic state transition, strategy and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v10.json"
+}

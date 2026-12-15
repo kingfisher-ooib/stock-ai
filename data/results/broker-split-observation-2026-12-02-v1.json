@@ -1,0 +1,52 @@
+{
+  "role": "broker_split_list_partial_not_trade_input",
+  "source_url": "https://kabu.com/process/bunkatu.js",
+  "retrieved_at_utc": "2026-12-02T09:25:09.183438+00:00",
+  "sha256": "c30e712f091ed6ec1434df281234bc0f308313931ff3eaf33f3024b6a08ac2ed",
+  "rows": [
+    {
+      "symbol": "1475",
+      "allotment_date": "2024/08/12",
+      "ratio_old": "1.000000000",
+      "ratio_new": "10.000000000",
+      "last_rights_day": "2024/08/07",
+      "legal_effective_date": "2024/08/13",
+      "broker_expected_sellable_date": "2024/08/08"
+    },
+    {
+      "symbol": "1306",
+      "allotment_date": "2026/03/31",
+      "ratio_old": "1.000000000",
+      "ratio_new": "10.000000000",
+      "last_rights_day": "2026/03/27",
+      "legal_effective_date": "2026/04/01",
+      "broker_expected_sellable_date": "2026/03/30"
+    },
+    {
+      "symbol": "1321",
+      "allotment_date": "2026/10/06",
+      "ratio_old": "1.000000000",
+      "ratio_new": "100.000000000",
+      "last_rights_day": "2026/10/02",
+      "legal_effective_date": "2026/10/07",
+      "broker_expected_sellable_date": "2026/10/05"
+    },
+    {
+      "symbol": "2558",
+      "allotment_date": "2026/06/08",
+      "ratio_old": "1.000000000",
+      "ratio_new": "10.000000000",
+      "last_rights_day": "2026/06/04",
+      "legal_effective_date": "2026/06/09",
+      "broker_expected_sellable_date": "2026/06/05"
+    }
+  ],
+  "symbols_without_rows": [
+    "1346"
+  ],
+  "absence_is_not_proof_of_no_event": true,
+  "sellable_date_is_not_proven_market_switch_date": true,
+  "historical_availability_verified": false,
+  "qualified_for_real_data": false,
+  "pnl_runs": 0
+}

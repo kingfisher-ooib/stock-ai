@@ -1,0 +1,122 @@
+{
+  "role": "separate_implementation_and_market_evidence_status",
+  "created_at": "2026-11-27T11:43:51.339816+00:00",
+  "design": {
+    "defined": 20,
+    "total": 20,
+    "note": "仕様定義済みは実装または市場証拠の合格を意味しない"
+  },
+  "implementation": {
+    "legacy_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5"
+    ],
+    "legacy_complete_count": 6,
+    "legacy_incomplete_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D1.5",
+      "D2.1",
+      "D2.2",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "legacy_incomplete_count": 14,
+    "scope_note": "旧完了6件には合成専用の実装完了を含み、市場適格を意味しない",
+    "newly_completed_components": [
+      {
+        "item": "D1.5",
+        "component": "blocked diagnostics to fixed 450-slot parent registration",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "independently audited market PASS path"
+      },
+      {
+        "item": "D4.1",
+        "component": "synthetic forward fixed config, strategy and primary cost validation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "live data, evidence, state and actual-market preflight integration"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic PASS/BLOCKED/OUT_OF_SCOPE aggregation with required logical AND",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic diagnostics to fixed parent registration and shared trial ledger",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      }
+    ],
+    "synthetic_or_blocked_core_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5",
+      "D1.5"
+    ],
+    "synthetic_or_blocked_core_complete_count": 7,
+    "synthetic_or_blocked_core_remaining_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D2.1",
+      "D2.2",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "synthetic_or_blocked_core_remaining_count": 13,
+    "synthetic_core_scope_note": "D1.5の合成状態集計・親登録と実市場全除外の停止経路。実市場の原本認証・PASS経路は未完了。"
+  },
+  "market_evidence": {
+    "candidates": 5,
+    "eligible_candidates": 0,
+    "raw_fixed_sessions_per_candidate": 492,
+    "fixed_missing_per_candidate": 206,
+    "extra_warmup_missing_per_candidate": 60,
+    "note": "市場証拠は項目数ではなく候補・資料別に管理"
+  },
+  "experiment": {
+    "parent_id": "blocked_market_20261127_v1",
+    "slots_excluded": 450,
+    "authorized_runs": 0,
+    "pnl_runs": 0,
+    "adopted_strategies": []
+  },
+  "input_sha256": {
+    "data/results/progress-separated-2026-11-27-v3.json": "2b3af6bc1fd441efcee7cc659c3de51f990767bca13d00c38d70ce9acf814eca",
+    "src/stock_ai/backtest/synthetic_readiness_plan.py": "da5051ce27669de2f549855908884b62ff014b58ab37c8f6f4aa27eb721831dd",
+    "tests/test_synthetic_readiness_plan.py": "57d074a61ba60bdceffa1086371207c288494305c27a858131f54e881c9e4072",
+    "docs/multi-etf/synthetic-readiness-parent-2026-11-27-v1.md": "c72c138b5295cc869247b1cf4706c7b6949bcd0f662458a389fc1d664b45a937"
+  },
+  "tests": {
+    "passed": 993,
+    "failed": 0
+  },
+  "qualified_for_real_data": false,
+  "supersedes": "data/results/progress-separated-2026-11-27-v3.json"
+}

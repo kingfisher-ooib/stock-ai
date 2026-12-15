@@ -1,6 +1,11 @@
-from stock_ai.backtest.intraday import BacktestResult, SimulatedTrade, run_intraday_sma_baseline, summarize
+import pytest
+from stock_ai.backtest.intraday import BacktestResult, SimulatedTrade, run_intraday_sma_baseline as raw_run, summarize
 from stock_ai.config import Settings
 import stock_ai.risk.engine as risk_module
+
+
+def run_intraday_sma_baseline(*args,**kwargs):
+    return raw_run(*args,synthetic_rehearsal=True,**kwargs)
 
 
 def rising_bars():
@@ -29,6 +34,12 @@ def test_prior_day_signal_enters_next_open_and_exits_close():
     assert trade.entry_price == 106.0 and trade.exit_price == 107.0
     assert trade.net_pnl == 40.0
     assert result.daily_pnls == [40.0]
+
+
+def test_legacy_execution_rejects_unlabelled_input_without_calculating():
+    bars=rising_bars()
+    with pytest.raises(ValueError,match='synthetic rehearsal only'):
+        raw_run(bars,start_date=bars[-1]['bar_date'],end_date=bars[-1]['bar_date'])
 
 
 def test_cost_is_deducted_and_stop_takes_precedence_over_close():

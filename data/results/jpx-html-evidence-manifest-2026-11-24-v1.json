@@ -1,0 +1,45 @@
+{
+  "schema_version": "stock-ai-market-evidence-preflight-1",
+  "purpose": "evidence_inventory_only",
+  "created_at": "2026-11-24T12:36:43.797774+00:00",
+  "sources": [
+    {
+      "source_id": "jpx-1475-unit",
+      "path": "data/raw/multi-etf-official-20261121-v1/jpx-1475-unit.html",
+      "url": "https://www.jpx.co.jp/news/1030/20240722-01.html",
+      "sha256": "f57a9814ebb40907d6548adcb03060d05b5851e267e9157b31326eae03edfbb1",
+      "retrieved_at": "2026-11-21T06:28:42.589445+00:00",
+      "document_date": "2024-07-22",
+      "available_at": null,
+      "availability_basis": "unconfirmed"
+    },
+    {
+      "source_id": "jpx-1321-unit",
+      "path": "data/raw/multi-etf-official-20261121-v1/jpx-1321-unit.html",
+      "url": "https://www.jpx.co.jp/news/1030/20260915-01.html",
+      "sha256": "d2e74de916cc81a63538084efa005cd5933cb13c4a7f5f8c511803f06aca214e",
+      "retrieved_at": "2026-11-21T06:28:42.792166+00:00",
+      "document_date": "2026-09-15",
+      "available_at": null,
+      "availability_basis": "unconfirmed"
+    }
+  ],
+  "items": [
+    {
+      "item_id": "1475-unit-notice",
+      "source_id": "jpx-1475-unit",
+      "symbol": "1475",
+      "kind": "lot",
+      "extraction_locator": "static HTML table 0 candidate row",
+      "unit_basis": "notice_old_and_new_units_unconverted"
+    },
+    {
+      "item_id": "1321-unit-notice",
+      "source_id": "jpx-1321-unit",
+      "symbol": "1321",
+      "kind": "lot",
+      "extraction_locator": "static HTML table 0 candidate row",
+      "unit_basis": "notice_old_and_new_units_unconverted"
+    }
+  ]
+}

@@ -190,7 +190,7 @@ def test_bootstrap_interval_is_reproducible_and_clusters_exit_dates():
     a['trades']=[dict(net_pnl=1,exit_date=day,holding_days=1) for _ in range(30)]
     first=summarize_swing(a)
     assert first==summarize_swing(a)
-    assert first['expectancy_95pct']==[1,1]
+    assert first['expectancy_95pct'] is None
 
 
 def test_real_observed_mode_prevents_retrospective_decisions():

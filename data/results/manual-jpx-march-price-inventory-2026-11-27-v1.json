@@ -1,0 +1,30 @@
+{
+  "role": "partial_jpx_march_price_inventory_not_ohlcv",
+  "created_at": "2026-11-27T11:27:30.010101+00:00",
+  "source_original_sha256": "c4a68e659b9b2d467a7407a24c313933a982397080f9e08239fc55041032512f",
+  "extraction_manifest": "data/raw/manual-jpx-202403-extraction-v1/manifest.json",
+  "extraction_manifest_sha256": "8e8381ea0ac6119167cba30ed53abf8df997eb2727ddd245e3a5594ebad0c175",
+  "calendar_sha256": "709da30dc5203d587975a55ffd10561b03ff60b63da48467dd8ed9641e006396",
+  "symbols": [
+    "1306",
+    "1321",
+    "1346",
+    "1475",
+    "2558"
+  ],
+  "sessions_per_symbol": 20,
+  "extracted_price_rows": 100,
+  "visually_checked_rows": 7,
+  "price_integrity_checks": "both_session_ohlc_constraints_and_calendar",
+  "all_rows_visually_checked": false,
+  "volume": "unavailable_in_original_unconfirmed",
+  "trade_input_eligible": false,
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "source obtained from user; exact download URL and time unknown",
+    "price rows without volume are not validated OHLCV",
+    "7 spot checks do not establish all rows correct",
+    "not a replacement for independent source or corporate-action audit"
+  ]
+}

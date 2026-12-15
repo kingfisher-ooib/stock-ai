@@ -1,0 +1,15 @@
+{
+  "schema": "stock-ai-market-dated-rule-policy-1",
+  "policy_id": "multi_etf_dated_rule_band_state_v1",
+  "registered_at": "2026-12-04T00:00:00+09:00",
+  "rule_basis": "certified_symbol_session_or_inclusive_interval",
+  "tick_requirement": "certified_dated_tick_table_and_price_rounding",
+  "price_band_requirement": "certified_symbol_session_lower_and_upper",
+  "trading_state_requirement": "certified_open_or_explicit_halt",
+  "restriction_requirement": "certified_unrestricted_or_explicit_restriction",
+  "acceptance_requirement": "certified_order_acceptance_state",
+  "ohlcv_cannot_prove_operational_state": true,
+  "current_general_rule_cannot_prove_historical_session": true,
+  "unknown_or_restrictive_action": "stop_without_metrics",
+  "qualified_for_real_data": false
+}

@@ -1,0 +1,303 @@
+{
+  "role": "secondary_hypothesis_not_primary_evidence",
+  "archive_sha256": "bedadb655ad4408b023bbbffe4ad0f1c0edd82296ada0e1095f29c64911c0abc",
+  "description": "Last field unit and market scope unconfirmed; multiplied by 1000 only for exploratory comparison",
+  "rows": [
+    {
+      "symbol": "1306",
+      "date": "2024-05-01",
+      "rakuten_display": 2815720,
+      "secondary_last_field_times_1000": "2815720.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-02",
+      "rakuten_display": 1274990,
+      "secondary_last_field_times_1000": "1274990.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-07",
+      "rakuten_display": 2310340,
+      "secondary_last_field_times_1000": "2310340.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-08",
+      "rakuten_display": 1607200,
+      "secondary_last_field_times_1000": "1607200.0",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-09",
+      "rakuten_display": 1142850,
+      "secondary_last_field_times_1000": "1142850.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-10",
+      "rakuten_display": 2178360,
+      "secondary_last_field_times_1000": "2178360.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-13",
+      "rakuten_display": 1135800,
+      "secondary_last_field_times_1000": "1135800.0",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-14",
+      "rakuten_display": 1164000,
+      "secondary_last_field_times_1000": "1164000",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-15",
+      "rakuten_display": 1036310,
+      "secondary_last_field_times_1000": "1036310.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-16",
+      "rakuten_display": 2841420,
+      "secondary_last_field_times_1000": "2841420.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-17",
+      "rakuten_display": 2273400,
+      "secondary_last_field_times_1000": "2273400.0",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-20",
+      "rakuten_display": 1800490,
+      "secondary_last_field_times_1000": "1800490.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-21",
+      "rakuten_display": 1330760,
+      "secondary_last_field_times_1000": "1330760.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-22",
+      "rakuten_display": 991290,
+      "secondary_last_field_times_1000": "991290.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-23",
+      "rakuten_display": 1804680,
+      "secondary_last_field_times_1000": "1804680.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-24",
+      "rakuten_display": 1685750,
+      "secondary_last_field_times_1000": "1685750.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-27",
+      "rakuten_display": 1338370,
+      "secondary_last_field_times_1000": "1338370.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-28",
+      "rakuten_display": 1043550,
+      "secondary_last_field_times_1000": "1043550.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-29",
+      "rakuten_display": 2368120,
+      "secondary_last_field_times_1000": "2368120.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-30",
+      "rakuten_display": 1976060,
+      "secondary_last_field_times_1000": "1976060.00",
+      "equal": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-05-31",
+      "rakuten_display": 2118740,
+      "secondary_last_field_times_1000": "2118740.00",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-01",
+      "rakuten_display": 232618,
+      "secondary_last_field_times_1000": "232618.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-02",
+      "rakuten_display": 231251,
+      "secondary_last_field_times_1000": "231251.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-07",
+      "rakuten_display": 257132,
+      "secondary_last_field_times_1000": "257132.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-08",
+      "rakuten_display": 275094,
+      "secondary_last_field_times_1000": "275094.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-09",
+      "rakuten_display": 189215,
+      "secondary_last_field_times_1000": "189215.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-10",
+      "rakuten_display": 328159,
+      "secondary_last_field_times_1000": "328159.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-13",
+      "rakuten_display": 259697,
+      "secondary_last_field_times_1000": "259697.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-14",
+      "rakuten_display": 353969,
+      "secondary_last_field_times_1000": "353969.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-15",
+      "rakuten_display": 264904,
+      "secondary_last_field_times_1000": "264904.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-16",
+      "rakuten_display": 317755,
+      "secondary_last_field_times_1000": "317755.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-17",
+      "rakuten_display": 226039,
+      "secondary_last_field_times_1000": "226039.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-20",
+      "rakuten_display": 504806,
+      "secondary_last_field_times_1000": "504806.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-21",
+      "rakuten_display": 235222,
+      "secondary_last_field_times_1000": "235222.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-22",
+      "rakuten_display": 250340,
+      "secondary_last_field_times_1000": "250340.00",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-23",
+      "rakuten_display": 262203,
+      "secondary_last_field_times_1000": "262203.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-24",
+      "rakuten_display": 290321,
+      "secondary_last_field_times_1000": "290321.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-27",
+      "rakuten_display": 175244,
+      "secondary_last_field_times_1000": "175244.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-28",
+      "rakuten_display": 142026,
+      "secondary_last_field_times_1000": "142026.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-29",
+      "rakuten_display": 175631,
+      "secondary_last_field_times_1000": "175631.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-30",
+      "rakuten_display": 426255,
+      "secondary_last_field_times_1000": "426255.000",
+      "equal": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-05-31",
+      "rakuten_display": 227344,
+      "secondary_last_field_times_1000": "227344.000",
+      "equal": true
+    }
+  ],
+  "eligible": false,
+  "pnl_runs": 0
+}

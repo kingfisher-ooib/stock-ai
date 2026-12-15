@@ -1,0 +1,33 @@
+{
+  "schema": "stock-ai-marketspeed-launchd-registration-1",
+  "registered_at_jst": "2026-12-09T08:52:22+09:00",
+  "label": "com.yuki.stock-pj.marketspeed-forward-capture",
+  "domain": "gui/501",
+  "installed_plist": "/Users/yuki/Library/LaunchAgents/com.yuki.stock-pj.marketspeed-forward-capture.plist",
+  "installed_helper": "/Users/yuki/Applications/StockPJMarketspeedCapture.app",
+  "helper_bundle_id": "com.yuki.stock-pj.marketspeed-capture-helper",
+  "helper_signature": "AD_HOC_VALID_DESIGNATED_REQUIREMENT",
+  "session_type": "Aqua",
+  "schedule": {
+    "weekdays": [2, 3, 4, 5, 6],
+    "hour": 15,
+    "minute": 25,
+    "timezone": "Asia/Tokyo"
+  },
+  "launchctl_state_after_registration": "not running",
+  "launchctl_runs_after_registration": 0,
+  "probe": {
+    "status": "READY_LOGGED_IN",
+    "time_series_controls": true,
+    "order_controls_touched": 0
+  },
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "notes": [
+    "Registration does not establish a successful fixed-time observation.",
+    "A session-expired or unexpected UI state remains fail-closed and must not automate passkey entry."
+  ]
+}

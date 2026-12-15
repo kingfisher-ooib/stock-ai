@@ -1,0 +1,57 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T00:32:30.140115+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v21.json": "f5c49be1831531029853390d00ae1ccb4ea95b43b11033dc43507d525b836a6e",
+    "src/stock_ai/data/warmup_inventory.py": "b7fcbc4b5fff12d801ea097789ec9bc2308c1a391f3cc6ed1a2da2fea017a467",
+    "scripts/inventory_extra_warmup.py": "5b497fb9987b9678742ed4224b315ad1eff7f74802343858263dc0a0a49b33ef",
+    "tests/test_warmup_inventory.py": "3d9246522669c5c01ba89b7cc859a809fe9575ffd1b499e601cea4065806cbda",
+    "data/results/extra-warmup-source-inventory-2026-11-26-v1.json": "a6c935d8b32ac205695bc2f89e8def5261adb78e5440939950be3d152455892b",
+    "docs/multi-etf/extra-warmup-inventory-2026-11-26-v1.md": "d42cfd69d85adb136dc996072dab5fe05e07dcab1d471db2d3cc07ba0f214bbf"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 6,
+    "full_passed": 872,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v21.json",
+  "partial_scope": "D1.3 extra warmup J-Quants raw registration and offline audit; readiness integration and missing sources remain"
+}

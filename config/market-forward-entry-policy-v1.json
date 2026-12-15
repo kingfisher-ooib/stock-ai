@@ -1,0 +1,15 @@
+{
+  "schema": "stock-ai-market-forward-entry-policy-1",
+  "policy_id": "multi_etf_audited_market_forward_entry_v1",
+  "protocol_id": "multi_etf_forward_20261201_v1",
+  "candidate_priority": ["1475", "1306", "1321", "1346", "2558"],
+  "methods": ["cash", "hold", "A", "B", "C"],
+  "initial_cash_yen_per_method": 100000,
+  "required_market_gate": "all_required_evidence_qualified_before_state_initialization",
+  "timely_data_requirement": "observed_after_session_close_and_available_before_fixed_decision_cutoff",
+  "execution_route": "registered_conditional_local_paper_adapter_only",
+  "blocked_route": "stop_before_observation_load_state_initialization_execution_or_metrics",
+  "orders_allowed": false,
+  "qualified_for_real_data": false,
+  "registered_at": "2026-12-05T08:50:00+09:00"
+}

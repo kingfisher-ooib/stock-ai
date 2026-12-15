@@ -55,6 +55,17 @@ def test_stopped_run_has_no_partial_performance_metrics():
     assert report['status']=='NOT_EVALUATED' and report['metrics'] is None
 
 
+def test_narrowed_scope_cannot_hide_prior_trades_or_holes():
+    data=with_events();result=deepcopy(run(data,strategy='hold'));snapshot=load(data)
+    days=[row['session'] for row in result['curve']]
+    assert len(days)>=2 and result['portfolio'].entries
+    with pytest.raises(AccountingError,match='invalid_evaluation_session_scope'):
+        evaluate_v3(snapshot,result,as_of=AS_OF,evaluation_sessions=[days[0],days[-1],days[-1]])
+    result['curve']=result['curve'][1:];result['restated_curve']=result['restated_curve'][1:]
+    with pytest.raises(AccountingError,match='activity_before_evaluation_scope'):
+        evaluate_v3(snapshot,result,as_of=AS_OF,evaluation_sessions=days[1:])
+
+
 @pytest.mark.parametrize('mutation',['daily_cash','daily_exposure','daily_equity','restated_equity',
     'missing_session','trade_pnl','trade_quantity','trade_holding','paid_amount'])
 def test_corrupted_accounting_cannot_be_reported_as_success(mutation):
@@ -85,7 +96,11 @@ def test_expectancy_interval_preserves_same_day_grouping_and_seed():
     assert a==b and a['interval']==[3.,3.] and a['resamples']==1000
     clustered=tuple((sessions[0],D('3')) for _ in range(40))
     c=expectancy_interval(clustered,sessions)
-    assert c['interval']==[3.,3.] and 0<c['resamples']<=1000
+    assert c['interval'] is None and c['reason']=='fewer_than_2_trade_exit_sessions'
+    sparse_sessions=tuple(f'2025-01-{i:02d}' for i in range(1,29))
+    sparse=tuple((sparse_sessions[i%2],D('3')) for i in range(40))
+    d=expectancy_interval(sparse,sparse_sessions)
+    assert d['interval'] is None and d['reason']=='empty_bootstrap_resamples' and 0<d['resamples']<1000
 
 
 def test_ci_requires_sufficient_trades_and_sessions_and_valid_trade_dates():

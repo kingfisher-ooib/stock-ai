@@ -1,0 +1,183 @@
+.profile-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  margin: 0 0 18px;
+  padding: 14px 16px;
+  background: #e6eef0;
+  border: 1px solid var(--line);
+  border-left: 4px solid var(--amber);
+}
+
+.profile-strip > div {
+  display: grid;
+  grid-template-columns: auto auto;
+  align-items: center;
+  column-gap: 9px;
+  row-gap: 2px;
+}
+
+.profile-strip small {
+  grid-column: 2;
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.profile-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: var(--amber);
+  grid-row: 1 / 3;
+}
+
+.profile-dot.ready {
+  background: var(--teal);
+  box-shadow: 0 0 0 4px rgba(8, 123, 120, .12);
+}
+
+.quick-workspace { margin-bottom: 24px; }
+
+.quick-card {
+  padding: 30px;
+  border-top: 5px solid var(--teal);
+  box-shadow: var(--shadow);
+}
+
+.quick-card legend {
+  font-family: "Arial Narrow", "Hiragino Sans", sans-serif;
+  font-size: 24px;
+  letter-spacing: -.02em;
+}
+
+.quick-grid {
+  display: grid;
+  grid-template-columns: 1.1fr repeat(3, 1fr) 1.2fr;
+  gap: 14px;
+}
+
+.quick-grid label { font-size: 13px; }
+
+.quick-grid input,
+.quick-grid select {
+  font-size: 18px;
+  font-weight: 700;
+  padding: 15px 13px;
+}
+
+.single-confirm {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  margin: 22px 0 12px;
+  padding: 15px;
+  background: #edf3f4;
+  border-left: 3px solid var(--teal);
+  font-size: 12px;
+  line-height: 1.65;
+}
+
+.single-confirm input {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 auto;
+  margin-top: 1px;
+}
+
+.inline-note {
+  margin: 0 0 14px;
+  padding: 10px 12px;
+  background: #fff6e4;
+  color: #77520d;
+  border: 1px solid #ebd3a2;
+  font-size: 12px;
+}
+
+.inline-note.ready {
+  background: #e7f4f2;
+  color: var(--teal-dark);
+  border-color: #b9dcd7;
+}
+
+.quick-action { width: 100%; }
+
+.daily-settings {
+  margin-top: 28px;
+  border: 1px solid var(--line);
+  background: rgba(255, 255, 255, .72);
+}
+
+.daily-settings > summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 22px;
+  cursor: pointer;
+  font-weight: 800;
+  list-style: none;
+}
+
+.daily-settings > summary::-webkit-details-marker { display: none; }
+.daily-settings > summary::after { content: "＋"; color: var(--teal); font-size: 22px; }
+.daily-settings[open] > summary::after { content: "−"; }
+
+.daily-settings > summary small {
+  margin-left: auto;
+  color: var(--muted);
+  font-weight: 500;
+}
+
+.daily-settings-body { padding: 0 22px 26px; }
+.settings-copy { max-width: 760px; padding: 20px 0 24px; }
+
+.settings-copy h3 {
+  font-family: "Arial Narrow", "Hiragino Sans", sans-serif;
+  font-size: 34px;
+  margin: 6px 0;
+}
+
+.settings-copy p:last-of-type { color: var(--muted); line-height: 1.7; }
+.text-button {
+  margin-top: 4px;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid currentColor;
+  background: transparent;
+  color: var(--teal-dark);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.daily-settings:not(.show-full) #ticket-form fieldset:nth-of-type(1),
+.daily-settings:not(.show-full) #ticket-form fieldset:nth-of-type(5),
+.daily-settings:not(.show-full) #ticket-form fieldset:nth-of-type(2) label:nth-child(1),
+.daily-settings:not(.show-full) #ticket-form fieldset:nth-of-type(2) label:nth-child(n+6),
+.daily-settings:not(.show-full) #ticket-form fieldset:nth-of-type(4) .evidence-grid label:nth-child(-n+2),
+.daily-settings:not(.show-full) #ticket-form .settings-actions .secondary {
+  display: none;
+}
+
+.settings-actions { display: flex; gap: 12px; }
+.settings-actions button { flex: 1; }
+
+@media (max-width: 1100px) {
+  .quick-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .quick-grid label:last-child { grid-column: span 2; }
+}
+
+@media (max-width: 650px) {
+  .profile-strip { align-items: flex-start; }
+  .profile-strip > div { grid-template-columns: auto 1fr; }
+  .profile-strip .secondary { padding: 9px 10px; }
+  .quick-card { padding: 20px; }
+  .quick-grid { grid-template-columns: 1fr; }
+  .quick-grid label:last-child { grid-column: auto; }
+  .daily-settings > summary { align-items: flex-start; }
+  .daily-settings > summary small { display: none; }
+  .daily-settings-body { padding: 0 14px 20px; }
+  .settings-actions { display: grid; }
+  .intro h2 { font-size: 46px; }
+}

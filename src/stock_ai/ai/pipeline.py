@@ -35,7 +35,9 @@ class ResearchPipeline:
     def run(self, *, symbol: str, high: Sequence[float], low: Sequence[float],
             close: Sequence[float], volume: Sequence[float], as_of_index: int,
             horizon: int, equity: float, daily_pnl: float,
-            stop_price: float | None = None, current_quantity: int = 0) -> ResearchResult:
+            stop_price: float | None = None, current_quantity: int = 0,
+            available_cash: float | None = None, estimated_round_trip_fee_yen: float = 0.0,
+            estimated_buy_fee_yen: float = 0.0) -> ResearchResult:
         # A fixed as-of boundary is used for every feature and model input.
         features = compute_features(high, low, close, volume, as_of_index)
         history = list(close[:as_of_index + 1])[-512:]
@@ -49,5 +51,8 @@ class ResearchPipeline:
         )
         risk = self.risk.assess(decision, symbol=symbol, equity=equity,
                                 daily_pnl=daily_pnl, price=float(history[-1]),
-                                stop_price=stop_price, current_quantity=current_quantity)
+                                stop_price=stop_price, current_quantity=current_quantity,
+                                available_cash=available_cash,
+                                estimated_round_trip_fee_yen=estimated_round_trip_fee_yen,
+                                estimated_buy_fee_yen=estimated_buy_fee_yen)
         return ResearchResult(features, timesfm, chronos, ensemble, decision, risk)

@@ -1,0 +1,66 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T15:00:11.822480+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v62.json": "d8968a65f0533d2aff9b62d92b410e22c244b23450cf945a2217d9beb58f1bd1",
+    "data/results/progress-separated-2026-11-27-v18.json": "80aed3d533cc84f386b2ca465c2d3b6a00578b98fc71c43cb7eab9835e7d348f",
+    "src/stock_ai/backtest/positions_v3.py": "e762b0dd5dc98adbca1afc266c3f9e80e6f54769711605a51b401b86b3e69422",
+    "src/stock_ai/backtest/terminal_v3.py": "5f57aa57d310bfef961a0b5e217bd9f8d5b39b0d02ec8bafdf62909efa8517d6",
+    "tests/test_positions_v3.py": "4135430716e0635ad2f76a1e682fe9103fae1c8fbd05467dc6adbded2970ba13",
+    "tests/test_swing_v3.py": "f65ab2fd276ccfce3aeb89a171e46063c8759a0290cbd4f6960969d5782a3038",
+    "docs/multi-etf/executed-exit-provenance-2026-11-27-v1.md": "2b87fc4c9a4c9d3351c562f5f886b405d83b6493e778cfca88fee4fbddde97a0"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 4,
+    "full_passed": 1081,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v62.json",
+  "partial_scope": "D2.5 synthetic completed exit instruction provenance and accounting; market evidence remains unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v18.json"
+}

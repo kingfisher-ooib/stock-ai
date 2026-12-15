@@ -1,0 +1,48 @@
+{
+  "schema": "stock-ai-marketspeed-emergency-retry-1",
+  "observed_date": "2026-12-11",
+  "scheduled_run": {
+    "started_at": "2026-12-11T15:25:07+09:00",
+    "completed_at": "2026-12-11T15:25:11+09:00",
+    "manifest": "data/raw/marketspeed-forward-scheduled-20261211T152507+0900-v1/manifest.json",
+    "manifest_sha256": "5dd4c7c1d9dd9a8c4957c9626ebfc8d5d2d72ce8f923cd99b95a516e56863ada",
+    "status": "CAPTURE_STOPPED",
+    "reason": "MARKETSPEED_WINDOW_NOT_FOUND",
+    "csv_count": 0,
+    "recording_present": false
+  },
+  "native_helper_retry": {
+    "started_at": "2026-12-11T15:50:10+09:00",
+    "completed_at": "2026-12-11T15:50:22+09:00",
+    "manifest": "data/raw/marketspeed-forward-scheduled-20261211T155010+0900-v1/manifest.json",
+    "manifest_sha256": "299578658070c9f396adcd24a673ceb2878f67fed75983c959818192d5547119",
+    "status": "CAPTURE_STOPPED",
+    "reason": "SCREEN_RECORDING_START_FAILED",
+    "csv_count": 0,
+    "recording_present": false
+  },
+  "codex_host_retry": {
+    "started_at": "2026-12-11T15:50:47+09:00",
+    "completed_at": "2026-12-11T15:54:59+09:00",
+    "manifest": "data/raw/marketspeed-forward-scheduled-20261211T155047+0900-v1/manifest.json",
+    "manifest_sha256": "01818fa8167cfb1b84d807e07b9db034892d4d27790ad8ac37e9e66614a0aef0",
+    "status": "CAPTURE_STOPPED",
+    "reason": "TRADE_DATE_ROW_NOT_FOUND_2026/12/11",
+    "csv_count": 0,
+    "recording_present": true,
+    "recording_bytes": 244092326,
+    "recording_sha256": "6ab32ebffa3c5cde72cf2d8f87c1785c021684ac215509b1093d99f3fda3bb07"
+  },
+  "observations": [
+    "The 15:25 launchd run started, but MARKETSPEED had no standard window because the user was not logged in.",
+    "After manual login, the installed native helper could reach the capture path but lacked Screen Recording permission.",
+    "The Codex-hosted retry recorded continuously through the fixed cutoff and selected 1475 daily unadjusted prices for 2026-12-11.",
+    "The 2026-12-11 daily row was absent at the fixed cutoff, so the batch stopped before exporting any symbol and no value was inferred from the live quote panel."
+  ],
+  "remaining_system_action": "Enable Screen Recording for StockPJMarketspeedCapture before relying on unattended launchd recording.",
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false
+}

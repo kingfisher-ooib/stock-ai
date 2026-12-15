@@ -7,3 +7,14 @@
 - ローカルAIは仮説と反証の検討に使い、数値計算と採否はPythonで照合する。省コストのため比較数と再試行を先に制限する。
 - 日次OHLCから日中の約定価格や5分足の損切り順序を捏造しない。企業行動、分配金、売買単位変更、スプレッド、手数料、スリッページをデータに応じて扱う。
 - FXプロジェクトのコード・データ・結果を暗黙に流用しない。
+
+## Autonomous Execution Policy
+
+- Work autonomously until all acceptance criteria are met.
+- Minimize intermediate progress updates.
+- Do not pause between implementation phases.
+- Continue with testing, debugging, and verification.
+- Resolve non-critical issues independently.
+- Ask for approval only when strictly necessary.
+- Provide one consolidated final report.
+- Never claim completion without verification.

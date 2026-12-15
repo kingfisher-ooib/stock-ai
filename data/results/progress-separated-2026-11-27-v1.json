@@ -1,0 +1,71 @@
+{
+  "role": "separate_implementation_and_market_evidence_status",
+  "created_at": "2026-11-27T11:36:57.727336+00:00",
+  "design": {
+    "defined": 20,
+    "total": 20,
+    "note": "仕様定義済みは実装または市場証拠の合格を意味しない"
+  },
+  "implementation": {
+    "legacy_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5"
+    ],
+    "legacy_complete_count": 6,
+    "legacy_incomplete_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D1.5",
+      "D2.1",
+      "D2.2",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "legacy_incomplete_count": 14,
+    "scope_note": "旧完了6件には合成専用の実装完了を含み、市場適格を意味しない",
+    "newly_completed_components": [
+      {
+        "item": "D1.5",
+        "component": "blocked diagnostics to fixed 450-slot parent registration",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "independently audited market PASS path"
+      }
+    ]
+  },
+  "market_evidence": {
+    "candidates": 5,
+    "eligible_candidates": 0,
+    "raw_fixed_sessions_per_candidate": 492,
+    "fixed_missing_per_candidate": 206,
+    "extra_warmup_missing_per_candidate": 60,
+    "note": "市場証拠は項目数ではなく候補・資料別に管理"
+  },
+  "experiment": {
+    "parent_id": "blocked_market_20261127_v1",
+    "slots_excluded": 450,
+    "authorized_runs": 0,
+    "pnl_runs": 0,
+    "adopted_strategies": []
+  },
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v45.json": "6083256653bba83296ced48aea0874e7dc1f174f866c094321ddd03c90e2d473",
+    "data/results/blocked-parent-plan-2026-11-27-v1.json": "12d8793bd06c2e3df8506f0096793f57bf64069ce797329fcf3ca7b4722a5392"
+  },
+  "tests": {
+    "passed": 975,
+    "failed": 0
+  },
+  "qualified_for_real_data": false
+}

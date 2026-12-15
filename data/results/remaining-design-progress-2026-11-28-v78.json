@@ -1,0 +1,67 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T01:00:50.033967+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v77.json": "a0447aba807d858847f615ec240637edb9a52279a5e4f41f81ce3852c71cd7c8",
+    "data/results/progress-separated-2026-11-28-v15.json": "19455ad486b2446e04e23c2c396fb2497668961e5c8b5309ee1875102893f648",
+    "src/stock_ai/backtest/forward_terminal_synthetic.py": "23decfd252d9a42811e4e01139bb437a5d69d8885b3fa915eeeb918818e0a5e3",
+    "src/stock_ai/backtest/forward_journal_synthetic.py": "6e098986c861aa38f6a75b498a7b5450377d2e1d8a086ceabf379d4d3c665312",
+    "src/stock_ai/backtest/terminal_v3.py": "6430ced95f7aa29db9e1b721bbc624b2d16fd17d00c8aa5279600f4015713bd5",
+    "tests/test_forward_terminal_synthetic.py": "71f30b9d524fc0877827ea111d9513fb50669505b3aac389e885053251688804",
+    "tests/test_forward_atomic_replay_synthetic.py": "5a48f5d9f9bfa6caa46ff59c878538a0fcee10c943eca9a01fdff17bebdd2434",
+    "docs/multi-etf/synthetic-forward-terminal-2026-11-28-v1.md": "a1697cb138b8587f6cd3abfb93b77583cdf8916e53184145b4936cd999f9c71c"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 3,
+    "full_passed": 1148,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v77.json",
+  "partial_scope": "D4.5 synthetic terminal-close gate and checkpoint completion; corporate events, reconciliation and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v15.json"
+}

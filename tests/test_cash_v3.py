@@ -7,6 +7,7 @@ import pytest
 from stock_ai.backtest.cash_v3 import (
     BuyRequest, available_cash, cash_balance, credit_sale, freeze_buys,
     new_cash_book, outstanding_receivable, receive_distributions, settle_buy,
+    receive_scheduled_synthetic_distributions, SYNTHETIC_SCHEDULED_DISTRIBUTION,
 )
 from stock_ai.backtest.entitlement_v3 import Holding, capture_rights, new_book
 from test_swing_v3_schema import load, with_events
@@ -125,6 +126,44 @@ def test_schedule_only_never_becomes_usable_cash():
     assert outstanding_receivable(snapshot,r,result,as_of=at)==24
 
 
+def test_assumed_synthetic_payment_uses_owned_units_and_next_session_only():
+    snapshot,days,book=setup();r=rights(snapshot,days)
+    before=days[68]+'T07:00:00Z';after=days[69]+'T00:00:00Z'
+    result=receive_scheduled_synthetic_distributions(snapshot,r,book,as_of=before,
+        assumption_id=SYNTHETIC_SCHEDULED_DISTRIBUTION)
+    assert cash_balance(snapshot,result,as_of=before)==100
+    paid=receive_scheduled_synthetic_distributions(snapshot,r,result,as_of=after,
+        assumption_id=SYNTHETIC_SCHEDULED_DISTRIBUTION)
+    assert cash_balance(snapshot,paid,as_of=after)==124
+    assert paid.lots[-1].origin=='synthetic_assumed_distribution'
+    assert outstanding_receivable(snapshot,r,paid,as_of=after)==0
+    assert receive_scheduled_synthetic_distributions(snapshot,r,paid,as_of=after,
+        assumption_id=SYNTHETIC_SCHEDULED_DISTRIBUTION)==paid
+
+
+def test_assumed_payment_does_not_invent_unknown_final_or_backdate_cash():
+    data=with_events();data['amount_revisions'][1]['available_at']=data['sessions'][69]+'T07:00:00Z'
+    snapshot,days,book=setup(data);r=rights(snapshot,days)
+    with pytest.raises(ValueError,match='final entitlement unknown'):
+        receive_scheduled_synthetic_distributions(snapshot,r,book,as_of=days[69]+'T00:00:00Z',
+            assumption_id=SYNTHETIC_SCHEDULED_DISTRIBUTION)
+    paid=receive_scheduled_synthetic_distributions(snapshot,r,book,as_of=days[69]+'T07:00:00Z',
+        assumption_id=SYNTHETIC_SCHEDULED_DISTRIBUTION)
+    assert paid.lots[-1].usable_at==days[69]+'T07:00:00Z' and paid.distribution_credits==24
+
+
+def test_assumed_payment_cannot_resize_an_already_frozen_order():
+    snapshot,days,book=setup();r=rights(snapshot,days)
+    book=freeze_buys(snapshot,book,decision_at=days[68]+'T07:00:00Z',
+                     target_session=days[69],requests=(request(),))
+    frozen=book.reservations
+    paid=receive_scheduled_synthetic_distributions(snapshot,r,book,as_of=days[69]+'T00:00:00Z',
+        assumption_id=SYNTHETIC_SCHEDULED_DISTRIBUTION)
+    assert paid.reservations==frozen and paid.distribution_credits==24
+    settled=settle_buy(snapshot,paid,order_id='o1',at=days[69]+'T00:00:00Z',fill_price=D('40'))
+    assert settled.purchase_debits==41 and cash_balance(snapshot,settled,as_of=settled.as_of)==83
+
+
 def test_per_unit_quote_is_not_account_receipt():
     data=payment_data();data['cash_evidence'][0]['amount']='8'
     snapshot,days,book=setup(data);r=rights(snapshot,days)
@@ -236,3 +275,20 @@ def test_invalid_initial_cash_rejected(amount):
     snapshot,days,_=setup()
     with pytest.raises(ValueError):
         new_cash_book(snapshot,as_of=days[60]+'T07:00:00Z',initial_cash=amount)
+
+
+@pytest.mark.parametrize('mutation',['quantity','decision','target','allocation','unknown_lot','negative','status','duplicate'])
+def test_changed_frozen_reservation_is_rejected_before_settlement(mutation):
+    snapshot,days,book=setup();book=freeze(snapshot,days,book);reservation=book.reservations[0]
+    if mutation=='quantity':reservation=replace(reservation,request=replace(reservation.request,quantity=2))
+    if mutation=='decision':reservation=replace(reservation,decision_at=days[61]+'T00:00:00Z')
+    if mutation=='target':reservation=replace(reservation,target_session=days[62])
+    if mutation=='allocation':reservation=replace(reservation,allocations=(('initial',D('42')),))
+    if mutation=='unknown_lot':reservation=replace(reservation,allocations=(('missing',D('41')),))
+    if mutation=='negative':reservation=replace(reservation,allocations=(('initial',D('-41')),))
+    if mutation=='status':reservation=replace(reservation,status='unknown')
+    reservations=(reservation,reservation) if mutation=='duplicate' else (reservation,)
+    tampered=replace(book,reservations=reservations)
+    with pytest.raises(ValueError,match='reservation'):
+        settle_buy(snapshot,tampered,order_id='o1',at=days[61]+'T00:00:00Z',fill_price=D('39'))
+    assert book.purchase_debits==0 and book.lots[0].amount==100

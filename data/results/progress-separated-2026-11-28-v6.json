@@ -1,0 +1,262 @@
+{
+  "role": "separate_implementation_and_market_evidence_status",
+  "created_at": "2026-11-28T00:03:42.767508+00:00",
+  "design": {
+    "defined": 20,
+    "total": 20,
+    "note": "仕様定義済みは実装または市場証拠の合格を意味しない"
+  },
+  "implementation": {
+    "legacy_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5"
+    ],
+    "legacy_complete_count": 6,
+    "legacy_incomplete_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D1.5",
+      "D2.1",
+      "D2.2",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "legacy_incomplete_count": 14,
+    "scope_note": "旧完了6件には合成専用の実装完了を含み、市場適格を意味しない",
+    "newly_completed_components": [
+      {
+        "item": "D1.5",
+        "component": "blocked diagnostics to fixed 450-slot parent registration",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "independently audited market PASS path"
+      },
+      {
+        "item": "D4.1",
+        "component": "synthetic forward fixed config, strategy and primary cost validation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "live data, evidence, state and actual-market preflight integration"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic PASS/BLOCKED/OUT_OF_SCOPE aggregation with required logical AND",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic diagnostics to fixed parent registration and shared trial ledger",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D2.2",
+        "component": "multi-symbol frozen orders, gaps, cash reservation and known lot-change synthetic integration tests",
+        "status": "tested",
+        "full_item_complete": false,
+        "remaining": "dated action information provenance and actual-market execution evidence"
+      },
+      {
+        "item": "D2.2",
+        "component": "time-bound synthetic action and price-band declarations before corporate and v4 rehearsal",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "mandatory binding to parent trial registry and independently verified market evidence"
+      },
+      {
+        "item": "D2.2",
+        "component": "timed synthetic action and band gate pinned to parent trial and v4 engine",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market evidence, validated publication times and non-scenario legacy paths"
+      },
+      {
+        "item": "D2.3",
+        "component": "timed synthetic parent independent fill cost and reservation reconciliation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution and evidence; other legacy execution paths"
+      },
+      {
+        "item": "D2.5",
+        "component": "timed synthetic parent unexecutable exit STOPPED without completed metrics",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution and evidence; other legacy execution paths"
+      },
+      {
+        "item": "D2.4",
+        "component": "synthetic parent scenario evidence references bound to pinned snapshot sources",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "evidence content and publication timing, market fill feasibility, conditional research approval"
+      },
+      {
+        "item": "D4.3",
+        "component": "optional in-memory synthetic observation source SHA-256 checking with permanent stop on mismatch",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "durable source custody, independently verified timing, continuous snapshots and state/cash consistency"
+      },
+      {
+        "item": "D2.3",
+        "component": "bind synthetic cost audit values to fixed config and pin cost checker for scenario parent",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market costs and execution evidence; non-scenario legacy paths"
+      },
+      {
+        "item": "D2.5",
+        "component": "independent synthetic trade chronology, split basis and cost-PnL consistency checks",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market evidence and mandatory integration in non-scenario legacy execution paths"
+      },
+      {
+        "item": "D2.5",
+        "component": "existing synthetic position engine rejects altered holdings and trade records, including split-adjusted quantities",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution evidence, market source integrity and legacy path guarantees"
+      },
+      {
+        "item": "D2.5",
+        "component": "existing synthetic position engine revalidates pending exit chronology, ownership, fees and duplicates before execution",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution evidence and source authenticity"
+      },
+      {
+        "item": "D2.2",
+        "component": "synthetic portfolio entry and position must match filled order and synthetic opening price including cost",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication, actual fill feasibility and independent state anchoring"
+      },
+      {
+        "item": "D2.2",
+        "component": "synthetic cash reservation chronology, allocation and lot rule revalidation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market evidence, independent state anchoring and performance assessment"
+      },
+      {
+        "item": "D2.5",
+        "component": "retain synthetic executed exit instructions and reconcile closed trades with their original timing, costs and opening bars",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution evidence, independent source authentication and old-state migration"
+      },
+      {
+        "item": "D4.3",
+        "component": "standalone synthetic incremental snapshot validation for historical consistency and decision cutoffs",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "mandatory journal and engine integration, state restoration, market evidence and independent anchoring"
+      },
+      {
+        "item": "D4.3",
+        "component": "optional synthetic forward journal snapshot continuity and hash-chain binding with fail-closed mode",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "engine state persistence and mandatory integration, market evidence and external durable anchoring"
+      },
+      {
+        "item": "D4.3",
+        "component": "conservative synthetic portfolio rebinding after verified snapshot extension without executing pending instructions",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "separate future calendar from finalized bars, rights and pending order handling, journal persistence and market evidence"
+      },
+      {
+        "item": "D4.3",
+        "component": "separate synthetic future calendar and finalized bars, freeze and carry synthetic buy reservations",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "sell orders, corporate actions, live point-in-time data, journal/state integration and market evidence"
+      },
+      {
+        "item": "D4.3",
+        "component": "synthetic forward next-open sell and delayed sale-cash reuse via independently declared future calendar",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "corporate rights and splits, persistent journal state, broker rules and actual market evidence"
+      },
+      {
+        "item": "D4.3",
+        "component": "synthetic snapshot-journal-bound portfolio checkpoint with exclusive write, digest verification and strict restoration",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "mandatory state progression, corporate events, secure external anchors and actual-market evidence"
+      }
+    ],
+    "synthetic_or_blocked_core_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5",
+      "D1.5",
+      "D2.2",
+      "D2.3",
+      "D2.5"
+    ],
+    "synthetic_or_blocked_core_complete_count": 10,
+    "synthetic_or_blocked_core_remaining_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D2.1",
+      "D2.4",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "synthetic_or_blocked_core_remaining_count": 10,
+    "synthetic_core_scope_note": "合成・停止経路のコアのみ。時点付き親経路以外、実市場の原本・約定根拠・PASS経路は未完了。"
+  },
+  "market_evidence": {
+    "candidates": 5,
+    "eligible_candidates": 0,
+    "raw_fixed_sessions_per_candidate": 492,
+    "fixed_missing_per_candidate": 206,
+    "extra_warmup_missing_per_candidate": 60,
+    "note": "市場証拠は項目数ではなく候補・資料別に管理"
+  },
+  "experiment": {
+    "parent_id": "blocked_market_20261127_v1",
+    "slots_excluded": 450,
+    "authorized_runs": 0,
+    "pnl_runs": 0,
+    "adopted_strategies": []
+  },
+  "input_sha256": {
+    "data/results/progress-separated-2026-11-28-v5.json": "136c70b25914c64734568428042514bd0d987e6b72fcda48d968c8fef0dd5f3e",
+    "src/stock_ai/backtest/forward_checkpoint_synthetic.py": "50df4c0d8f27d23983de7979ac791d861709361ef42675bc11d098d720c03271",
+    "tests/test_forward_checkpoint_synthetic.py": "cad52abd4c5c9558be76cd7a21af5a81f86de630b035e11c0d97bdaa434396f8",
+    "docs/multi-etf/synthetic-forward-checkpoint-2026-11-28-v1.md": "ae0961e1f33d144e1d1c4acda7bd5810aeafd9961f2c63c0c5016c7e859b83a9"
+  },
+  "tests": {
+    "passed": 1118,
+    "failed": 0
+  },
+  "qualified_for_real_data": false,
+  "supersedes": "data/results/progress-separated-2026-11-28-v5.json"
+}

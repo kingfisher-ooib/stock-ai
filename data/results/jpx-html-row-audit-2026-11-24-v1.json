@@ -1,0 +1,143 @@
+{
+  "role": "static_table_field_matching_not_market_qualification",
+  "reports": [
+    {
+      "schema_version": "stock-ai-html-row-check-1",
+      "manifest_sha256": "f91e24c782c2e9449c62199d5d1c47f86a7516b0dd7544bf7d457850889124ae",
+      "source_sha256": "f57a9814ebb40907d6548adcb03060d05b5851e267e9157b31326eae03edfbb1",
+      "item_id": "1475-unit-notice",
+      "expected_cells": [
+        "1475",
+        "iシェアーズ・コアTOPIXETF",
+        "10口(変更前:1口)",
+        "TOPIX500呼値テーブル(変更前:その他呼値テーブル)"
+      ],
+      "match": {
+        "table_index": 0,
+        "code_column": 0,
+        "cells": [
+          "1475",
+          "iシェアーズ・コアTOPIXETF",
+          "10口(変更前:1口)",
+          "TOPIX500呼値テーブル(変更前:その他呼値テーブル)"
+        ],
+        "field_match": true
+      },
+      "reason_code": "declared_cells_match_html",
+      "field_match": true,
+      "semantic_certification": false,
+      "publication_time_certification": false,
+      "rendered_visibility_certification": false,
+      "base_preflight": {
+        "schema_version": "stock-ai-market-preflight-report-1",
+        "manifest_sha256": "f91e24c782c2e9449c62199d5d1c47f86a7516b0dd7544bf7d457850889124ae",
+        "as_of": "2026-11-24T12:36:43.797774+00:00",
+        "sources_count": 2,
+        "items_count": 2,
+        "findings": [
+          {
+            "scope": "jpx-1475-unit",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "jpx-1321-unit",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "1475-unit-notice",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "1321-unit-notice",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "release",
+            "status": "BLOCKED",
+            "reason_code": "real_market_execution_contract_not_implemented"
+          }
+        ],
+        "status": "BLOCKED",
+        "qualified_for_real_data": false,
+        "pnl_runs": 0
+      },
+      "status": "BLOCKED",
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "schema_version": "stock-ai-html-row-check-1",
+      "manifest_sha256": "f91e24c782c2e9449c62199d5d1c47f86a7516b0dd7544bf7d457850889124ae",
+      "source_sha256": "d2e74de916cc81a63538084efa005cd5933cb13c4a7f5f8c511803f06aca214e",
+      "item_id": "1321-unit-notice",
+      "expected_cells": [
+        "10月5日(月)",
+        "1321",
+        "NEXTFUNDS日経225連動型上場投信",
+        "10口(変更前:1口)",
+        "TOPIX500呼値テーブル(変更前:ETF等(1口)呼値テーブル)"
+      ],
+      "match": {
+        "table_index": 0,
+        "code_column": 1,
+        "cells": [
+          "10月5日(月)",
+          "1321",
+          "NEXTFUNDS日経225連動型上場投信",
+          "10口(変更前:1口)",
+          "TOPIX500呼値テーブル(変更前:ETF等(1口)呼値テーブル)"
+        ],
+        "field_match": true
+      },
+      "reason_code": "declared_cells_match_html",
+      "field_match": true,
+      "semantic_certification": false,
+      "publication_time_certification": false,
+      "rendered_visibility_certification": false,
+      "base_preflight": {
+        "schema_version": "stock-ai-market-preflight-report-1",
+        "manifest_sha256": "f91e24c782c2e9449c62199d5d1c47f86a7516b0dd7544bf7d457850889124ae",
+        "as_of": "2026-11-24T12:36:43.797774+00:00",
+        "sources_count": 2,
+        "items_count": 2,
+        "findings": [
+          {
+            "scope": "jpx-1475-unit",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "jpx-1321-unit",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "1475-unit-notice",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "1321-unit-notice",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "release",
+            "status": "BLOCKED",
+            "reason_code": "real_market_execution_contract_not_implemented"
+          }
+        ],
+        "status": "BLOCKED",
+        "qualified_for_real_data": false,
+        "pnl_runs": 0
+      },
+      "status": "BLOCKED",
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-24T12:32:22.001628+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 19,
+  "partially_implemented": [
+    "D1.2"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-24-v2.json": "e3ccee950de343f3bbf21b5176dbb4c654955f1eb08981f70c07162b627ba93e",
+    "src/stock_ai/data/pdf_preflight.py": "018d9d9450ec5185b67c87c098477dc7459f957ed2be8647d5a6ce3ecf9d63ef",
+    "tests/test_pdf_preflight.py": "24501b80c337be14e07685d317e58d19df41e64cd19651ddaf552b3506aa1f26",
+    "docs/multi-etf/pdf-preflight-2026-11-24-v1.md": "143809d6f2c77040beef53ea1bac4121dac1c61f07b28128045b3fd2ea7d193c",
+    "data/results/maxis-market-evidence-manifest-2026-11-24-v1.json": "ee613c17029d4014e8080d3c13e1e508f9fe5839054e62f0622281d6fba59b75",
+    "data/results/maxis-pdf-preflight-audit-2026-11-24-v1.json": "077bd96c69a515d4387a60824d1be9ff804d79585a6b83a8c8d490cf1c2840c4"
+  },
+  "completion_scope": "D1.1 evidence envelope and strict validator only; not all market record import or M1 completion",
+  "tests": {
+    "added_passed": 15,
+    "full_passed": 690,
+    "full_failed": 0,
+    "actual_pdf_checks": 2
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-24-v2.json",
+  "partial_scope": "D1.2 JSON matching and narrow MAXIS PDF extraction; other formats and PIT evidence pending"
+}

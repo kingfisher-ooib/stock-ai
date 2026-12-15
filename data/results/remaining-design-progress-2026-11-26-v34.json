@@ -1,0 +1,63 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T11:18:21.370201+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v33.json": "8169127e3ca18139f3e652d9ada85393eca6a50d97b817bab2c9631bebcfa652",
+    "src/stock_ai/backtest/scenario_parent_runner.py": "18f0bafa128e78a01ba2e160077063de3f2f53480eb5146fbbba12acf94bd6dd",
+    "tests/test_scenario_parent_runner.py": "7675e17d6d57ff3a17e19b0788199eb28e900eeb828091f0bda7fbe276eb5e6d",
+    "tests/test_rehearsal_runner.py": "24f0fb54ce787f84d1024a4bb5bd444e31bcb688f1c8700cdc2bd5fde39bc0b1",
+    "docs/multi-etf/parent-corporate-gate-2026-11-26-v1.md": "a54f6c0c9a29830d6e334e29cba2ffeaa140cd90e0dd3015d2ae0dfd206ed466"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 3,
+    "full_passed": 950,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v33.json",
+  "partial_scope": "D1.4 corporate structure audit required in scenario-bound synthetic parent runner; legacy entry and historical market evidence remain unresolved"
+}

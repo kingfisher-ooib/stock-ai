@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T12:52:19.363336+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v35.json": "0de325cf1fb722071dcb9230959a12a64ec39374d144a3fdbd1c29f9771ad3df",
+    "src/stock_ai/data/corporate_gaps.py": "8d4bf4bd9e15c30761aa43f251426e92c32d00be96b50aa332b66fecfe4db8dc",
+    "tests/test_corporate_gaps.py": "0b5ea7912871c535423f2caf764086d3aa2b75f147d6db4839a899b187f2927b",
+    "data/results/multiyear-distribution-evidence-2026-11-26-v7.json": "6dba4566fdc7e3f0c4aecea706e96a65126b6da66b29feade8ef7d255a63cc2a",
+    "data/results/corporate-gap-inventory-2026-11-26-v2.json": "895ac6de876ae9749544461dab43619c0ab35aeabb071fe83ed66e06371234fd",
+    "docs/multi-etf/nf-2024-exdate-schedule-2026-11-26-v1.md": "97eed276238fcc1f1f75a701f1c08e06a553902b4e39b0eb9e3e1ddb3335f94c"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 2,
+    "full_passed": 955,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v35.json",
+  "partial_scope": "D1.4 issuer 2024 schedules for 1306 and 1321 archived and visually checked; actual ex-date, historical publication time and account cash availability remain unverified"
+}

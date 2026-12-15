@@ -1,0 +1,47 @@
+{
+  "schema_version": "stock-ai-market-evidence-preflight-1",
+  "purpose": "evidence_inventory_only",
+  "created_at": "2026-11-24T12:31:20.142207+00:00",
+  "sources": [
+    {
+      "source_id": "1346-final-202401",
+      "path": "data/raw/maxis-final-notices-20261124T112528651970Z/1346-final-202401.pdf",
+      "url": "https://www2.jpx.co.jp/disc/13460/140120240116515861.pdf",
+      "sha256": "27223cea4a5cd0592eb28f1c81c2a9ac555df6fcd3644e9b9273c403d462830c",
+      "retrieved_at": "2026-11-24T11:25:28.829588+00:00",
+      "document_date": "2024-01-16",
+      "available_at": null,
+      "availability_basis": "unconfirmed"
+    },
+    {
+      "source_id": "1346-final-202601",
+      "path": "data/raw/maxis-final-notices-20261124T112528651970Z/1346-final-202601.pdf",
+      "url": "https://www2.jpx.co.jp/disc/25230/140120260116535291.pdf",
+      "sha256": "7c8b517ba5a2b4b62abb389316c4351b8b340c430cd69a677054c1d3f5bd96a2",
+      "retrieved_at": "2026-11-24T11:25:29.051964+00:00",
+      "document_date": "2026-01-16",
+      "available_at": null,
+      "availability_basis": "unconfirmed"
+    }
+  ],
+  "items": [
+    {
+      "item_id": "1346-final-202401",
+      "source_id": "1346-final-202401",
+      "symbol": "1346",
+      "kind": "distribution",
+      "extraction_locator": "PDF page 1 candidate row 1346",
+      "unit_basis": "quoted_units:1",
+      "quoted_amount": "282"
+    },
+    {
+      "item_id": "1346-final-202601",
+      "source_id": "1346-final-202601",
+      "symbol": "1346",
+      "kind": "distribution",
+      "extraction_locator": "PDF page 1 candidate row 1346",
+      "unit_basis": "quoted_units:1",
+      "quoted_amount": "368"
+    }
+  ]
+}

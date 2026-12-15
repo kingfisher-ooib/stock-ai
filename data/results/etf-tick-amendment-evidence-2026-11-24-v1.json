@@ -1,0 +1,113 @@
+{
+  "role": "dated_tick_rule_amendment_evidence_not_market_input",
+  "created_at": "2026-11-24T04:06:16.544409+00:00",
+  "sources": [
+    {
+      "name": "rules-index",
+      "url": "https://www.jpx.co.jp/rules-participants/rules/revise/index.html",
+      "started_at": "2026-11-24T04:04:56.653569+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/rules-participants/rules/revise/index.html",
+      "path": "data/raw/etf-tick-history-20261124T040456653364Z/rules-index.html",
+      "sha256": "98dfe55dccb7dc49bf75e7f7946e7ff6f869a4f6f3173627a58cad62616574ce",
+      "bytes": 32436,
+      "retrieved_at": "2026-11-24T04:04:56.997152+00:00"
+    },
+    {
+      "name": "reform-summary",
+      "url": "https://www.jpx.co.jp/news/1030/um3qrc000000yh96-att/gaiyo_jp.pdf",
+      "started_at": "2026-11-24T04:04:56.997178+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/news/1030/um3qrc000000yh96-att/gaiyo_jp.pdf",
+      "path": "data/raw/etf-tick-history-20261124T040456653364Z/reform-summary.html",
+      "sha256": "e435a5b7b27aa5b6f6edb08ff6c3455152f9ee314ce471a9e610b139b08d0cf4",
+      "bytes": 88155,
+      "retrieved_at": "2026-11-24T04:04:57.217469+00:00"
+    },
+    {
+      "name": "rules-2025",
+      "url": "https://www.jpx.co.jp/rules-participants/rules/revise/00-archives-01.html",
+      "started_at": "2026-11-24T04:05:22.600981+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/rules-participants/rules/revise/00-archives-01.html",
+      "path": "data/raw/etf-tick-history-20261124T040522600777Z/rules-2025.html",
+      "sha256": "b6d7793d15bea7fb9bbafe0c50a6c2973edfb8b4d36a97960b92739ed8c428cf",
+      "bytes": 37446,
+      "retrieved_at": "2026-11-24T04:05:22.894319+00:00"
+    },
+    {
+      "name": "reform-comparison",
+      "url": "https://www.jpx.co.jp/rules-participants/rules/revise/um3qrc000000m95f-att/shinkyu.pdf",
+      "started_at": "2026-11-24T04:05:36.406205+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/rules-participants/rules/revise/um3qrc000000m95f-att/shinkyu.pdf",
+      "path": "data/raw/etf-tick-history-20261124T040536406012Z/reform-comparison.pdf",
+      "sha256": "5199add4809abe09773bd7f99b7ecbcc1abff92468ca892b17dc29875ff55de1",
+      "bytes": 103196,
+      "retrieved_at": "2026-11-24T04:05:36.639667+00:00"
+    }
+  ],
+  "source_hash_checks_passed": 4,
+  "comparison_pdf_pages": 4,
+  "visually_checked_pdf_pages": [
+    2,
+    3
+  ],
+  "reform_effective_date": "2025-05-07",
+  "new_clause": "業務規程第14条第3項第2号の2a",
+  "new_clause_bands": [
+    {
+      "upper_inclusive_yen": "10000",
+      "tick_yen": "1"
+    },
+    {
+      "upper_inclusive_yen": "30000",
+      "tick_yen": "5"
+    },
+    {
+      "upper_inclusive_yen": "100000",
+      "tick_yen": "10"
+    },
+    {
+      "upper_inclusive_yen": "300000",
+      "tick_yen": "50"
+    },
+    {
+      "upper_inclusive_yen": "1000000",
+      "tick_yen": "100"
+    },
+    {
+      "upper_inclusive_yen": "3000000",
+      "tick_yen": "500"
+    },
+    {
+      "upper_inclusive_yen": "10000000",
+      "tick_yen": "1000"
+    },
+    {
+      "upper_inclusive_yen": "30000000",
+      "tick_yen": "5000"
+    },
+    {
+      "upper_inclusive_yen": null,
+      "tick_yen": "10000"
+    }
+  ],
+  "current_table_numerical_matches": 9,
+  "old_clause_cross_reference": "第14条第3項第1号b",
+  "old_numeric_table_verified": false,
+  "exchange_designation_history_verified": false,
+  "available_at": null,
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "Old column refers to omitted clause; do not reconstruct old numerical table from new rule",
+    "Exchange-specific designation exceptions and full effective-period history remain unverified",
+    "Reform-summary file has .html suffix but original bytes are PDF; manifest and SHA unchanged",
+    "Observed historical documents do not establish intraday publication availability"
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-24T14:59:11.273273+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D3.4",
+    "D3.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 16,
+  "partially_implemented": [
+    "D1.2",
+    "D3.4"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-24-v6.json": "ae46fe831376eccc420677e65a0a9876fb4d9ed298aaf5c4b8903b468a07b2fd",
+    "src/stock_ai/backtest/trial_ledger.py": "f4c4b0ab41c60822d0212270fb444f8df2b239a7dfdb337db2ba69a8e4773d44",
+    "tests/test_trial_ledger.py": "82ed63302f354603fa4a20a38411fccdd3aee606486f0eb900497117d7591bfe",
+    "docs/multi-etf/trial-ledger-2026-11-24-v1.md": "e449d00b4cf33bb7fb257fe37276a6285b6615206fbf1c339c22db5b56a15ae4"
+  },
+  "completion_scope": "Evidence envelope, fixed matrix, parent registry and shared rehearsal budget mechanism; no market executor release",
+  "tests": {
+    "added_passed": 12,
+    "full_passed": 746,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-24-v6.json",
+  "partial_scope": "D1.2 semantic/PIT integration and D3.4 required runner/failure-save integration pending"
+}

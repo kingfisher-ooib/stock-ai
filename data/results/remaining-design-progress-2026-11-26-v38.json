@@ -1,0 +1,62 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T13:30:31.717946+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v37.json": "97e2c7b9d3276d83ab22d2b223d8db072e4835f74edafd15a587e28ac848a783",
+    "src/stock_ai/data/corporate_gaps.py": "7eef28b425cf23a5265fddaba4bb9dd34e406daf34f6dffac839e820f28059c7",
+    "tests/test_corporate_gaps.py": "d7cc2df8d6fd09049a4d909596547d98928510785054afe0865a80559ff1c48b",
+    "docs/multi-etf/corporate-numeric-validation-2026-11-26-v1.md": "93ba5c1d46eeb3ac13daeb791d3da0939c8f8fbe62f921d20fd498581b1cd6d6"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 10,
+    "full_passed": 971,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v37.json",
+  "partial_scope": "D1.4 strict numeric/date validation and exact unit arithmetic; original-source semantics, PIT and account cash evidence remain outstanding"
+}

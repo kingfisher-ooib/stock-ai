@@ -1,0 +1,680 @@
+{
+  "as_of": "2026-12-04T22:00:00+09:00",
+  "authorized_runs": 0,
+  "baseline_status": "INCOMPLETE_OHLCV_COVERAGE",
+  "calendar_sha256": "709da30dc5203d587975a55ffd10561b03ff60b63da48467dd8ed9641e006396",
+  "config_sha256": "e56eee7a7d6978f2757717bed79e908c9ef0ed1b9b4b5f05d3488e8bce7f57b4",
+  "inventory": [
+    {
+      "baseline_jquants_raw": 495,
+      "calendar_and_halt_status": "reconstructed_general_calendar_exceptional_halts_unverified",
+      "fixed_expected": 698,
+      "fixed_missing_sessions": [],
+      "fixed_union_raw": 698,
+      "jquants_rakuten_overlap": 3,
+      "metadata_blockers": [
+        "instrument_identity_unconfirmed",
+        "price_adjustment_basis_unconfirmed",
+        "volume_unit_and_market_scope_unconfirmed",
+        "historical_export_time_unconfirmed"
+      ],
+      "overlap_comparisons": [
+        {
+          "date": "2024-08-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-08-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "qualified_for_real_data": false,
+      "rakuten_fixed_rows": 206,
+      "rakuten_warmup_rows": 60,
+      "screen_corroborated_exports": 0,
+      "screen_corroborated_visible_rows": 0,
+      "symbol": "1475",
+      "warmup_expected": 60,
+      "warmup_missing_sessions": []
+    },
+    {
+      "baseline_jquants_raw": 495,
+      "calendar_and_halt_status": "reconstructed_general_calendar_exceptional_halts_unverified",
+      "fixed_expected": 698,
+      "fixed_missing_sessions": [],
+      "fixed_union_raw": 698,
+      "jquants_rakuten_overlap": 3,
+      "metadata_blockers": [
+        "instrument_identity_unconfirmed_for_exports_without_visible_binding",
+        "price_adjustment_basis_unconfirmed_outside_visible_binding",
+        "volume_unit_and_market_scope_unconfirmed",
+        "historical_export_time_unconfirmed"
+      ],
+      "overlap_comparisons": [
+        {
+          "date": "2024-08-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-08-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "qualified_for_real_data": false,
+      "rakuten_fixed_rows": 206,
+      "rakuten_warmup_rows": 60,
+      "screen_corroborated_exports": 1,
+      "screen_corroborated_visible_rows": 15,
+      "symbol": "1306",
+      "warmup_expected": 60,
+      "warmup_missing_sessions": []
+    },
+    {
+      "baseline_jquants_raw": 495,
+      "calendar_and_halt_status": "reconstructed_general_calendar_exceptional_halts_unverified",
+      "fixed_expected": 698,
+      "fixed_missing_sessions": [],
+      "fixed_union_raw": 698,
+      "jquants_rakuten_overlap": 3,
+      "metadata_blockers": [
+        "instrument_identity_unconfirmed_for_exports_without_visible_binding",
+        "price_adjustment_basis_unconfirmed_outside_visible_binding",
+        "volume_unit_and_market_scope_unconfirmed",
+        "historical_export_time_unconfirmed"
+      ],
+      "overlap_comparisons": [
+        {
+          "date": "2024-08-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-08-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "qualified_for_real_data": false,
+      "rakuten_fixed_rows": 206,
+      "rakuten_warmup_rows": 60,
+      "screen_corroborated_exports": 1,
+      "screen_corroborated_visible_rows": 15,
+      "symbol": "1321",
+      "warmup_expected": 60,
+      "warmup_missing_sessions": []
+    },
+    {
+      "baseline_jquants_raw": 495,
+      "calendar_and_halt_status": "reconstructed_general_calendar_exceptional_halts_unverified",
+      "fixed_expected": 698,
+      "fixed_missing_sessions": [],
+      "fixed_union_raw": 698,
+      "jquants_rakuten_overlap": 3,
+      "metadata_blockers": [
+        "instrument_identity_unconfirmed",
+        "price_adjustment_basis_unconfirmed",
+        "volume_unit_and_market_scope_unconfirmed",
+        "historical_export_time_unconfirmed"
+      ],
+      "overlap_comparisons": [
+        {
+          "date": "2024-08-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-08-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "qualified_for_real_data": false,
+      "rakuten_fixed_rows": 206,
+      "rakuten_warmup_rows": 60,
+      "screen_corroborated_exports": 0,
+      "screen_corroborated_visible_rows": 0,
+      "symbol": "1346",
+      "warmup_expected": 60,
+      "warmup_missing_sessions": []
+    },
+    {
+      "baseline_jquants_raw": 495,
+      "calendar_and_halt_status": "reconstructed_general_calendar_exceptional_halts_unverified",
+      "fixed_expected": 698,
+      "fixed_missing_sessions": [],
+      "fixed_union_raw": 698,
+      "jquants_rakuten_overlap": 3,
+      "metadata_blockers": [
+        "instrument_identity_unconfirmed",
+        "price_adjustment_basis_unconfirmed",
+        "volume_unit_and_market_scope_unconfirmed",
+        "historical_export_time_unconfirmed"
+      ],
+      "overlap_comparisons": [
+        {
+          "date": "2024-08-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-08-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2026-09-10",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "qualified_for_real_data": false,
+      "rakuten_fixed_rows": 206,
+      "rakuten_warmup_rows": 60,
+      "screen_corroborated_exports": 0,
+      "screen_corroborated_visible_rows": 0,
+      "symbol": "2558",
+      "warmup_expected": 60,
+      "warmup_missing_sessions": []
+    }
+  ],
+  "limitations": [
+    "Raw source presence is not price, volume, calendar or halt certification",
+    "CSV instrument identity depends on the user-supplied filename",
+    "Screenshot corroboration is limited to visible rows and does not prove the export action",
+    "Overlap agreement may share an upstream market-data source and is not independent verification"
+  ],
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "rakuten_index_sha256": "d2621374685b7408b732446489d577779231a0f2053666b315d7aa70037992bd",
+  "role": "rakuten_originals_connected_to_existing_audit_not_quality_certification",
+  "screen_bindings": [
+    {
+      "capture_time": "unknown",
+      "comparisons": [
+        {
+          "date": "2024-05-31",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-28",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-27",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-24",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-23",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-22",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-21",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-20",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-17",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-16",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-15",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-14",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-13",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "csv_directory": "data/raw/manual-rakuten-1306-20261203-v1",
+      "csv_manifest_sha256": "2fb2ca01e9f856cbb5ecbd2e2462be10132db8fe82641836f8f13ceecad977d8",
+      "csv_sha256": "c9e1c62020d28cad768a89b0606588254382962892614b2468c835bf9ecd972c",
+      "export_action_binding": "unconfirmed",
+      "instrument_identity": "corroborated_by_symbol_label_and_15_visible_OHLCV_rows",
+      "interval_label": "日々",
+      "pnl_runs": 0,
+      "price_basis": "CSV is the unadjusted-scale counterpart of the visible adjusted display for visible rows",
+      "qualified_for_real_data": false,
+      "received_at_utc": "2026-12-04T12:44:30Z",
+      "screen_directory": "data/raw/manual-rakuten-1306-screen-20261204-v1",
+      "screen_manifest_sha256": "21918fc7aee8dc9152fdde7291b12ee835ee33905abcc18d5e1251a3534a59e2",
+      "screen_price_display": "修正株価",
+      "screen_sha256": "eae780afe9bed35dba7fc099bea06ac42e8d2518aa7a28a274291991c21487f1",
+      "symbol": "1306",
+      "venue_label": "東証P",
+      "visible_price_transform": {
+        "csv_divisor": "10",
+        "display_quantum": "0.1",
+        "rounding": "ROUND_DOWN"
+      },
+      "visible_rows": 15,
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "capture_time": "unknown",
+      "comparisons": [
+        {
+          "date": "2024-05-31",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-28",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-27",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-24",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-23",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-22",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-21",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-20",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-17",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-16",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-15",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-14",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-13",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "csv_directory": "data/raw/manual-rakuten-1321-20261203-v1",
+      "csv_manifest_sha256": "00e88d4b99f5893a6824086198893c0d405e760989f22d36512d62489f831d9a",
+      "csv_sha256": "0f4cccb749d9413ffbc5f9ebbd7cfbb227c8cdc3f6f6bef7180b775d985c80bb",
+      "export_action_binding": "unconfirmed",
+      "instrument_identity": "corroborated_by_symbol_label_and_15_visible_OHLCV_rows",
+      "interval_label": "日々",
+      "pnl_runs": 0,
+      "price_basis": "CSV is the unadjusted-scale counterpart of the visible adjusted display for visible rows",
+      "qualified_for_real_data": false,
+      "received_at_utc": "2026-12-04T12:44:30Z",
+      "screen_directory": "data/raw/manual-rakuten-1321-screen-20261204-v1",
+      "screen_manifest_sha256": "97697c87118a9d52d5e8a88db9830a44b41c23a67d333c77b2defb1a13aa5044",
+      "screen_price_display": "修正株価",
+      "screen_sha256": "2140f9b19b00614904b77078ad185ee3381115cdc18b990b293de577e421a094",
+      "symbol": "1321",
+      "venue_label": "東証P",
+      "visible_price_transform": {
+        "csv_divisor": "100",
+        "display_quantum": "0.1",
+        "rounding": "ROUND_DOWN"
+      },
+      "visible_rows": 15,
+      "volume_unit_market_scope": "unconfirmed"
+    }
+  ],
+  "screen_index_sha256": "07134ad64b8de678d399287f5a800877364842957419cbd138af20943d2f9412",
+  "snapshot_index_sha256": "72d15a6707675154adf598a0c36361d22f68d32bae6923af84336f76046d97f6",
+  "sources": [
+    {
+      "directory": "data/raw/manual-rakuten-1475-20261203-v1",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "4091f8ea123bea5bb7191e7610e903fea8f0c0f452a7d64fd2ca4ad7bd7b0ae5",
+      "price_adjustment_basis": "raw requested; displayed 2024-03-29 matches JPX raw prices; full file basis not independently confirmed",
+      "qualified_for_real_data": false,
+      "raw_sha256": "ec48bbba0c2a56ccfc2023fa0adb28bbc8e51ca4c6b921cc9185de69caf6c370",
+      "received_at_utc": "2026-12-03T13:57:21.882751+00:00",
+      "symbol": "1475",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1475-20261203-v2",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "4a92b40104a615485f11b9c59da91b51ecd0321ecbc142e96913ee1386a770df",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "fa8a843ba2fbc562c1eb3b5e63b882643e3a382c33db86845b96ba1428c8b876",
+      "received_at_utc": "2026-12-03T14:16:39.683266+00:00",
+      "symbol": "1475",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1475-20261203-v3",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "696f8fd5d0744691405869076a765190bd4211c405126e31d63769fa73706483",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "9b1f66bc4e4744132b22592d312f5ac6be1e36bd09a8b04312c380dbbc9ec161",
+      "received_at_utc": "2026-12-03T14:19:54.295830+00:00",
+      "symbol": "1475",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1475-20261203-v4",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "69f7e4b5e285ee180fb7138ae4128040e9f283729a8943fb2168a6e0bbf05486",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "253443e73bdfb4d71dd8e3feee3a29ce2b750825e9538e751e4a7b0996c0fa52",
+      "received_at_utc": "2026-12-03T14:22:26.770237+00:00",
+      "symbol": "1475",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1306-20261203-v1",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "2fb2ca01e9f856cbb5ecbd2e2462be10132db8fe82641836f8f13ceecad977d8",
+      "price_adjustment_basis": "raw requested; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "c9e1c62020d28cad768a89b0606588254382962892614b2468c835bf9ecd972c",
+      "received_at_utc": "2026-12-03T14:00:03.986070+00:00",
+      "screen_corroboration": {
+        "instrument_identity": "corroborated_by_symbol_label_and_15_visible_OHLCV_rows",
+        "price_basis": "CSV is the unadjusted-scale counterpart of the visible adjusted display for visible rows",
+        "scope": "visible_rows_only_not_export_action",
+        "screen_sha256": "eae780afe9bed35dba7fc099bea06ac42e8d2518aa7a28a274291991c21487f1",
+        "visible_rows": 15
+      },
+      "symbol": "1306",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1306-20261203-v2",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "8ac02d36db02eee73f0c97d282bfb39df389f600c0a9a9cfcfb8727f17393edf",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "3a0be977d32c8e46b9c029af2632b27d918b71f27ac63d9e177cc6290678cb90",
+      "received_at_utc": "2026-12-03T14:16:39.683780+00:00",
+      "symbol": "1306",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1306-20261203-v3",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "4cc74a179333002fe74b0be9359771c4a8eeaef408428217779064a6666cec4b",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "9d553319cff9389fd3c09a642b40b759dd966a43e8d46feb6319983e1d985c32",
+      "received_at_utc": "2026-12-03T14:19:54.296439+00:00",
+      "symbol": "1306",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1306-20261203-v4",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "d946e6360a3c6e2bec5bde9c4f0e03900e3c673e550bad6a5ae45803b779ae22",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "d144680f3327df7f7c508a54de05d47e7764d29934d7f21cebd3139c8febc070",
+      "received_at_utc": "2026-12-03T14:22:26.770835+00:00",
+      "symbol": "1306",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1321-20261203-v1",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "00e88d4b99f5893a6824086198893c0d405e760989f22d36512d62489f831d9a",
+      "price_adjustment_basis": "raw requested; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "0f4cccb749d9413ffbc5f9ebbd7cfbb227c8cdc3f6f6bef7180b775d985c80bb",
+      "received_at_utc": "2026-12-03T14:00:03.987096+00:00",
+      "screen_corroboration": {
+        "instrument_identity": "corroborated_by_symbol_label_and_15_visible_OHLCV_rows",
+        "price_basis": "CSV is the unadjusted-scale counterpart of the visible adjusted display for visible rows",
+        "scope": "visible_rows_only_not_export_action",
+        "screen_sha256": "2140f9b19b00614904b77078ad185ee3381115cdc18b990b293de577e421a094",
+        "visible_rows": 15
+      },
+      "symbol": "1321",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1321-20261203-v2",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "ad227e7b1fddfd1f8a9d9165af7a6d4f3c9a271bd5d0c85d2a89a540fbe46c7f",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "23c1fe5299c096944e73d7ac04aa0d7d0202ba14abbd8848fc303ed2cf78d4a0",
+      "received_at_utc": "2026-12-03T14:16:39.684170+00:00",
+      "symbol": "1321",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1321-20261203-v3",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "3735c6919fe2bf08431e684d47d4cf195b4c7d3f2246cee5781c9a8e30347d1f",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "5d6c813fa5c0503b05d07432d5c86a84ce2bac6934594e5acef53ca43c831292",
+      "received_at_utc": "2026-12-03T14:19:54.296947+00:00",
+      "symbol": "1321",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1321-20261203-v4",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "a2c636619a129a9ad42c7071cb24dc5fb2101b8a2302597562d0365c562b3a35",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "a2bbeaf672ed88781cc1bc5af20cb8f00bad7f372325a07ddeb88d38c6f224e6",
+      "received_at_utc": "2026-12-03T14:22:26.771304+00:00",
+      "symbol": "1321",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1346-20261203-v1",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "94df0dd0853d852dc3c57ec65f92d46b301806b141f04fb61d6820ef3cb231b8",
+      "price_adjustment_basis": "raw requested; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "e7ceda979130f82cd2ef1b99fbce052fad1bcf21f2b90199bab2e86cadd918c1",
+      "received_at_utc": "2026-12-03T14:00:03.988248+00:00",
+      "symbol": "1346",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1346-20261203-v2",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "618082b59ee7c7ab3c73457dd447f5874d405887f3262fc6a687bfed507afe3c",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "d935644cc099ee3fcfc721e94cae9de29ffa0a2a14e2fff29ca9b2ad85a3bd59",
+      "received_at_utc": "2026-12-03T14:16:39.684559+00:00",
+      "symbol": "1346",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1346-20261203-v3",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "4f89729352cea13b828bf1477f9cd30e9c8b15196d5b8da203d074df065cd043",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "ad6e48cb6dea1abd922a96c25be72f7274303593a6a1308dc1cabcdd4b6b68b5",
+      "received_at_utc": "2026-12-03T14:19:54.297389+00:00",
+      "symbol": "1346",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-1346-20261203-v4",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "15391de43e3ea31c38558a005386e2708fcb4af37c9849574086ebe77a62228a",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "7d49a2a68a1b997c88d9d4433e19b5d9abd10f068af83689a7d734477d01531b",
+      "received_at_utc": "2026-12-03T14:22:26.771749+00:00",
+      "symbol": "1346",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-2558-20261203-v1",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "68d1031d1ca56efa634111f28f9459938288e14dc95efda6dfdd25da406f4c96",
+      "price_adjustment_basis": "raw requested; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "4a07cb6cb78d63af338e075bafe2713d8e2525f911d575723712094a129f42f8",
+      "received_at_utc": "2026-12-03T14:00:03.989210+00:00",
+      "symbol": "2558",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-2558-20261203-v2",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "859f8eb47c00596e408b76a511d3c0976129248950bc7c32b427811a0dad4af2",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "c19aee618dbc6ed9d944d79fa4d942ec6e2f63bf65c6c643a76bd70d27948a07",
+      "received_at_utc": "2026-12-03T14:16:39.684924+00:00",
+      "symbol": "2558",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-2558-20261203-v3",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "470d46e77b873c493ab707decd1ffd46cd9840610c5eadae1f006acc16687ae9",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "bb7ea93af7d35fd2028916fc23b3d9982529cac3da25d62b06458a6bfd3a0787",
+      "received_at_utc": "2026-12-03T14:19:54.297837+00:00",
+      "symbol": "2558",
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "directory": "data/raw/manual-rakuten-2558-20261203-v4",
+      "export_at": "unknown",
+      "instrument_identity": "unconfirmed_csv_has_no_symbol",
+      "manifest_sha256": "8a6c46cb36160c9fc554f5eafe6be2bcbc2544fd70e5fe22ef170c500b9519d5",
+      "price_adjustment_basis": "raw; independent verification pending",
+      "qualified_for_real_data": false,
+      "raw_sha256": "406d9a2acc680277032ad4c2780a7c45530ae16f6bdbc77ab42932ee29f99129",
+      "received_at_utc": "2026-12-03T14:22:26.772191+00:00",
+      "symbol": "2558",
+      "volume_unit_market_scope": "unconfirmed"
+    }
+  ]
+}

@@ -1,0 +1,418 @@
+{
+  "role": "partial_official_price_audit",
+  "source_sha256": "66b56b6ac1d3c23c4ca939e8d85df7d4bb4eea62b46f4f6dafa7f2bedf5c32a4",
+  "source_url": "https://www.jpx.co.jp/markets/statistics-equities/daily/tvdivq0000001jan-att/202510.pdf",
+  "source_page_count": 1349,
+  "checked_at": "2026-12-03T11:59:50.664734+00:00",
+  "acquired_at": null,
+  "qualified_for_backtest": false,
+  "rows": [
+    {
+      "symbol": "1475",
+      "date": "2025-10-24",
+      "pdf_page_one_based": 936,
+      "am_ohlc": [
+        337.8,
+        338.5,
+        336.3,
+        338.2
+      ],
+      "pm_ohlc": [
+        338.1,
+        338.7,
+        337.2,
+        337.7
+      ],
+      "daily_ohlc": {
+        "open": 337.8,
+        "high": 338.7,
+        "low": 336.3,
+        "close": 337.7
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2025-10-24",
+      "pdf_page_one_based": 935,
+      "am_ohlc": [
+        3427,
+        3436,
+        3413,
+        3434
+      ],
+      "pm_ohlc": [
+        3435,
+        3439,
+        3424,
+        3425
+      ],
+      "daily_ohlc": {
+        "open": 3427,
+        "high": 3439,
+        "low": 3413,
+        "close": 3425
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2025-10-24",
+      "pdf_page_one_based": 935,
+      "am_ohlc": [
+        50990,
+        51220,
+        50810,
+        51190
+      ],
+      "pm_ohlc": [
+        51190,
+        51300,
+        51080,
+        51170
+      ],
+      "daily_ohlc": {
+        "open": 50990,
+        "high": 51300,
+        "low": 50810,
+        "close": 51170
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1346",
+      "date": "2025-10-24",
+      "pdf_page_one_based": 935,
+      "am_ohlc": [
+        51010,
+        51270,
+        50870,
+        51240
+      ],
+      "pm_ohlc": [
+        51220,
+        51350,
+        51150,
+        51190
+      ],
+      "daily_ohlc": {
+        "open": 51010,
+        "high": 51350,
+        "low": 50870,
+        "close": 51190
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "2558",
+      "date": "2025-10-24",
+      "pdf_page_one_based": 940,
+      "am_ohlc": [
+        29640,
+        29725,
+        29605,
+        29710
+      ],
+      "pm_ohlc": [
+        29710,
+        29800,
+        29685,
+        29755
+      ],
+      "daily_ohlc": {
+        "open": 29640,
+        "high": 29800,
+        "low": 29605,
+        "close": 29755
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2025-10-01",
+      "pdf_page_one_based": 494,
+      "am_ohlc": [
+        3268.0,
+        3272.0,
+        3229.0,
+        3233.0
+      ],
+      "pm_ohlc": [
+        3230.0,
+        3248.0,
+        3230.0,
+        3245.0
+      ],
+      "daily_ohlc": {
+        "open": 3268.0,
+        "high": 3272.0,
+        "low": 3229.0,
+        "close": 3245.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2025-10-01",
+      "pdf_page_one_based": 494,
+      "am_ohlc": [
+        46470.0,
+        46580.0,
+        46040.0,
+        46100.0
+      ],
+      "pm_ohlc": [
+        46080.0,
+        46320.0,
+        46040.0,
+        46250.0
+      ],
+      "daily_ohlc": {
+        "open": 46470.0,
+        "high": 46580.0,
+        "low": 46040.0,
+        "close": 46250.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1346",
+      "date": "2025-10-01",
+      "pdf_page_one_based": 494,
+      "am_ohlc": [
+        46520.0,
+        46610.0,
+        46090.0,
+        46150.0
+      ],
+      "pm_ohlc": [
+        46130.0,
+        46370.0,
+        46100.0,
+        46360.0
+      ],
+      "daily_ohlc": {
+        "open": 46520.0,
+        "high": 46610.0,
+        "low": 46090.0,
+        "close": 46360.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1475",
+      "date": "2025-10-01",
+      "pdf_page_one_based": 495,
+      "am_ohlc": [
+        322.1,
+        322.2,
+        318.1,
+        318.5
+      ],
+      "pm_ohlc": [
+        318.2,
+        319.8,
+        318.1,
+        319.3
+      ],
+      "daily_ohlc": {
+        "open": 322.1,
+        "high": 322.2,
+        "low": 318.1,
+        "close": 319.3
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "2558",
+      "date": "2025-10-01",
+      "pdf_page_one_based": 500,
+      "am_ohlc": [
+        28425.0,
+        28450.0,
+        28355.0,
+        28355.0
+      ],
+      "pm_ohlc": [
+        28345.0,
+        28345.0,
+        28205.0,
+        28215.0
+      ],
+      "daily_ohlc": {
+        "open": 28425.0,
+        "high": 28450.0,
+        "low": 28205.0,
+        "close": 28215.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1306",
+      "date": "2025-10-31",
+      "pdf_page_one_based": 1072,
+      "am_ohlc": [
+        3489.0,
+        3510.0,
+        3470.0,
+        3476.0
+      ],
+      "pm_ohlc": [
+        3475.0,
+        3496.0,
+        3469.0,
+        3492.0
+      ],
+      "daily_ohlc": {
+        "open": 3489.0,
+        "high": 3510.0,
+        "low": 3469.0,
+        "close": 3492.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1321",
+      "date": "2025-10-31",
+      "pdf_page_one_based": 1072,
+      "am_ohlc": [
+        53680.0,
+        54380.0,
+        53660.0,
+        53920.0
+      ],
+      "pm_ohlc": [
+        53960.0,
+        54390.0,
+        53880.0,
+        54390.0
+      ],
+      "daily_ohlc": {
+        "open": 53680.0,
+        "high": 54390.0,
+        "low": 53660.0,
+        "close": 54390.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1346",
+      "date": "2025-10-31",
+      "pdf_page_one_based": 1073,
+      "am_ohlc": [
+        53700.0,
+        54420.0,
+        53700.0,
+        53960.0
+      ],
+      "pm_ohlc": [
+        54010.0,
+        54440.0,
+        53930.0,
+        54440.0
+      ],
+      "daily_ohlc": {
+        "open": 53700.0,
+        "high": 54440.0,
+        "low": 53700.0,
+        "close": 54440.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "1475",
+      "date": "2025-10-31",
+      "pdf_page_one_based": 1073,
+      "am_ohlc": [
+        343.7,
+        345.8,
+        341.9,
+        342.4
+      ],
+      "pm_ohlc": [
+        342.4,
+        344.4,
+        341.7,
+        344.4
+      ],
+      "daily_ohlc": {
+        "open": 343.7,
+        "high": 345.8,
+        "low": 341.7,
+        "close": 344.4
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    },
+    {
+      "symbol": "2558",
+      "date": "2025-10-31",
+      "pdf_page_one_based": 1078,
+      "am_ohlc": [
+        30430.0,
+        30470.0,
+        30380.0,
+        30410.0
+      ],
+      "pm_ohlc": [
+        30450.0,
+        30480.0,
+        30400.0,
+        30480.0
+      ],
+      "daily_ohlc": {
+        "open": 30430.0,
+        "high": 30480.0,
+        "low": 30380.0,
+        "close": 30480.0
+      },
+      "volume": null,
+      "volume_status": "absent_from_source_table",
+      "price_unit": "JPY per unit, contemporaneous quotation",
+      "visually_checked": true
+    }
+  ],
+  "supersedes": "data/results/jpx-20251024-price-audit-v1.json",
+  "visual_reference_sha256": "bc24a8aaf2be86028e8f1ba1ea9bb709ccf740527ec8eb7967a648f7af133e6f"
+}

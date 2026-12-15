@@ -1,0 +1,49 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-24T12:20:17.550203+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 19,
+  "partially_implemented": [
+    "D1.2"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-24-v1.json": "d05c345ffa656f1f606c48f2759d16df6970d5273aca94a32c115ccbaca5b43f",
+    "src/stock_ai/data/extraction_preflight.py": "5436b8748a8e083770defe9ef75fc73b5cfd1f721d6a277ad282daf7278b7001",
+    "tests/test_extraction_preflight.py": "bde58c283e1ce83c50f83e8a0475ad8220ca37a791b7f88d68cfe78c6dd3f720",
+    "docs/multi-etf/extraction-preflight-2026-11-24-v1.md": "f2226ceb40e68e1c396d0bf67a0fc5f1d9b726fb4a1b4409e48d56999d7c9df5"
+  },
+  "completion_scope": "D1.1 evidence envelope and strict validator only; not all market record import or M1 completion",
+  "tests": {
+    "added_passed": 19,
+    "full_passed": 675,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-24-v1.json",
+  "partial_scope": "D1.2 JSON field extraction matching connected to M1; semantic/PIT certification and other formats pending"
+}

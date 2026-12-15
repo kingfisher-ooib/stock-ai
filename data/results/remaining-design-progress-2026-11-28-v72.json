@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T00:12:04.885542+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v71.json": "6ea2d759cd274813a958c86a80e702470359c9e6b804e203ef31745f1760e874",
+    "data/results/progress-separated-2026-11-28-v9.json": "9bd040de3d756a2be40f378d13fdd393fe2426e5787520fde2824573af66f35d",
+    "src/stock_ai/backtest/forward_open_synthetic.py": "3f31cbfeb8c83dd832291b7b9338a0b0e5d3c435359874328853f490eb2f2c38",
+    "tests/test_forward_open_synthetic.py": "a9ebf465af33deb3dc704cd3143fc87360c7ed7203a60ce51870b9d67f354c46",
+    "docs/multi-etf/synthetic-forward-daily-loss-2026-11-28-v1.md": "6dab56121e99af556db7a734e69c3d380164a634d48b3046ea380dc903529c49"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 1,
+    "full_passed": 1130,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v71.json",
+  "partial_scope": "D4.3 synthetic opening replay daily loss guard; strategy, corporate actions and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v9.json"
+}

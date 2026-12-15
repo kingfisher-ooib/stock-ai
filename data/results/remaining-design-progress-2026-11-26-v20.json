@@ -1,0 +1,53 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T22:51:45.155413+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v19.json": "d0c9c8b832de7b0d83827545f917cac942c599e28c02c53f857f0f02dbdb3a30",
+    "tests/test_rehearsal_runner.py": "dee749e92f076460d923eca1ee84940455a4a84cc9e8adcba77d773f797df3d5",
+    "docs/multi-etf/parent-v4-trading-test-2026-11-26-v1.md": "9e04f55da66952afffe54a5e58c362544e25cb48fd0228468549d69aa6fb0d54"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 2,
+    "full_passed": 864,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v19.json",
+  "partial_scope": "D2.2/D2.5 synthetic v4 trading and gap parent integration tested; market evidence and detailed halt persistence pending"
+}

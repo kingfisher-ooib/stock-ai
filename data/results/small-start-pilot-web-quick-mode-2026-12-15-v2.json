@@ -1,0 +1,69 @@
+{
+  "schema": "stock-ai-small-start-pilot-web-quick-mode-audit-1",
+  "audit_date": "2026-12-15",
+  "status": "IMPLEMENTED_AND_VERIFIED_LOCAL_ONLY",
+  "interaction_model": {
+    "normal_entry_fields": [
+      "symbol",
+      "reference_price",
+      "limit_price",
+      "stop_price",
+      "exit_deadline"
+    ],
+    "combined_confirmation": true,
+    "daily_profile_scope": "browser_local_storage_same_day_and_symbol",
+    "daily_profile_expires_next_day": true,
+    "daily_profile_invalidated_after_execution_receipt": true,
+    "full_detail_mode_preserved": true
+  },
+  "safety": {
+    "server_side_engine_unchanged": true,
+    "client_preview_is_not_acceptance_authority": true,
+    "missing_daily_profile_blocks_submission": true,
+    "uncertified_daily_values_must_not_be_inferred": true,
+    "orders_sent": 0,
+    "broker_adapter_calls": 0,
+    "demo_orders_sent": 0,
+    "fund_transfers": 0,
+    "pnl_runs": 0,
+    "research_gate_unchanged": true
+  },
+  "verification": {
+    "focused_tests": {
+      "passed": 32,
+      "failed": 0
+    },
+    "full_tests": {
+      "passed": 1565,
+      "failed": 0
+    },
+    "javascript_syntax": "PASS",
+    "git_diff_check": "PASS",
+    "visual_check": {
+      "quick_fields_visible": 5,
+      "daily_settings_default_hides_non_reusable_fields": true,
+      "full_detail_toggle": "PASS",
+      "console_errors": 0,
+      "console_warnings": 0
+    }
+  },
+  "sha256": {
+    "web_server": "85e4c75f7b7abda6e31eff4d922d7576de46c1e57891b6586535c2075ba941d0",
+    "index_html": "066d223173924992c287f4c7241f673d3d2061a7e243592d450ea3fe0667019b",
+    "base_css": "4a716bace8ae15c4f122fda539468ae485a898d0784c2ad9e5d2d29850f88dbb",
+    "quick_css": "bf3c0ec4387db6b73eb2660e8539e8fb3e1d14bd24507dd383c7045928550675",
+    "app_js": "d6f8320bfc1891534a9c1085c2636d24c9db0dd7f99bd06db4b8e9a9b6ae9468",
+    "web_tests": "a8d633c81edf98f671e359301d26270556fdea66391d3be96f608be2e7a4bc67",
+    "requirements": "085f37926ced8ae1299c5c3ca95ca7a26632550536c08ab9a466d0efad3152b0",
+    "runbook": "a95f5ccb29cb6029e615f50fc53e16fa145ba16213c7b9827c1c9586c82fee86"
+  },
+  "research_progress": {
+    "completed_items": 7,
+    "total_items": 14,
+    "remaining_items": 7,
+    "completion_rate_percent": 50.0,
+    "completed_subitems": 34,
+    "total_subitems": 42,
+    "quick_mode_counted_toward_research_progress": false
+  }
+}

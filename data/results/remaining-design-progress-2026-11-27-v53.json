@@ -1,0 +1,68 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T12:00:51.155564+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v52.json": "23c8004bbdc94279ec6a505ea0260a63cd8a2b627a5464dfbb79a42f6ed8ff26",
+    "data/results/progress-separated-2026-11-27-v8.json": "16ccf141014460e6743a7a158ca4ed2c291c5eb3404f142bd1b897c1dc65eb89",
+    "src/stock_ai/backtest/synthetic_cost_reconciliation.py": "f4feb4627aef48e8e35581c254c3b27fa397e05dd2d882c9f89afa634f38f74d",
+    "src/stock_ai/backtest/timed_parent_guard.py": "38390aaa57e774e12a6a08ee2c529baa82249674bcd72e716ea65c350deb1d73",
+    "src/stock_ai/backtest/rehearsal_runner.py": "c03d3a2379735da001b618adf54654721e3aa3efd435a9eeb3980fd294337ab5",
+    "tests/test_synthetic_cost_reconciliation.py": "3b1fe8e1cd86bc84746f8d175fb3dbf8bc61b0a97b8448b853e9f37e4fa45c5e",
+    "tests/test_timed_parent_guard.py": "a1abe197009f37ee9a1005b142b1af0f5e88f031ef398238045faa56ed3d825d",
+    "tests/test_rehearsal_runner.py": "722d20a4f3a4b600d241a655eff21cfd7fbd6a397d7002879739b83fba949bf0",
+    "docs/multi-etf/timed-parent-cost-reconciliation-2026-11-27-v1.md": "539192004dfe04ca8d874fd2deaf2ccac8a02996c61efba7f1ad1f63a2559b04"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 13,
+    "full_passed": 1028,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v52.json",
+  "partial_scope": "D2.3 and D2.5 timed synthetic parent cost audit and exit stop; market evidence remains unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v8.json"
+}

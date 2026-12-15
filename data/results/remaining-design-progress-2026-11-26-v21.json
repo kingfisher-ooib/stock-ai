@@ -1,0 +1,57 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T22:56:38.703524+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v20.json": "312c7efea74326d75e6949fb024921a6974d2c1429f72e26815a6688abc72f50",
+    "src/stock_ai/backtest/swing_v4_gated.py": "29a93a97d3f0ace9fd00486e9c206248c6092c5965ca1aa18f96215a6b53afee",
+    "src/stock_ai/backtest/experiment_v4.py": "5bd68d4dea165717bd87c615c315b6ee37440f8d40862b30eaab2b069efe5349",
+    "src/stock_ai/backtest/rehearsal_runner.py": "877039b9cca7b6c6fee5d0ff5a31638dfd224ac617991285fa209c588a498ee7",
+    "tests/test_experiment_v4.py": "f8e5a92e0d0f128b012ddd742d1ddf11004020f0de71d3d91bbbba0ceb7f710f",
+    "tests/test_rehearsal_runner.py": "c266b8b33302e3ac3452099d9bb845e916d2000ec66b6ff87936696aab61c394",
+    "docs/multi-etf/v4-gate-stop-evidence-2026-11-26-v1.md": "60a72f52dc8b03cf17d78b840e5d72425561cd2d631b2c3417141c51f8163604"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 2,
+    "full_passed": 866,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v20.json",
+  "partial_scope": "D2.2/D2.5 synthetic gate diagnostics persisted; market evidence and real input contract pending"
+}

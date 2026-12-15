@@ -1,0 +1,87 @@
+{
+  "role": "incremental_coverage_and_blocker_update_not_full_readiness_certification",
+  "created_at": "2026-11-25T23:00:08.210643+00:00",
+  "input_sha256": {
+    "data/results/research-readiness-2026-11-23-v11.json": "29b473fcad662abfa83be58652e3680ae364bea191cfd06ea72d547dbe8cba77",
+    "data/results/readiness-originals-audit-2026-11-23-v1.json": "9e65432d0e1e8362e47fd41eaaf751f3f97ee5cdffa54e052724b288fef1fdcb",
+    "data/results/jquants-free-increment-plan-2026-11-26-v1.json": "884bf793ca5bdbc8d0a2de253c0d74173f75371f3c3af3feef070a169f8ad8c5",
+    "data/raw/jquants-free-increment-20261125T225801244334Z/manifest.json": "b738d7e264f3bd0a2173969bb1c5993adfc1658a343b6d2ba00ecb53df73be14",
+    "data/results/jquants-free-increment-audit-2026-11-26-v1.json": "17de3ee14d5b11f3e126930010e0d45ae87380d3ecf6b876caa7cf959df295d4",
+    "data/results/swing-source-snapshot-index-v4.json": "8c9e532bb5a22d502b1e515329cd4f924e5f5d4696083798398acfbc5ffff7ab",
+    "data/results/swing-fixed-period-coverage-2026-11-26-v5.json": "18442332f8ea32e963312564af8c792c659c1b4e8b353ca267cd7bb84ab8b838"
+  },
+  "prior_readiness_not_reaudited": true,
+  "prior_readiness_changed_code_references": [
+    {
+      "path": "scripts/audit_swing_readiness.py",
+      "expected_sha256": "d8816db576112cea01be56192bf24a42e877a65d257185c0f229dfcf3f67cc5e",
+      "current_sha256": "b188c8d35f230605fa57575b71b6f9fe270602ed1d1302394a05c3831d268e70"
+    },
+    {
+      "path": "tests/test_readiness_audit.py",
+      "expected_sha256": "198a8cccf443e17da3653baf41c502b97480fc47d9da93dc57213adcf2ae152e",
+      "current_sha256": "73e660549c024d410fc912bcf819450544e87be10321dbdfb783038a9b8c8cc6"
+    }
+  ],
+  "inventory": [
+    {
+      "symbol": "1475",
+      "expected_sessions": 698,
+      "raw_available": 490,
+      "raw_missing": 208,
+      "additional_warmup_missing": 60,
+      "combined_missing": 268,
+      "independently_price_checked": 1,
+      "eligible_for_real_pnl": false
+    },
+    {
+      "symbol": "1306",
+      "expected_sessions": 698,
+      "raw_available": 490,
+      "raw_missing": 208,
+      "additional_warmup_missing": 60,
+      "combined_missing": 268,
+      "independently_price_checked": 1,
+      "eligible_for_real_pnl": false
+    },
+    {
+      "symbol": "1321",
+      "expected_sessions": 698,
+      "raw_available": 490,
+      "raw_missing": 208,
+      "additional_warmup_missing": 60,
+      "combined_missing": 268,
+      "independently_price_checked": 1,
+      "eligible_for_real_pnl": false
+    },
+    {
+      "symbol": "1346",
+      "expected_sessions": 698,
+      "raw_available": 490,
+      "raw_missing": 208,
+      "additional_warmup_missing": 60,
+      "combined_missing": 268,
+      "independently_price_checked": 1,
+      "eligible_for_real_pnl": false
+    },
+    {
+      "symbol": "2558",
+      "expected_sessions": 698,
+      "raw_available": 490,
+      "raw_missing": 208,
+      "additional_warmup_missing": 60,
+      "combined_missing": 268,
+      "independently_price_checked": 1,
+      "eligible_for_real_pnl": false
+    }
+  ],
+  "limitations": [
+    "Warmup missing count inherited from 2026-11-23 original-source audit; no new extra warmup observations",
+    "Two changed source/test references prevent treating prior readiness as a current full re-audit",
+    "Full lot, action, distribution, execution, PIT and real input gates remain incomplete"
+  ],
+  "qualified_real_pnl_runs": 0,
+  "new_real_pnl_runs_this_step": 0,
+  "adopted_strategies": [],
+  "untouched_period": null
+}

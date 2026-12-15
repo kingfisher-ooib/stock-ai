@@ -48,7 +48,7 @@ def test_risk_gate_overrides_confident_buy():
     assert not engine.assess(signal, symbol="TEST", equity=100000, daily_pnl=-2000,
                              price=400, stop_price=395).approved
     approved = engine.assess(signal, symbol="TEST", equity=100000, daily_pnl=0,
-                             price=400, stop_price=395)
+                             price=400, stop_price=395, available_cash=100000)
     assert approved.approved and approved.candidate.quantity == 10
     assert approved.candidate.stop_price == 395
 
@@ -66,12 +66,48 @@ def test_round_trip_fee_counts_toward_fixed_trade_loss_budget():
     signal = TradeDecision(action="BUY", confidence=0.99, reason=["test"])
     too_expensive = engine.assess(signal, symbol="TEST", equity=100000,
                                    daily_pnl=0, price=100, stop_price=98,
-                                   estimated_round_trip_fee_yen=110)
+                                   estimated_round_trip_fee_yen=110, available_cash=100000)
     assert not too_expensive.approved
     affordable = engine.assess(signal, symbol="TEST", equity=100000,
                                 daily_pnl=0, price=100, stop_price=98,
-                                estimated_round_trip_fee_yen=20)
+                                estimated_round_trip_fee_yen=20, available_cash=100000)
     assert affordable.approved and affordable.candidate.quantity == 40
+
+
+def test_buy_requires_available_cash_and_reserves_buy_fee():
+    engine=RiskEngine()
+    signal=TradeDecision(action="BUY",confidence=.99,reason=["test"])
+    args=dict(symbol="TEST",equity=100000,daily_pnl=0,price=100,stop_price=99,
+              estimated_round_trip_fee_yen=20,estimated_buy_fee_yen=10)
+    assert not engine.assess(signal,**args).approved
+    assert not engine.assess(signal,available_cash=1009,**args).approved
+    approved=engine.assess(signal,available_cash=1010,**args)
+    assert approved.approved and approved.candidate.quantity==10
+    assert not engine.assess(signal,available_cash=float('nan'),**args).approved
+
+
+@pytest.mark.parametrize('invalid',[0, 1.5, True, float('nan')])
+def test_risk_engine_requires_integer_lot(invalid):
+    with pytest.raises(ValueError):
+        RiskEngine(lot_size=invalid)
+
+
+def test_risk_rejects_invalid_position_quantity_and_cash_types():
+    engine=RiskEngine()
+    buy=TradeDecision(action='BUY',confidence=.99,reason=['test'])
+    sell=TradeDecision(action='SELL',confidence=.99,reason=['test'])
+    args=dict(symbol='TEST',equity=100000,daily_pnl=0,price=100,stop_price=99)
+    for quantity in (1.5,True,float('nan')):
+        assert not engine.assess(sell,current_quantity=quantity,**args).approved
+    assert not engine.assess(buy,available_cash='unknown',**args).approved
+
+
+def test_risk_sizing_never_rounds_cash_up_to_unaffordable_quantity():
+    engine=RiskEngine(lot_size=1)
+    buy=TradeDecision(action='BUY',confidence=1.0,reason=['test'])
+    result=engine.assess(buy,symbol='TEST',equity=100000,daily_pnl=0,
+                         price=100.02,stop_price=99.91998,available_cash=1000.1999999999999)
+    assert result.approved and result.candidate.quantity==9
 
 
 def test_features_exclude_later_bars():

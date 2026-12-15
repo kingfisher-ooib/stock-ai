@@ -1,0 +1,18 @@
+{
+  "schema": "stock-ai-conditional-forward-protocol-1",
+  "protocol_id": "multi_etf_forward_20261201_v1",
+  "candidate_priority": ["1475", "1306", "1321", "1346", "2558"],
+  "methods": ["cash", "hold", "A", "B", "C"],
+  "initial_cash_yen_per_method": 100000,
+  "trade_risk_yen": 100,
+  "scheduled_sessions": 126,
+  "start_rule": "first_session_after_eligibility_and_registration_jst",
+  "reconciliation_sessions_after_end": 10,
+  "extension_rule": "no_extension_for_results_or_trade_count",
+  "eligibility_rule": "all_required_evidence_audited_before_start",
+  "input_source": "timely_observed_data_required",
+  "execution": "research_and_local_paper_only",
+  "qualifies_market_data": false,
+  "authorized_pnl_runs": 0,
+  "authorized_orders": 0
+}

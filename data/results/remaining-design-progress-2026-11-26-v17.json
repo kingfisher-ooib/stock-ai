@@ -1,0 +1,55 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T22:33:01.233672+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v16.json": "52cb4e18b21f3900d936b83b29f393c3ed2e1a289b9668bcbe32455eb520aa5c",
+    "src/stock_ai/data/order_shape_preflight.py": "9b048558ae5045a9123c6e234f737b9ffc241e975efebf602f45461fd037c1ea",
+    "src/stock_ai/backtest/swing_v4_gated.py": "c3a7689e8c3809481acba44672e1349e600ca8006eb150b9c5b3d8ff6aba6643",
+    "tests/test_swing_v4_gated.py": "a6e97064f24801441b64507c76486a4ed83268597919a190afba5e162778f3f6",
+    "docs/multi-etf/swing-v4-sell-gate-2026-11-26-v1.md": "db6feea6686c9a8093b51f90e579b9a2f7ec4658c1562e0a3c59302d9a4035bd"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 4,
+    "full_passed": 849,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v16.json",
+  "partial_scope": "D2.2/D2.5 v4 synthetic order gates; registration, gaps and market evidence pending"
+}

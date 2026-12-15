@@ -1,0 +1,22 @@
+{
+  "role": "secondary_2024_history_probe_not_backtest",
+  "registered_at_utc": "2026-12-03T12:08:35.699369+00:00",
+  "url": "https://stock-databox.net/2024.zip",
+  "source_page": "https://stock-databox.net/data2024.htm",
+  "fixed_candidates": [
+    "1475",
+    "1306",
+    "1321",
+    "1346",
+    "2558"
+  ],
+  "scope": "2024 daily OHLCV candidates; audit and compare only",
+  "max_download_bytes": 64000000,
+  "max_archive_members": 260,
+  "max_total_uncompressed_bytes": 150000000,
+  "retries": 0,
+  "prior_scout": "data/raw/secondary-20240329-20261203-v1/manifest.json",
+  "prior_scout_limit": "One day already inspected; 1306 prices differ from JPX and column units are unconfirmed",
+  "qualified_for_backtest": false,
+  "pnl_runs": 0
+}

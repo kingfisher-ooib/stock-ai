@@ -4,7 +4,10 @@ import json
 
 import pytest
 
-from stock_ai.data.jquants_range import audit_jquants_range
+from stock_ai.data.jquants_range import (audit_jquants_range, audit_range_decision_availability,
+                                         decision_availability_diagnostics)
+from stock_ai.data.preflight_summary import summarize_blocked_checks
+from stock_ai.data.jquants_history import observed_jquants_history, merge_observed_jquants_histories
 from stock_ai.data.official_inventory import CANDIDATES
 
 SESSIONS = ['2025-10-20','2025-10-21','2025-10-22']
@@ -76,6 +79,88 @@ def test_multiday_reproducible_and_missing_day_is_not_removed(snapshot):
     assert all(i['expected'] == 3 and i['missing_sessions'] == [SESSIONS[1]]
                for i in result['inventory'].values())
     assert {p.name:p.read_bytes() for p in snapshot.iterdir()} == before
+
+
+def test_observed_history_does_not_use_future_observations(snapshot):
+    args=dict(manifest_sha256=sha(snapshot/'manifest.json'),sessions=SESSIONS,
+              audit_as_of='2026-11-21T11:00:00+00:00')
+    earlier=observed_jquants_history(snapshot,decision_at='2025-10-22T07:00:00+00:00',**args)
+    assert earlier.bars==() and len(earlier.unavailable_sessions)==15
+    observed=observed_jquants_history(snapshot,decision_at='2026-11-21T10:00:01+00:00',**args)
+    assert len(observed.bars)==10 and len(observed.unavailable_sessions)==5
+    assert all(row.open==100 and row.volume==1000 for row in observed.bars)
+    assert observed.qualified_for_real_data is False
+    assert observed==observed_jquants_history(snapshot,decision_at='2026-11-21T10:00:01+00:00',**args)
+
+
+def test_intraday_daily_bar_never_becomes_completed_history(snapshot):
+    edit_manifest(snapshot,lambda m:m['requests'][0].update(
+        requested_at='2025-10-22T06:59:57+00:00',observed_at='2025-10-22T06:59:59+00:00'))
+    with pytest.raises(ValueError,match='requested before daily bar was available'):
+        observed_jquants_history(snapshot,manifest_sha256=sha(snapshot/'manifest.json'),sessions=SESSIONS,
+            audit_as_of='2026-11-21T11:00:00+00:00',decision_at='2026-11-21T10:00:01+00:00')
+
+
+def test_observed_history_rejects_changed_source_and_future_decision(snapshot):
+    args=dict(manifest_sha256=sha(snapshot/'manifest.json'),sessions=SESSIONS,
+              audit_as_of='2026-11-21T11:00:00+00:00')
+    with pytest.raises(ValueError,match='decision after audit'):
+        observed_jquants_history(snapshot,decision_at='2026-11-21T11:00:01+00:00',**args)
+    (snapshot/'1475.json').write_text('{}')
+    with pytest.raises(ValueError,match='SHA'):
+        observed_jquants_history(snapshot,decision_at='2026-11-21T10:00:01+00:00',**args)
+
+
+def test_merge_observed_history_preserves_missing_and_rejects_duplicate(snapshot):
+    history=observed_jquants_history(snapshot,manifest_sha256=sha(snapshot/'manifest.json'),sessions=SESSIONS,
+              audit_as_of='2026-11-21T11:00:00+00:00',decision_at='2026-11-21T10:00:01+00:00')
+    extended=['2025-10-17',*SESSIONS]
+    merged=merge_observed_jquants_histories([history],sessions=extended)
+    assert len(merged.bars)==10 and len(merged.unavailable_sessions)==10
+    assert merged.source_manifests==history.source_manifests and merged.qualified_for_real_data is False
+    with pytest.raises(ValueError,match='duplicate source'):
+        merge_observed_jquants_histories([history,history],sessions=extended)
+
+
+def test_observed_history_keeps_provider_no_trade_distinct_from_missing(snapshot):
+    edit_payload(snapshot,lambda p:p['data'][0].update({k:None for k in ('O','H','L','C','Vo','Va')}))
+    history=observed_jquants_history(snapshot,manifest_sha256=sha(snapshot/'manifest.json'),sessions=SESSIONS,
+              audit_as_of='2026-11-21T11:00:00+00:00',decision_at='2026-11-21T10:00:01+00:00')
+    assert ('1475',SESSIONS[0]) in history.no_trade_unverified
+    assert ('1475',SESSIONS[1]) in history.unavailable_sessions
+    assert all((r.symbol,r.session)!=('1475',SESSIONS[0]) for r in history.bars)
+
+
+def test_decision_availability_does_not_retroactively_use_late_snapshot(snapshot):
+    args = dict(manifest_sha256=sha(snapshot/'manifest.json'), sessions=SESSIONS,
+                as_of='2026-11-21T11:00:00+00:00')
+    result = audit_range_decision_availability(snapshot, **args)
+    assert result == audit_range_decision_availability(snapshot, **args)
+    assert result['qualified_for_real_data'] is False and result['pnl_runs'] == 0
+    assert all([r['status'] for r in item['sessions']] == [
+        'not_observed_by_decision', 'missing_source_record', 'not_observed_by_decision']
+        for item in result['inventory'])
+    assert 'ohlc' not in json.dumps(result) and 'volume' not in json.dumps(result)
+    summary = summarize_blocked_checks(decision_availability_diagnostics(result))
+    assert summary['status'] == 'ALL_EXCLUDED' and summary['pnl_runs'] == 0
+    assert all('not_observed_by_decision' in item['findings'][5]['reason_code']
+               for item in summary['inventory'])
+
+
+def test_decision_availability_keeps_no_trade_and_source_integrity(snapshot):
+    def no_trade(payload):
+        payload['data'] = payload['data'][:1]
+        payload['data'][0].update({k: None for k in ('O','H','L','C','Vo','Va')})
+    edit_payload(snapshot, no_trade)
+    edit_manifest(snapshot, lambda m: m['requests'][0].update(
+        requested_at='2025-10-20T07:00:00+00:00', observed_at='2025-10-20T07:00:00+00:00'))
+    args = dict(manifest_sha256=sha(snapshot/'manifest.json'), sessions=SESSIONS,
+                as_of='2026-11-21T11:00:00+00:00')
+    result = audit_range_decision_availability(snapshot, **args)
+    assert result['inventory'][0]['sessions'][0]['status'] == 'provider_no_trade_unverified'
+    (snapshot/'1475.json').write_text('{}')
+    with pytest.raises(ValueError, match='SHA'):
+        audit_range_decision_availability(snapshot, **args)
 
 
 def test_valid_pagination_chain(snapshot):

@@ -1,0 +1,22 @@
+[
+  {"symbol":"1475","directory":"data/raw/manual-rakuten-1475-20261203-v1","manifest_sha256":"4091f8ea123bea5bb7191e7610e903fea8f0c0f452a7d64fd2ca4ad7bd7b0ae5"},
+  {"symbol":"1475","directory":"data/raw/manual-rakuten-1475-20261203-v2","manifest_sha256":"4a92b40104a615485f11b9c59da91b51ecd0321ecbc142e96913ee1386a770df"},
+  {"symbol":"1475","directory":"data/raw/manual-rakuten-1475-20261203-v3","manifest_sha256":"696f8fd5d0744691405869076a765190bd4211c405126e31d63769fa73706483"},
+  {"symbol":"1475","directory":"data/raw/manual-rakuten-1475-20261203-v4","manifest_sha256":"69f7e4b5e285ee180fb7138ae4128040e9f283729a8943fb2168a6e0bbf05486"},
+  {"symbol":"1306","directory":"data/raw/manual-rakuten-1306-20261203-v1","manifest_sha256":"2fb2ca01e9f856cbb5ecbd2e2462be10132db8fe82641836f8f13ceecad977d8"},
+  {"symbol":"1306","directory":"data/raw/manual-rakuten-1306-20261203-v2","manifest_sha256":"8ac02d36db02eee73f0c97d282bfb39df389f600c0a9a9cfcfb8727f17393edf"},
+  {"symbol":"1306","directory":"data/raw/manual-rakuten-1306-20261203-v3","manifest_sha256":"4cc74a179333002fe74b0be9359771c4a8eeaef408428217779064a6666cec4b"},
+  {"symbol":"1306","directory":"data/raw/manual-rakuten-1306-20261203-v4","manifest_sha256":"d946e6360a3c6e2bec5bde9c4f0e03900e3c673e550bad6a5ae45803b779ae22"},
+  {"symbol":"1321","directory":"data/raw/manual-rakuten-1321-20261203-v1","manifest_sha256":"00e88d4b99f5893a6824086198893c0d405e760989f22d36512d62489f831d9a"},
+  {"symbol":"1321","directory":"data/raw/manual-rakuten-1321-20261203-v2","manifest_sha256":"ad227e7b1fddfd1f8a9d9165af7a6d4f3c9a271bd5d0c85d2a89a540fbe46c7f"},
+  {"symbol":"1321","directory":"data/raw/manual-rakuten-1321-20261203-v3","manifest_sha256":"3735c6919fe2bf08431e684d47d4cf195b4c7d3f2246cee5781c9a8e30347d1f"},
+  {"symbol":"1321","directory":"data/raw/manual-rakuten-1321-20261203-v4","manifest_sha256":"a2c636619a129a9ad42c7071cb24dc5fb2101b8a2302597562d0365c562b3a35"},
+  {"symbol":"1346","directory":"data/raw/manual-rakuten-1346-20261203-v1","manifest_sha256":"94df0dd0853d852dc3c57ec65f92d46b301806b141f04fb61d6820ef3cb231b8"},
+  {"symbol":"1346","directory":"data/raw/manual-rakuten-1346-20261203-v2","manifest_sha256":"618082b59ee7c7ab3c73457dd447f5874d405887f3262fc6a687bfed507afe3c"},
+  {"symbol":"1346","directory":"data/raw/manual-rakuten-1346-20261203-v3","manifest_sha256":"4f89729352cea13b828bf1477f9cd30e9c8b15196d5b8da203d074df065cd043"},
+  {"symbol":"1346","directory":"data/raw/manual-rakuten-1346-20261203-v4","manifest_sha256":"15391de43e3ea31c38558a005386e2708fcb4af37c9849574086ebe77a62228a"},
+  {"symbol":"2558","directory":"data/raw/manual-rakuten-2558-20261203-v1","manifest_sha256":"68d1031d1ca56efa634111f28f9459938288e14dc95efda6dfdd25da406f4c96"},
+  {"symbol":"2558","directory":"data/raw/manual-rakuten-2558-20261203-v2","manifest_sha256":"859f8eb47c00596e408b76a511d3c0976129248950bc7c32b427811a0dad4af2"},
+  {"symbol":"2558","directory":"data/raw/manual-rakuten-2558-20261203-v3","manifest_sha256":"470d46e77b873c493ab707decd1ffd46cd9840610c5eadae1f006acc16687ae9"},
+  {"symbol":"2558","directory":"data/raw/manual-rakuten-2558-20261203-v4","manifest_sha256":"8a6c46cb36160c9fc554f5eafe6be2bcbc2544fd70e5fe22ef170c500b9519d5"}
+]

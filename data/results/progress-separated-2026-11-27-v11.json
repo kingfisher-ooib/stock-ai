@@ -1,0 +1,181 @@
+{
+  "role": "separate_implementation_and_market_evidence_status",
+  "created_at": "2026-11-27T12:55:23.265444+00:00",
+  "design": {
+    "defined": 20,
+    "total": 20,
+    "note": "仕様定義済みは実装または市場証拠の合格を意味しない"
+  },
+  "implementation": {
+    "legacy_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5"
+    ],
+    "legacy_complete_count": 6,
+    "legacy_incomplete_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D1.5",
+      "D2.1",
+      "D2.2",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "legacy_incomplete_count": 14,
+    "scope_note": "旧完了6件には合成専用の実装完了を含み、市場適格を意味しない",
+    "newly_completed_components": [
+      {
+        "item": "D1.5",
+        "component": "blocked diagnostics to fixed 450-slot parent registration",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "independently audited market PASS path"
+      },
+      {
+        "item": "D4.1",
+        "component": "synthetic forward fixed config, strategy and primary cost validation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "live data, evidence, state and actual-market preflight integration"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic PASS/BLOCKED/OUT_OF_SCOPE aggregation with required logical AND",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic diagnostics to fixed parent registration and shared trial ledger",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D2.2",
+        "component": "multi-symbol frozen orders, gaps, cash reservation and known lot-change synthetic integration tests",
+        "status": "tested",
+        "full_item_complete": false,
+        "remaining": "dated action information provenance and actual-market execution evidence"
+      },
+      {
+        "item": "D2.2",
+        "component": "time-bound synthetic action and price-band declarations before corporate and v4 rehearsal",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "mandatory binding to parent trial registry and independently verified market evidence"
+      },
+      {
+        "item": "D2.2",
+        "component": "timed synthetic action and band gate pinned to parent trial and v4 engine",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market evidence, validated publication times and non-scenario legacy paths"
+      },
+      {
+        "item": "D2.3",
+        "component": "timed synthetic parent independent fill cost and reservation reconciliation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution and evidence; other legacy execution paths"
+      },
+      {
+        "item": "D2.5",
+        "component": "timed synthetic parent unexecutable exit STOPPED without completed metrics",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market execution and evidence; other legacy execution paths"
+      },
+      {
+        "item": "D2.4",
+        "component": "synthetic parent scenario evidence references bound to pinned snapshot sources",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "evidence content and publication timing, market fill feasibility, conditional research approval"
+      },
+      {
+        "item": "D4.3",
+        "component": "optional in-memory synthetic observation source SHA-256 checking with permanent stop on mismatch",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "durable source custody, independently verified timing, continuous snapshots and state/cash consistency"
+      },
+      {
+        "item": "D2.3",
+        "component": "bind synthetic cost audit values to fixed config and pin cost checker for scenario parent",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market costs and execution evidence; non-scenario legacy paths"
+      }
+    ],
+    "synthetic_or_blocked_core_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5",
+      "D1.5",
+      "D2.2",
+      "D2.3",
+      "D2.5"
+    ],
+    "synthetic_or_blocked_core_complete_count": 10,
+    "synthetic_or_blocked_core_remaining_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D2.1",
+      "D2.4",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "synthetic_or_blocked_core_remaining_count": 10,
+    "synthetic_core_scope_note": "合成・停止経路のコアのみ。時点付き親経路以外、実市場の原本・約定根拠・PASS経路は未完了。"
+  },
+  "market_evidence": {
+    "candidates": 5,
+    "eligible_candidates": 0,
+    "raw_fixed_sessions_per_candidate": 492,
+    "fixed_missing_per_candidate": 206,
+    "extra_warmup_missing_per_candidate": 60,
+    "note": "市場証拠は項目数ではなく候補・資料別に管理"
+  },
+  "experiment": {
+    "parent_id": "blocked_market_20261127_v1",
+    "slots_excluded": 450,
+    "authorized_runs": 0,
+    "pnl_runs": 0,
+    "adopted_strategies": []
+  },
+  "input_sha256": {
+    "data/results/progress-separated-2026-11-27-v10.json": "fe3a1bdaacf86f01571f4ea402164ee14e5a98e14ba776ebcd99f0c38d2f7135",
+    "src/stock_ai/backtest/execution_cost_check.py": "1cecff9e5a9ced11a55c27276749ea8df3b904448aeb6d005cc076550d1f86c5",
+    "src/stock_ai/backtest/scenario_parent_runner.py": "f54096d7aa07bb76998030183d93f2edfa59535d2af1c2d8f858e79f2f0ca846",
+    "tests/test_execution_cost_check.py": "059f3ee457c35cc540c628c3ee2c039a0271f9a3e4b47481eecd1fa1e0fbbbc9",
+    "tests/test_rehearsal_runner.py": "4d8f88eb78aff2d242cd112cc90976e612a39264da03f32b87b33c77ca1033b1",
+    "tests/test_scenario_parent_runner.py": "ffe701f9ca493e332fec5d16d49dbd4e6120ac1c32f5b6195ecf8757da4c1d7e",
+    "docs/multi-etf/cost-config-binding-2026-11-27-v1.md": "a62a0285182481dd215d8bcdb5be8db66cd101d9a421468734f2068eb81f1b18"
+  },
+  "tests": {
+    "passed": 1040,
+    "failed": 0
+  },
+  "qualified_for_real_data": false,
+  "supersedes": "data/results/progress-separated-2026-11-27-v10.json"
+}

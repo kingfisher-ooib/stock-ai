@@ -1,0 +1,32 @@
+{
+  "schema": "stock-ai-marketspeed-weekday-schedule-repair-1",
+  "observed_at_jst": "2026-12-14T16:27:24+09:00",
+  "missed_observation_date": "2026-12-14",
+  "finding": {
+    "intended_schedule": "Monday through Friday at 15:25 JST",
+    "configured_launchd_weekdays_before": [2, 3, 4, 5, 6],
+    "effective_schedule_before": "Tuesday through Saturday at 15:25 JST",
+    "launchd_runs_before_repair": 2,
+    "today_output_directories": 0,
+    "last_log_write_before_repair": "2026-12-12T15:25:08+09:00"
+  },
+  "repair": {
+    "configured_launchd_weekdays_after": [1, 2, 3, 4, 5],
+    "effective_schedule_after": "Monday through Friday at 15:25 JST",
+    "template": "automation/launchd/com.yuki.stock-pj.marketspeed-forward-capture.plist.template",
+    "template_sha256": "5b2b195db2a370f990b1fa0558cb96852aaaa102d2f5beae02b5985261be33c2",
+    "installed_plist": "/Users/yuki/Library/LaunchAgents/com.yuki.stock-pj.marketspeed-forward-capture.plist",
+    "installed_plist_sha256": "5b2b195db2a370f990b1fa0558cb96852aaaa102d2f5beae02b5985261be33c2",
+    "launchd_rebootstrapped": true,
+    "launchd_runs_after_repair": 0,
+    "regression_test_added": true
+  },
+  "today_capture_status": "NOT_STARTED",
+  "today_capture_reason": "The Monday calendar event was absent before the repair; the fixed 15:55 deadline had already passed when diagnosed.",
+  "next_scheduled_event_jst": "2026-12-15T15:25:00+09:00",
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false
+}

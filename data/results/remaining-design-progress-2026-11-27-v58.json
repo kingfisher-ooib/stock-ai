@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T13:34:12.883592+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v57.json": "8c92c7fca0c1abbf3c34d69090ef600680c83c82bf12e959a57748046917d893",
+    "data/results/progress-separated-2026-11-27-v13.json": "c26f5ec5e98285bef748f1c37653a402ab1cfaf037744bbeab17c087fb1f04a0",
+    "src/stock_ai/backtest/positions_v3.py": "9fd4de5e6e19e4670038f8a11fa33b85622d7301a6e0799e366a545e7ec87d37",
+    "tests/test_positions_v3.py": "c5e0e46aad775d101bdaf23ad849f1964a1082e6de61f1b2a93543e0fef806cd",
+    "docs/multi-etf/portfolio-ownership-integrity-2026-11-27-v1.md": "80a74c1bcbbc99f4881ee2008029d25099d49bbb7eb543d832e85ea0782d2449"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 10,
+    "full_passed": 1059,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v57.json",
+  "partial_scope": "D2.5 synthetic position ownership and split-adjusted trade reconciliation; market evidence remains unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v13.json"
+}

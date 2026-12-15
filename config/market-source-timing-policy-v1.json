@@ -1,0 +1,12 @@
+{
+  "schema": "stock-ai-market-source-timing-policy-1",
+  "policy_id": "multi_etf_historical_publication_version_gate_v1",
+  "required_evidence_pins": ["readiness", "rakuten_index", "official_daily_price", "official_daily_stock_report"],
+  "publication_requirement": "independently_verified_historical_publication_time",
+  "version_requirement": "independently_verified_version_available_at_each_decision",
+  "retrieval_time_is_publication_time": false,
+  "pdf_metadata_is_publication_time": false,
+  "unknown_action": "stop_before_observation_state_execution_or_metrics",
+  "qualified_for_real_data": false,
+  "registered_at": "2026-12-05T09:05:00+09:00"
+}

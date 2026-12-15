@@ -1,0 +1,53 @@
+{
+  "role": "secondary_2024_quality_diagnostic_not_market_certification",
+  "as_of": "2026-12-03T12:12:57.700073+00:00",
+  "plan_sha256": "a73dbcf9273308ad09793abca7a5f0ea0a6806e4a96eacd28d0f3b24a878a029",
+  "archive_sha256": "bedadb655ad4408b023bbbffe4ad0f1c0edd82296ada0e1095f29c64911c0abc",
+  "calendar_sha256": "709da30dc5203d587975a55ffd10561b03ff60b63da48467dd8ed9641e006396",
+  "snapshot_index_sha256": "72d15a6707675154adf598a0c36361d22f68d32bae6923af84336f76046d97f6",
+  "expected_sessions": 245,
+  "secondary_sessions": 245,
+  "counts_by_symbol": {
+    "1475": 242,
+    "1306": 244,
+    "1321": 245,
+    "1346": 240,
+    "2558": 243
+  },
+  "primary_overlap_matches": {
+    "1321": 84,
+    "1346": 79,
+    "2558": 83,
+    "1306": 8
+  },
+  "primary_overlap_differences": {
+    "1306": 75,
+    "1475": 82
+  },
+  "jpx_march_candidate_matches": {
+    "1321": 20,
+    "1346": 20,
+    "1475": 20,
+    "2558": 20,
+    "1306": 3
+  },
+  "jpx_march_candidate_differences": {
+    "1306": 17
+  },
+  "jpx_march_visually_checked_rows_in_original_manifest": 7,
+  "different_price_fields": {
+    "close": 103,
+    "high": 111,
+    "low": 106,
+    "open": 108
+  },
+  "invalid_price_rows": 9,
+  "volume_unit": "unconfirmed",
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "Secondary source and historical revision time not authenticated",
+    "Volume units and coverage are unconfirmed and never used",
+    "Price agreement does not establish historical availability or execution"
+  ]
+}

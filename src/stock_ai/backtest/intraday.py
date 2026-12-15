@@ -44,8 +44,11 @@ def run_intraday_sma_baseline(
     bars: Sequence[dict], *, start_date: str, end_date: str,
     bps_per_side: float = 5.0, fee_yen_per_side: float = 0.0,
     initial_equity: float = 100_000.0, signal_name: str = "trend",
+    synthetic_rehearsal: bool = False,
 ) -> BacktestResult:
-    """Use prior close features, hypothetical open/stop/close fills and fee-aware sizing."""
+    """Run the legacy fill model only for explicitly labelled synthetic fixtures."""
+    if synthetic_rehearsal is not True:
+        raise ValueError("legacy intraday execution is synthetic rehearsal only")
     if (start_date > end_date or not isfinite(bps_per_side) or bps_per_side < 0
             or not isfinite(fee_yen_per_side) or fee_yen_per_side < 0
             or not isfinite(initial_equity) or initial_equity <= 0):
@@ -94,7 +97,8 @@ def run_intraday_sma_baseline(
         protected_exit = stop_reference * (1 - impact)
         assessment = engine.assess(buy_signal, symbol="1475", equity=equity,
                                    daily_pnl=0, price=entry, stop_price=protected_exit,
-                                   estimated_round_trip_fee_yen=2 * fee_yen_per_side)
+                                   estimated_round_trip_fee_yen=2 * fee_yen_per_side,
+                                   available_cash=equity, estimated_buy_fee_yen=fee_yen_per_side)
         if not assessment.approved:
             result.skip("risk_rejected:" + assessment.reason)
             continue

@@ -1,0 +1,66 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T00:47:14.073980+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v73.json": "51d73106a3c0a8e0e868673006bc6b19be2b7792b6be93393d2809ea481ee980",
+    "data/results/progress-separated-2026-11-28-v11.json": "eb700896df1194c1c9a6117fb113a2a467520fbcf3e91618ecd637cd15128150",
+    "src/stock_ai/backtest/forward_decision_synthetic.py": "09b306946900a9d9d64b5b7523f1f7f5889caa02fd61b732766b1f28e5d57210",
+    "src/stock_ai/backtest/forward_checkpoint_replay_synthetic.py": "2e792b009464f1bc1c712b47055bd40b2b87a90aa812282067f535a15bd21958",
+    "tests/test_forward_decision_synthetic.py": "78ae6dce9f8ddcd5a75b29abf0bc3cb430a6c777e3fb29a069625cee29b179ca",
+    "tests/test_forward_checkpoint_replay_synthetic.py": "cccf8f14c5dbf3642a529ac0dffa0ae29b17ad537e70031615cf171f50fed5cf",
+    "docs/multi-etf/synthetic-forward-strategy-decision-2026-11-28-v1.md": "ef8e3fd59f30951803675f5e802d4f1f0403499063e0e7de0b6445f63fcc2f96"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 6,
+    "full_passed": 1138,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v73.json",
+  "partial_scope": "D4.1 fixed A/B/C synthetic decisions connected to optional checkpoint replay; atomic state, corporate events and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v11.json"
+}

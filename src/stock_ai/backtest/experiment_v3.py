@@ -62,7 +62,7 @@ def _code_hashes():
     root=Path(__file__).resolve().parents[3]
     names=['backtest/experiment_v3.py','backtest/evaluation_v3.py','backtest/swing_v3.py',
            'backtest/terminal_v3.py','backtest/positions_v3.py','backtest/cash_v3.py',
-           'backtest/entitlement_v3.py','data/swing_v3_schema.py','backtest/swing.py',
+           'backtest/entitlement_v3.py','data/swing_v3_schema.py','data/signal_history.py','backtest/swing.py',
            'features/technical.py']
     paths=[root/'src/stock_ai'/name for name in names]
     paths += [root/name for name in ('pyproject.toml','uv.lock','scripts/run_synthetic_swing_v3.py') if (root/name).is_file()]

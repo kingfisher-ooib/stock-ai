@@ -1,0 +1,55 @@
+{
+  "role": "manual_price_provenance_not_price_or_market_certification",
+  "original_sha256": "66b56b6ac1d3c23c4ca939e8d85df7d4bb4eea62b46f4f6dafa7f2bedf5c32a4",
+  "manifest_sha256": "430cb6baed92a6b404e1f26bc6d74f91edab12b61801ffe5e765d1dd0f264b13",
+  "audit_sha256": "449c2e42fe6631f01aa342c2edf5b80f4236d17c62100e003255cb55b770f64d",
+  "observed_at": "2026-11-21T12:55:00+00:00",
+  "checked_at": "2026-11-21T13:16:12.314505+00:00",
+  "acquisition_time_confirmed": false,
+  "declared_page_count": 1349,
+  "rows": [
+    {
+      "symbol": "1475",
+      "date": "2025-10-24",
+      "declared_page": 936,
+      "volume_status": "unconfirmed",
+      "status": "BLOCKED"
+    },
+    {
+      "symbol": "1306",
+      "date": "2025-10-24",
+      "declared_page": 935,
+      "volume_status": "unconfirmed",
+      "status": "BLOCKED"
+    },
+    {
+      "symbol": "1321",
+      "date": "2025-10-24",
+      "declared_page": 935,
+      "volume_status": "unconfirmed",
+      "status": "BLOCKED"
+    },
+    {
+      "symbol": "1346",
+      "date": "2025-10-24",
+      "declared_page": 935,
+      "volume_status": "unconfirmed",
+      "status": "BLOCKED"
+    },
+    {
+      "symbol": "2558",
+      "date": "2025-10-24",
+      "declared_page": 940,
+      "volume_status": "unconfirmed",
+      "status": "BLOCKED"
+    }
+  ],
+  "status": "BLOCKED",
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "PDF contents, page count, source authenticity and visual declarations not independently verified",
+    "OHLC does not establish volume or historical publication time",
+    "Manifest SHA was computed at this audit and has no independent prior anchor"
+  ]
+}

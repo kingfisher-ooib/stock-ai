@@ -18,6 +18,7 @@ from stock_ai.backtest.positions_v3 import (
 from stock_ai.backtest.swing import SwingConfig, signal
 from stock_ai.backtest.terminal_v3 import TerminalPolicy, execute_final_open, liquidate_terminal
 from stock_ai.data.swing_v3_schema import Snapshot, instant, validate_snapshot
+from stock_ai.data.signal_history import build_signal_history
 
 
 def _decimal(value):
@@ -53,20 +54,7 @@ def run_swing_v3(snapshot, *, as_of, source_blobs, strategy, priority, config=No
     curve=[];frames=[];stages=[];rejections=[];stops={};previous=initial
 
     def history(symbol,day):
-        cutoff=instant(day+'T07:00:00Z')
-        bars=sorted((b for b in snapshot.bars if b.symbol==symbol and b.session_date<=day),key=lambda b:b.session_date)
-        if len(bars)<60 or any(instant(b.available_at)>cutoff for b in bars):
-            raise ValueError('decision history unavailable at cutoff')
-        result=[dict(bar_date=b.session_date,**{k:float(getattr(b,k)) for k in ('open','high','low','close','volume')}) for b in bars]
-        for s in snapshot.splits:
-            if s.symbol==symbol and s.market_switch_date<=day:
-                if instant(s.available_at)>cutoff:
-                    raise ValueError('split history not known at cutoff')
-                for b in result:
-                    if b['bar_date']<s.market_switch_date:
-                        for k in ('open','high','low','close'):b[k]/=float(s.ratio_new_per_old)
-                        b['volume']*=float(s.ratio_new_per_old)
-        return result
+        return build_signal_history(bars=snapshot.bars,splits=snapshot.splits,symbol=symbol,decision_day=day)
 
     def build_buys(state,day,target,equity,hold=False):
         remaining=available_cash(snapshot,state.cash,as_of=day+'T07:00:00Z')
@@ -119,6 +107,8 @@ def run_swing_v3(snapshot, *, as_of, source_blobs, strategy, priority, config=No
                     stages=tuple(stages),rejections=tuple(rejections),complete=False)
 
     if strategy=='hold':portfolio=build_buys(portfolio,days[first-1],start,initial,hold=True)
+    elif strategy in ('A','B','C'):
+        portfolio=build_buys(portfolio,days[first-1],start,initial)
     for index in range(first,len(days)):
         day=days[index];opening=day+'T00:00:00Z';closing=day+'T07:00:00Z'
         if any(e.ex_session==day for e in snapshot.entitlements):

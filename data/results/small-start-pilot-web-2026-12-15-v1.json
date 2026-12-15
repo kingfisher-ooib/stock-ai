@@ -1,0 +1,73 @@
+{
+  "schema": "stock-ai-small-start-pilot-web-audit-1",
+  "audit_date": "2026-12-15",
+  "status": "IMPLEMENTED_AND_VERIFIED_LOCAL_ONLY",
+  "scope": {
+    "bind_address": "127.0.0.1",
+    "default_port": 8765,
+    "external_assets": 0,
+    "broker_adapters": 0,
+    "gui_order_automation": 0,
+    "orders_sent": 0,
+    "demo_orders_sent": 0,
+    "fund_transfers": 0,
+    "pnl_runs": 0,
+    "research_gate_unchanged": true
+  },
+  "verification": {
+    "focused_tests": {
+      "command": ".venv/bin/python -m pytest -q tests/test_small_start_manual_pilot.py tests/test_small_start_web.py",
+      "passed": 31,
+      "failed": 0
+    },
+    "full_tests": {
+      "command": ".venv/bin/python -m pytest -q",
+      "passed": 1564,
+      "failed": 0
+    },
+    "git_diff_check": "PASS",
+    "visual_check": {
+      "browser": "local in-app browser",
+      "views_checked": [
+        "preflight",
+        "receipt",
+        "history"
+      ],
+      "console_errors": 0,
+      "console_warnings": 0,
+      "narrow_viewport_layout": "PASS"
+    }
+  },
+  "safety_controls": [
+    "existing manual pilot engine is the sole READY/BLOCKED authority",
+    "loopback-only bind is enforced",
+    "same-origin and per-process token are required for POST",
+    "JSON is limited to 256 KiB and duplicate keys are rejected",
+    "ticket paths and intent IDs are length-bounded and filename-safe",
+    "ticket and receipt files use exclusive creation and mode 0600",
+    "broker order IDs are SHA-256 hashed in the browser",
+    "no broker API, GUI order automation, or PnL inference is present"
+  ],
+  "sha256": {
+    "policy": "6740b6382c47ae5f388d945b752985931783e8f5dcec29b2cd2e9b8314b4a18e",
+    "manual_engine": "fde93869080af4dab6bd1d14a6f2bc673c73c3e70ea6da32a549ed3cc0d1bd42",
+    "web_server": "3c393ab6c1f721b0e3f075e44ba1e1f042048d9133b6500dbc07bef9ce70a058",
+    "index_html": "a8e9b2f15dfa7da5d47dd890f9d613a1eb01a4b2586e45c9e09af4ebc18751c4",
+    "app_css": "4a716bace8ae15c4f122fda539468ae485a898d0784c2ad9e5d2d29850f88dbb",
+    "app_js": "70387f0ebba1977813601d537ce791c91d21271eda33538cf7063b7694f46e8e",
+    "launcher": "3be9397169828ed8069f78e3209ea20fd90cd4ee883024f4d2c773b2e9faee56",
+    "finder_launcher": "ba5522bc69c18f944b44d22abd62d7e219b8e5b8f051c4444f49149270ef86ac",
+    "web_tests": "418529780fc0c0ccf1d7e8a6c19850c7c09257a25a92cada2121de018fffc917",
+    "requirements": "f24be9289563bfb7994b8109942c39d74ed38534cdf5f7563af8b2eb51b34ef5",
+    "runbook": "94d2c17534eb8d0b3e670bdca40a9d389f90d7ef5be3fcc0d95c652d1241e582"
+  },
+  "research_progress": {
+    "completed_items": 7,
+    "total_items": 14,
+    "remaining_items": 7,
+    "completion_rate_percent": 50.0,
+    "completed_subitems": 34,
+    "total_subitems": 42,
+    "pilot_counted_toward_research_progress": false
+  }
+}

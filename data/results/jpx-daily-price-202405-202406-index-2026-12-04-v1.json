@@ -1,0 +1,28 @@
+{
+  "role": "official_jpx_daily_price_period_index_without_volume_or_intraday_halt_certification",
+  "as_of": "2026-12-04T23:56:00+09:00",
+  "period": ["2024-05-01", "2024-06-28"],
+  "audits": [
+    {
+      "year_month": "2024-05",
+      "path": "data/results/jpx-daily-price-202405-audit-2026-12-04-v1.json",
+      "sha256": "dc08c2e8a02fe5ce7174c8034214cde24ea9aadf26832697821488d4dd0b154e"
+    },
+    {
+      "year_month": "2024-06",
+      "path": "data/results/jpx-daily-price-202406-audit-2026-12-04-v1.json",
+      "sha256": "de33bca886dec9bbb3525445efc44823b9f3f73917ef6afb7b222c7c7362b55c"
+    }
+  ],
+  "matched_symbol_days": 205,
+  "volume_certified": false,
+  "intraday_halts_certified": false,
+  "qualified_for_real_data": false,
+  "authorized_runs": 0,
+  "pnl_runs": 0,
+  "limitations": [
+    "The two official PDFs contain daily prices but no daily volume.",
+    "Price-row presence does not certify intraday or exceptional trading halts.",
+    "The PDFs were acquired after the historical trading months."
+  ]
+}

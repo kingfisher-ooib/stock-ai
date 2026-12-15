@@ -1,0 +1,68 @@
+{
+  "adapter_calls": 0,
+  "as_of": "2026-12-05T09:10:00+09:00",
+  "authorized_runs": 0,
+  "candidate_priority": [
+    "1475",
+    "1306",
+    "1321",
+    "1346",
+    "2558"
+  ],
+  "method_initialization": [
+    {
+      "initial_cash_yen": 100000,
+      "method": "cash",
+      "positions": [],
+      "state_created": false
+    },
+    {
+      "initial_cash_yen": 100000,
+      "method": "hold",
+      "positions": [],
+      "state_created": false
+    },
+    {
+      "initial_cash_yen": 100000,
+      "method": "A",
+      "positions": [],
+      "state_created": false
+    },
+    {
+      "initial_cash_yen": 100000,
+      "method": "B",
+      "positions": [],
+      "state_created": false
+    },
+    {
+      "initial_cash_yen": 100000,
+      "method": "C",
+      "positions": [],
+      "state_created": false
+    }
+  ],
+  "metrics": null,
+  "next_route": "stop_before_observation_load_state_initialization_execution_or_metrics",
+  "observation_loads": 0,
+  "orders_sent": 0,
+  "pins": {
+    "market_preflight": "809699862011b15c7307a08bd84eaf752bd4d344838a67958793f53391dd27f1",
+    "policy": "3f2c25e0ab9b63e739224e8aa7ab610840dec7a7f18e2c6b776f8f7456955eb9",
+    "protocol_record": "e2fa4764422944da74d969e616d2fff8cb3f5b5ef2e64cf82eae66ec7b7453b9",
+    "source_timing_checkpoint": "fda5e8580519ea03a7e170caded0c935916a84ada551f64d327538297365d2eb"
+  },
+  "pnl_runs": 0,
+  "policy_id": "multi_etf_audited_market_forward_entry_v1",
+  "preflight_status": "ALL_EXCLUDED",
+  "protocol_id": "multi_etf_forward_20261201_v1",
+  "qualified_for_real_data": false,
+  "reason_codes": [
+    "market_preflight_all_excluded",
+    "timely_observed_data_not_authorized",
+    "conditional_execution_adapter_not_authorized",
+    "historical_publication_and_version_not_certified"
+  ],
+  "schema": "stock-ai-blocked-market-forward-start-registration-1",
+  "state_initializations": 0,
+  "status": "FORWARD_START_BLOCKED"
+}

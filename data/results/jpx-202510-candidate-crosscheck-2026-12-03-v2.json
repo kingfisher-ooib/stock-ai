@@ -1,0 +1,30 @@
+{
+  "role": "candidate_pdf_price_comparison_not_daily_certification",
+  "as_of": "2026-12-03T11:59:21.140856+00:00",
+  "pdf_sha256": "66b56b6ac1d3c23c4ca939e8d85df7d4bb4eea62b46f4f6dafa7f2bedf5c32a4",
+  "extraction_sha256": "2ef8be85d3da41a496f592faaa26b2f9999c2c95b0b2dfbd1ed10ca83c7e97f6",
+  "reference_sha256": "449c2e42fe6631f01aa342c2edf5b80f4236d17c62100e003255cb55b770f64d",
+  "calendar_sha256": "709da30dc5203d587975a55ffd10561b03ff60b63da48467dd8ed9641e006396",
+  "snapshot_index_sha256": "efa42b7c466c6f9edaf976ae467a1cf3ac9430b225cb1f5211684d24d1d69b03",
+  "extractor_sha256": "b47e3ecb76b96767dca625c35861d80714109623900716feffe108a513b8d4f9",
+  "sessions": 22,
+  "rows": 110,
+  "rows_by_symbol": {
+    "1306": 22,
+    "1321": 22,
+    "1346": 22,
+    "1475": 22,
+    "2558": 22
+  },
+  "mismatches": [],
+  "visually_verified_rows": 15,
+  "extra_visual_reference_sha256": "bc24a8aaf2be86028e8f1ba1ea9bb709ccf740527ec8eb7967a648f7af133e6f",
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "Only fifteen rows visually checked; remaining rows are candidates",
+    "The PDF does not contain volume",
+    "Original download time and historical availability are unconfirmed",
+    "No execution, trading calendar, corporate action or data completeness certification"
+  ]
+}

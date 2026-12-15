@@ -1,0 +1,17 @@
+{
+  "schema": "stock-ai-market-corporate-distribution-policy-1",
+  "policy_id": "multi_etf_dated_corporate_distribution_forward_v1",
+  "registered_at": "2026-12-04T00:00:00+09:00",
+  "research_period_start": "2024-01-04",
+  "research_period_end": "2026-11-13",
+  "history_requirement": "certified_complete_for_symbol_and_research_period",
+  "lot_requirement": "certified_dated_before_and_after",
+  "action_requirement": "certified_effective_and_market_switch_dates",
+  "distribution_requirement": "certified_ex_record_payment_amount_and_unit_basis",
+  "point_in_time_requirement": "certified_available_before_each_decision",
+  "paper_cash_requirement": "registered_reinvestment_date_not_account_receipt_inference",
+  "forward_checkpoint": "required_before_rights_cash_or_quantity_mutation",
+  "unknown_or_incomplete_action": "stop_without_state_mutation_or_metrics",
+  "absence_of_event_is_not_no_event": true,
+  "qualified_for_real_data": false
+}

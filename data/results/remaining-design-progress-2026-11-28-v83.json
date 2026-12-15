@@ -1,0 +1,65 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T08:42:50.410206+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v82.json": "15aaaeb738d962f6acc772ccf60d1a2c7866ed5f9f069abe0f22c456362523c5",
+    "data/results/progress-separated-2026-11-28-v20.json": "15eb4e42d17cdd0a99075ae1426f8595f803725d127774d32a4f60533a72b5d3",
+    "src/stock_ai/backtest/forward_snapshot_synthetic.py": "979c11e0ddf0dcbc0f744072015634bcfd0653d26f68a5bf6fb62d84a1af56bb",
+    "tests/test_forward_atomic_replay_synthetic.py": "b3eb548b57970e6482ad51131a79c9e428fd5d7f96b9c00cff7c47a96a40e470",
+    "tests/test_forward_split_synthetic.py": "d93b0350ebe32d45340946ddb9f15991242a54dff338bbc662acf1c737aeb177",
+    "docs/multi-etf/synthetic-forward-split-completion-2026-11-28-v1.md": "4b222366c84f5bc42d49e2a41a44cc89b47fd0cc5bf5507c6a0001395e15ade5"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 0,
+    "full_passed": 1154,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v82.json",
+  "partial_scope": "D4.3 synthetic split continuity through terminal and report; distributions and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v20.json"
+}

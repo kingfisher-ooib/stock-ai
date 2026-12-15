@@ -51,8 +51,11 @@ def test_frozen_order_expires_on_lot_change_even_when_quantity_is_divisible(new_
 
 
 @pytest.mark.parametrize('strategy', ['cash', 'hold'])
-def test_timely_observed_fixture_still_runs(strategy):
-    assert simulate(observed_fixture(), strategy)['strategy'] == strategy
+@pytest.mark.parametrize('availability', ['observed', 'historical_assumption'])
+def test_timely_observed_fixture_cannot_bypass_blocked_market_preflight(strategy,availability):
+    data=observed_fixture();data['availability_mode']=availability
+    with pytest.raises(ValueError,match='market preflight is blocked'):
+        simulate(data, strategy)
 
 
 def test_explicit_historical_assumption_is_not_observed_mode():
@@ -81,8 +84,8 @@ def test_warmup_correction_known_before_first_use_is_allowed():
 def test_observations_after_evaluation_end_are_not_used():
     data = observed_fixture()
     data['instruments']['1475']['bars'][-1]['observed_at'] = '2026-11-21T08:00:00+00:00'
-    result = run_swing(data, strategy='hold', start=data['calendar'][60], end=data['calendar'][-2])
-    assert result['curve'][-1]['date'] == data['calendar'][-2]
+    with pytest.raises(ValueError,match='market preflight is blocked'):
+        run_swing(data, strategy='hold', start=data['calendar'][60], end=data['calendar'][-2])
 
 
 @pytest.mark.parametrize('strategy', ['A', 'B', 'C'])

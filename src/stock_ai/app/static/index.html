@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="pilot-token" content="__SESSION_TOKEN__">
+  <title>ETF Pilot Console</title>
+  <link rel="stylesheet" href="/app.css">
+  <link rel="stylesheet" href="/quick.css">
+</head>
+<body>
+  <header class="masthead">
+    <div><p class="kicker">LOCAL / CASH BUY / MANUAL ENTRY</p><h1>ETF Pilot Console</h1></div>
+    <div class="system-state"><span class="pulse"></span><span>Mac内だけで稼働</span><strong>注文送信なし</strong></div>
+  </header>
+  <nav class="tabs" aria-label="画面切替">
+    <button class="tab active" data-view="preflight">注文前チェック</button>
+    <button class="tab" data-view="receipt">結果を記録</button>
+    <button class="tab" data-view="history">履歴</button>
+  </nav>
+  <main>
+    <section id="preflight" class="view active">
+      <div class="intro"><div><p class="eyebrow">PRE-FLIGHT</p><h2>判断は小さく。<br>証拠は濃く。</h2></div><p>銘柄はあなたが選びます。この画面は、数量・費用・市場状態が固定上限を満たすかだけを判定します。</p></div>
+      <div class="profile-strip">
+        <div><span class="profile-dot"></span><strong id="profile-status">今日の設定なし</strong><small id="profile-detail">銘柄ごとに一度だけ設定します</small></div>
+        <button id="open-daily-settings" class="secondary" type="button">日次設定を開く</button>
+      </div>
+      <div class="workspace quick-workspace">
+        <form id="quick-form" autocomplete="off">
+          <fieldset class="quick-card">
+            <legend>毎回入力する5項目</legend>
+            <div class="quick-grid">
+              <label>銘柄<select name="symbol"><option>1475</option><option>1306</option><option>1321</option><option>1346</option><option>2558</option></select></label>
+              <label>現在値（円）<input name="reference_price" type="number" min="0" step="0.1" required inputmode="decimal"></label>
+              <label>指値（円）<input name="limit_price" type="number" min="0" step="0.1" required inputmode="decimal"></label>
+              <label>退出基準（円）<input name="stop_price" type="number" min="0" step="0.1" required inputmode="decimal"></label>
+              <label>退出期限<input name="exit_deadline" type="date" required></label>
+            </div>
+            <label class="single-confirm"><input name="all_confirmed" type="checkbox" required> 今、MARKETSPEEDで取引中・規制なし・受付中を確認した。この銘柄は自分で選び、ギャップ損失と未検証戦略であることを理解し、注文と退出は手動で行う。</label>
+            <div id="quick-blocker" class="inline-note">先に、この銘柄の今日の日次設定を保存してください。</div>
+            <button class="primary quick-action" type="submit">安全判定を実行</button>
+          </fieldset>
+        </form>
+        <aside class="risk-board">
+          <p class="eyebrow">MODEL LOSS LIMIT</p><div class="risk-number"><span id="risk-value">—</span><small>/ 100円</small></div>
+          <div class="ruler" aria-hidden="true"><div id="risk-fill"></div><i class="mark m25"></i><i class="mark m50"></i><i class="mark m75"></i></div>
+          <dl><div><dt>概算数量</dt><dd id="quantity-preview">—</dd></div><div><dt>概算建玉</dt><dd id="notional-preview">—</dd></div><div><dt>判定</dt><dd id="status-preview" class="status idle">未実行</dd></div></dl>
+          <div id="result-panel" class="result-panel"><p>5項目を入力すると概算リスクを表示します。正式判定はサーバー側で行います。</p></div>
+        </aside>
+      </div>
+      <details id="daily-settings" class="daily-settings">
+        <summary><span>日次設定・詳細モード</span><small>口座、費用、売買単位、呼値、値幅、企業行動・分配金</small></summary>
+        <div class="daily-settings-body">
+          <div class="settings-copy"><p class="eyebrow">ONCE PER SYMBOL / DAY</p><h3>反復項目を一度だけ登録</h3><p>保存内容はこのブラウザ内だけに残り、翌日には失効します。認証済みでない項目を推測して保存しないでください。</p><button id="toggle-full-details" class="text-button" type="button">全項目の詳細判定を表示</button></div>
+        <form id="ticket-form" autocomplete="off">
+          <fieldset><legend><span>01</span> 取引意図</legend><div class="grid three">
+            <label>意図ID<input name="intent_id" required maxlength="96" placeholder="pilot-20261215-001" pattern="[A-Za-z0-9][A-Za-z0-9._-]{0,95}"></label>
+            <label>銘柄<select name="symbol"><option>1475</option><option>1306</option><option>1321</option><option>1346</option><option>2558</option></select></label>
+            <label>取引日<input name="trade_date" type="date" required></label>
+            <label>指値（円）<input name="limit_price" type="number" min="0" step="0.1" required></label>
+            <label>退出基準（円）<input name="stop_price" type="number" min="0" step="0.1" required></label>
+            <label>退出期限<input name="exit_deadline" type="date" required></label>
+          </div></fieldset>
+          <fieldset><legend><span>02</span> いま見えている市場</legend><div class="grid three">
+            <label>現在値（円）<input name="reference_price" type="number" min="0" step="0.1" required></label>
+            <label>売買単位<input name="lot_size" type="number" min="1" step="1" required></label>
+            <label>呼値（円）<input name="tick_size" type="number" min="0" step="0.1" required></label>
+            <label>値幅下限<input name="lower_price_limit" type="number" min="0" step="0.1" required></label>
+            <label>値幅上限<input name="upper_price_limit" type="number" min="0" step="0.1" required></label>
+            <label>観測時刻<input name="observed_at" type="datetime-local" required></label>
+            <label>取引状態<select name="trading_state"><option value="open">取引中</option><option value="halted">停止中</option><option value="unknown">不明</option></select></label>
+            <label>規制状態<select name="restriction_state"><option value="none">なし</option><option value="restricted">あり</option><option value="unknown">不明</option></select></label>
+            <label>注文受付<select name="acceptance_state"><option value="accepting">受付中</option><option value="closed">停止</option><option value="unknown">不明</option></select></label>
+          </div></fieldset>
+          <fieldset><legend><span>03</span> 費用と口座</legend><div class="grid three">
+            <label>買付可能額<input name="available_cash_yen" type="number" min="0" step="1" required></label>
+            <label>買付手数料<input name="entry_fee_yen" type="number" min="0" step="1" required></label>
+            <label>売却手数料<input name="exit_fee_yen" type="number" min="0" step="1" required></label>
+            <label>スプレッド（bps）<input name="spread_bps" type="number" min="0" step="0.1" required></label>
+            <label>スリッページ（bps）<input name="slippage_bps" type="number" min="0" step="0.1" required></label>
+            <label>往復費用予約（円）<input name="round_trip_cost_reserve_yen" type="number" min="0" step="1" required></label>
+            <label>保有建玉数<input name="open_positions" type="number" value="0" min="0" step="1" required></label>
+            <label>本日の注文数<input name="orders_today" type="number" value="0" min="0" step="1" required></label>
+            <label>未解決注文数<input name="unresolved_orders" type="number" value="0" min="0" step="1" required></label>
+            <label>本日の実現損益<input name="realized_pnl_today_yen" type="number" value="0" step="1" required></label>
+          </div></fieldset>
+          <fieldset><legend><span>04</span> 証拠</legend><div class="grid two evidence-grid">
+            <label>価格出所ID<input name="quote_source_id" required placeholder="marketspeed-quote-... "></label>
+            <label>市場状態出所ID<input name="market_source_id" required></label>
+            <label>売買単位出所ID<input name="lot_source_id" required></label>
+            <label>呼値出所ID<input name="tick_source_id" required></label>
+            <label>企業行動・分配金出所ID<input name="corporate_source_id" required></label>
+            <label>確認対象期限<input name="clear_through" type="date" required></label>
+          </div><div class="checks">
+            <label><input name="lot_certified" type="checkbox"> 現在の売買単位を確認した</label>
+            <label><input name="tick_certified" type="checkbox"> 現在の呼値を確認した</label>
+            <label><input name="corporate_certified" type="checkbox"> 退出期限まで企業行動と分配金を確認した</label>
+          </div></fieldset>
+          <fieldset><legend><span>05</span> 最終確認</legend><div class="checks final-checks">
+            <label><input name="symbol_selected_by_user" type="checkbox"> この銘柄は自分で選んだ</label>
+            <label><input name="gap_risk_acknowledged" type="checkbox"> ギャップで損失が100円を超え得ることを理解した</label>
+            <label><input name="strategy_not_validated_acknowledged" type="checkbox"> 検証済み戦略の推奨ではないと理解した</label>
+            <label><input name="manual_order_entry_only" type="checkbox"> 注文と退出は自分で手動入力する</label>
+          </div></fieldset>
+          <div class="settings-actions"><button id="save-daily-profile" class="primary" type="button">この銘柄の今日の設定を保存</button><button class="secondary" type="submit">詳細入力のまま判定</button></div>
+        </form>
+        </div>
+      </details>
+    </section>
+    <section id="receipt" class="view"><div class="panel narrow"><p class="eyebrow">BROKER REPORT</p><h2>手動結果を記録</h2><p>証券会社の明示的な受付・約定結果だけを入力します。注文番号はブラウザ内でハッシュ化します。</p><form id="receipt-form">
+      <label>注文票<select name="ticket_file" id="ticket-file" required></select></label>
+      <div class="grid two"><label>結果<select name="outcome"><option value="accepted">受付済・未解決</option><option value="filled">全約定</option><option value="partially_filled">部分約定</option><option value="not_filled">不成立</option><option value="cancelled">取消済</option><option value="rejected">拒否</option></select></label><label>報告時刻<input name="reported_at" type="datetime-local" required></label><label>約定数量<input name="filled_quantity" type="number" min="0" step="1" value="0" required></label><label>平均約定価格<input name="average_price" type="number" min="0" step="0.1"></label><label>注文番号<input name="broker_order_id" required autocomplete="off"></label><label>報告出所ID<input name="source_id" required></label><label>保護的退出<select name="protective_exit_status"><option value="not_applicable">対象外</option><option value="entered_and_verified">入力・確認済み</option><option value="not_entered_halt">未入力・停止</option></select></label></div>
+      <button class="primary" type="submit">結果を新規保存</button></form><div id="receipt-result" class="result-panel"></div></div></section>
+    <section id="history" class="view"><div class="panel"><div class="history-head"><div><p class="eyebrow">LOCAL LEDGER</p><h2>保存履歴</h2></div><button id="refresh-history" class="secondary">更新</button></div><div id="history-list" class="history-list"></div></div></section>
+  </main>
+  <footer><span>ETF Pilot Console</span><span>Research gate unchanged · Orders sent: 0</span></footer>
+  <script src="/app.js" defer></script>
+</body>
+</html>

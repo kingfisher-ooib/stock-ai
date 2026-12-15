@@ -1,0 +1,67 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T11:18:08.690306+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v87.json": "a3c0017d3a1c85ff2e754afe37ac9062e5596cacc7131fad46c2d8ae3884b0ec",
+    "data/results/progress-separated-2026-11-28-v25.json": "68b20fe9438c25e1146447ad5376ddaa7bc5fd214f8ab28720b0a98dac1826ad",
+    "src/stock_ai/data/json_point_in_time_preflight.py": "0005be4c2af6e74e22b4820e8b5600b8525fcc8f72cb14281c05718cca3eee42",
+    "src/stock_ai/data/document_point_in_time_preflight.py": "9c2336f3a89e5aeb9139e927adbd2146a4c47d8bc6bcdad2096b580690779ddf",
+    "src/stock_ai/data/xlsx_point_in_time_preflight.py": "5b591bb59469d063e80900951648076b9ef28f6210cb690458bdd8260ef18242",
+    "tests/test_document_point_in_time_preflight.py": "4b7002c116d742e0122b7102dd240711d0d379d824657efa2d80023bcf172671",
+    "tests/test_xlsx_point_in_time_preflight.py": "1bbe70f23799332b65af0fac6e11e9f4846dd7de9ea9be1d937c3ccea6e1c0e4",
+    "docs/multi-etf/multiformat-point-in-time-triage-2026-11-28-v1.md": "d20adbcca4077cc5d7b4870fbe0bba5fc0ae9ece7cc0bda8e2fc9958f96aa98c"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 6,
+    "full_passed": 1175,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v87.json",
+  "partial_scope": "D1.2 multiformat blocked synthetic triage; real-market publication and semantic evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v25.json"
+}

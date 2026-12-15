@@ -1,0 +1,105 @@
+{
+  "role": "partial_symbol_tick_assignment_not_complete_history",
+  "created_at": "2026-11-24T09:20:50.560216+00:00",
+  "sources": [
+    {
+      "name": "one-unit-list-20250507",
+      "url": "https://www.jpx.co.jp/news/1030/um3qrc0000018tgg-att/list.xlsx",
+      "started_at": "2026-11-24T09:20:04.635827+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/news/1030/um3qrc0000018tgg-att/list.xlsx",
+      "path": "data/raw/etf-tick-assignment-20261124T092004635599Z/one-unit-list-20250507.xlsx",
+      "sha256": "0027f81af9153c44efff3ee79d2e3327554441a16ad8465c8ffb233c3c27f186",
+      "bytes": 23916,
+      "retrieved_at": "2026-11-24T09:20:05.157843+00:00"
+    },
+    {
+      "name": "jpx-1475-unit",
+      "url": "https://www.jpx.co.jp/news/1030/20240722-01.html",
+      "request_started_at_utc": "2026-11-21T06:28:42.354862+00:00",
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/news/1030/20240722-01.html",
+      "content_type": "text/html",
+      "path": "data/raw/multi-etf-official-20261121-v1/jpx-1475-unit.html",
+      "sha256": "f57a9814ebb40907d6548adcb03060d05b5851e267e9157b31326eae03edfbb1",
+      "bytes": 26262,
+      "retrieved_at_utc": "2026-11-21T06:28:42.589445+00:00"
+    }
+  ],
+  "list_as_of": "2025-04-25",
+  "planned_effective_date": "2025-05-07",
+  "available_at": null,
+  "inventory": [
+    {
+      "symbol": "1475",
+      "listed": false,
+      "observation": null,
+      "inference": "not_listed_no_table_inferred"
+    },
+    {
+      "symbol": "1306",
+      "listed": false,
+      "observation": null,
+      "inference": "not_listed_no_table_inferred"
+    },
+    {
+      "symbol": "1321",
+      "listed": true,
+      "observation": {
+        "sheet": "別紙",
+        "range": "A7:C7",
+        "row": 7,
+        "symbol": "1321",
+        "name": "ＮＥＸＴ　ＦＵＮＤＳ　日経２２５連動型上場投信",
+        "lot": 1
+      },
+      "inference": "planned_one_unit_table_assignment"
+    },
+    {
+      "symbol": "1346",
+      "listed": true,
+      "observation": {
+        "sheet": "別紙",
+        "range": "A12:C12",
+        "row": 12,
+        "symbol": "1346",
+        "name": "ＭＡＸＩＳ　日経２２５上場投信",
+        "lot": 1
+      },
+      "inference": "planned_one_unit_table_assignment"
+    },
+    {
+      "symbol": "2558",
+      "listed": true,
+      "observation": {
+        "sheet": "別紙",
+        "range": "A148:C148",
+        "row": 148,
+        "symbol": "2558",
+        "name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信",
+        "lot": 1
+      },
+      "inference": "planned_one_unit_table_assignment"
+    }
+  ],
+  "listed_candidate_count": 3,
+  "earlier_1475_notice": {
+    "notice_date": "2024-07-22",
+    "announced_effective_date": "2024-08-08",
+    "lot_before": 1,
+    "lot_after": 10,
+    "table_before": "other",
+    "table_after": "topix500",
+    "scope": "announced_transition_not_full_interval_history"
+  },
+  "historical_assignments_complete": false,
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "List expressly states planned changes as of April 25; not a post-event execution record",
+    "Absence from a one-unit list is not proof of another tick table",
+    "Announcement dates do not establish intraday availability",
+    "Initial state, all changes, cancellations and exceptional designations remain incomplete"
+  ]
+}

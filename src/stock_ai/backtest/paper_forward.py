@@ -148,7 +148,13 @@ def initialize_forward_state(
 
 def advance_forward_state(
     state: dict, history, new_bar: dict, journal_records: list[dict],
+    *, synthetic_rehearsal: bool = False,
 ) -> tuple[dict, dict]:
+    # Legacy daily bars cannot prove stop fills, order timing or real-market
+    # readiness. Existing records remain readable, but must not be extended as
+    # real paper trading while those contracts are unresolved.
+    if synthetic_rehearsal is not True:
+        raise ValueError("legacy forward advancement is synthetic rehearsal only")
     tail = verify_journal(journal_records)
     if state.get("journal_tail_hash") != tail:
         raise ValueError("state journal tail mismatch")
@@ -160,7 +166,7 @@ def advance_forward_state(
     prior_decision_at = datetime.fromisoformat(state["last_source_observed_at_utc"])
     market_open = datetime.combine(bar_date, time(9), JST).astimezone(timezone.utc)
     evidence_class = (
-        "forward"
+        "synthetic_forward"
         if observed_at.astimezone(JST).date() == bar_date and prior_decision_at < market_open
         else "retrospective"
     )
@@ -194,6 +200,7 @@ def advance_forward_state(
             buy, symbol="1475", equity=rule_state["equity_yen"], daily_pnl=0.0,
             price=entry, stop_price=protected_exit,
             estimated_round_trip_fee_yen=2 * fee_per_side,
+            available_cash=rule_state["equity_yen"], estimated_buy_fee_yen=fee_per_side,
         )
         if not assessment.approved:
             settlements[name] = {
@@ -227,6 +234,7 @@ def advance_forward_state(
     record = {
         "event": "advance",
         "evidence_class": evidence_class,
+        "synthetic_rehearsal": True,
         "previous_hash": tail,
         "symbol": "1475",
         "input_bar": bar,
@@ -243,7 +251,10 @@ def advance_forward_state(
 
 def advance_forward_batch(
     state: dict, history, bars, journal_records: list[dict],
+    *, synthetic_rehearsal: bool = False,
 ) -> tuple[dict, list[dict]]:
+    if synthetic_rehearsal is not True:
+        raise ValueError("legacy forward advancement is synthetic rehearsal only")
     if not bars:
         raise ValueError("batch contains no bars")
     current_state = deepcopy(state)
@@ -253,6 +264,7 @@ def advance_forward_batch(
     for bar in bars:
         current_state, record = advance_forward_state(
             current_state, current_history, bar, current_journal,
+            synthetic_rehearsal=True,
         )
         current_history.append(record["input_bar"])
         current_journal.append(record)

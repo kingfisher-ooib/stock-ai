@@ -1,0 +1,25 @@
+{
+  "role": "offline_secondary_2024_metadata_scoped_inspection_not_backtest",
+  "registered_at_utc": "2026-12-03T12:09:57.007392+00:00",
+  "source_manifest": "data/raw/secondary-history-2024-20261203-v1/manifest.json",
+  "archive_sha256": "bedadb655ad4408b023bbbffe4ad0f1c0edd82296ada0e1095f29c64911c0abc",
+  "supersedes": "data/results/secondary-history-2024-probe-plan-2026-12-03-v1.json",
+  "change_reason": "Prior plan capped all archive entries at 260; archive metadata showed 13609 entries including CSV; inspect only at most 260 explicitly named daily text files without extracting paths.",
+  "fixed_candidates": [
+    "1475",
+    "1306",
+    "1321",
+    "1346",
+    "2558"
+  ],
+  "calendar": "data/results/multi-etf-full-calendar-audit-2026-11-21.json",
+  "max_archive_members": 15000,
+  "max_selected_members": 260,
+  "max_total_uncompressed_bytes": 150000000,
+  "max_selected_file_bytes": 1000000,
+  "selection_regex": "^2024/(?:[1-9]|1[0-2])/[yd]24\\d{4}\\.txt$",
+  "retries": 0,
+  "volume_unit": "unconfirmed",
+  "qualified_for_backtest": false,
+  "pnl_runs": 0
+}

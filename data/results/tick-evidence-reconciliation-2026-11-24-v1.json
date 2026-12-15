@@ -1,0 +1,194 @@
+{
+  "role": "tick_evidence_reconciliation_not_historical_assignment",
+  "created_at": "2026-11-24T09:02:06.830056+00:00",
+  "input_sha256": {
+    "data/raw/market-rules-pdf-20261122T011329205699Z/jpx-etf-tick-operation.pdf": "c8060438e4827d1fee16fc4c30e9637bdede5f1e281cb74e7e656035ff2c3725",
+    "data/results/etf-tick-table-evidence-2026-11-24-v1.json": "8a8ce6a7b3e2e59ef5c271c5315b72036f81c354c0a591ca2e2aba207da5e632",
+    "src/stock_ai/data/market_rules.py": "c791d8e65a07b2fe4dc9f28e2a2eb1ccfd173c9f5270bfb9bd61b2b8057a0af9",
+    "docs/multi-etf/market-rules-audit-2026-11-22-v1.md": "e5a7a3a3611614fa102536c85adf673d04fe79f4e1f4ea59ebc0f0f08ab17635",
+    "data/results/etf-tick-amendment-evidence-2026-11-24-v1.json": "817b4aea18e093bad0e9e4fce8e35f85175a873ed47aa9cb57184fb5c04db695"
+  },
+  "current_table_code_checks": [
+    {
+      "price": "1000",
+      "table": "topix500",
+      "tick": "0.1"
+    },
+    {
+      "price": "1000",
+      "table": "etf_one_unit",
+      "tick": "1"
+    },
+    {
+      "price": "3000",
+      "table": "topix500",
+      "tick": "0.5"
+    },
+    {
+      "price": "3000",
+      "table": "etf_one_unit",
+      "tick": "1"
+    },
+    {
+      "price": "5000",
+      "table": "topix500",
+      "tick": "1"
+    },
+    {
+      "price": "5000",
+      "table": "etf_one_unit",
+      "tick": "1"
+    },
+    {
+      "price": "10000",
+      "table": "topix500",
+      "tick": "1"
+    },
+    {
+      "price": "10000",
+      "table": "etf_one_unit",
+      "tick": "1"
+    },
+    {
+      "price": "30000",
+      "table": "topix500",
+      "tick": "5"
+    },
+    {
+      "price": "30000",
+      "table": "etf_one_unit",
+      "tick": "5"
+    },
+    {
+      "price": "50000",
+      "table": "topix500",
+      "tick": "10"
+    },
+    {
+      "price": "50000",
+      "table": "etf_one_unit",
+      "tick": "10"
+    },
+    {
+      "price": "100000",
+      "table": "topix500",
+      "tick": "10"
+    },
+    {
+      "price": "100000",
+      "table": "etf_one_unit",
+      "tick": "10"
+    },
+    {
+      "price": "300000",
+      "table": "topix500",
+      "tick": "50"
+    },
+    {
+      "price": "300000",
+      "table": "etf_one_unit",
+      "tick": "50"
+    },
+    {
+      "price": "500000",
+      "table": "topix500",
+      "tick": "100"
+    },
+    {
+      "price": "500000",
+      "table": "etf_one_unit",
+      "tick": "100"
+    },
+    {
+      "price": "1000000",
+      "table": "topix500",
+      "tick": "100"
+    },
+    {
+      "price": "1000000",
+      "table": "etf_one_unit",
+      "tick": "100"
+    },
+    {
+      "price": "3000000",
+      "table": "topix500",
+      "tick": "500"
+    },
+    {
+      "price": "3000000",
+      "table": "etf_one_unit",
+      "tick": "500"
+    },
+    {
+      "price": "5000000",
+      "table": "topix500",
+      "tick": "1000"
+    },
+    {
+      "price": "5000000",
+      "table": "etf_one_unit",
+      "tick": "1000"
+    },
+    {
+      "price": "10000000",
+      "table": "topix500",
+      "tick": "1000"
+    },
+    {
+      "price": "10000000",
+      "table": "etf_one_unit",
+      "tick": "1000"
+    },
+    {
+      "price": "30000000",
+      "table": "topix500",
+      "tick": "5000"
+    },
+    {
+      "price": "30000000",
+      "table": "etf_one_unit",
+      "tick": "5000"
+    },
+    {
+      "price": "50000000",
+      "table": "topix500",
+      "tick": "10000"
+    },
+    {
+      "price": "50000000",
+      "table": "etf_one_unit",
+      "tick": "10000"
+    },
+    {
+      "price": "50000001",
+      "table": "topix500",
+      "tick": "10000"
+    },
+    {
+      "price": "50000001",
+      "table": "etf_one_unit",
+      "tick": "10000"
+    }
+  ],
+  "unsupported_date_rejections": 3,
+  "existing_general_rule_evidence": {
+    "source": "data/raw/market-rules-pdf-20261122T011329205699Z/jpx-etf-tick-operation.pdf",
+    "page": 1,
+    "old_default": "topix500",
+    "old_one_unit_low_price_rule": {
+      "trigger": "close_or_equivalent_lte_5000",
+      "table": "other",
+      "lag": "normally_two_trading_sessions"
+    },
+    "new_rule_start": "2025-05-07"
+  },
+  "historical_symbol_assignments_verified": false,
+  "old_clause_full_text_verified": false,
+  "cautions": [
+    "An existing general operation explanation was already audited on November 22; recent documents did not link it",
+    "Old table choice is stateful; current price and lot alone cannot reconstruct assignment",
+    "Do not infer full interval validity from a current table matching the implementation"
+  ],
+  "qualified_for_real_data": false,
+  "pnl_runs": 0
+}

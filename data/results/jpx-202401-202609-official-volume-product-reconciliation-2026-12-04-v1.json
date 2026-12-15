@@ -1,0 +1,3182 @@
+{
+  "role": "jpx_official_volume_product_period_reconciliation_not_daily_certification",
+  "period": [
+    "202401",
+    "202609"
+  ],
+  "month_count": 33,
+  "symbol_month_count": 165,
+  "etf_quote_matches": 165,
+  "monthly_market_table_matches": 163,
+  "unresolved_official_product_differences": [
+    {
+      "year_month": "202405",
+      "symbol": "1306",
+      "difference": "1000"
+    },
+    {
+      "year_month": "202405",
+      "symbol": "1321",
+      "difference": "3"
+    }
+  ],
+  "months": [
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202401",
+      "session_count": 19,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 19,
+          "daily_union_volume": "6667984",
+          "etf_quote_daily_average_volume": "350946.5263157895",
+          "etf_quote_derived_volume": "6667984",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6667984",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 19,
+          "daily_union_volume": "48714350",
+          "etf_quote_daily_average_volume": "2563913.1578947366",
+          "etf_quote_derived_volume": "48714350",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "48714350",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 19,
+          "daily_union_volume": "8325311",
+          "etf_quote_daily_average_volume": "438174.2631578947",
+          "etf_quote_derived_volume": "8325311",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "8325311",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 19,
+          "daily_union_volume": "582282",
+          "etf_quote_daily_average_volume": "30646.42105263158",
+          "etf_quote_derived_volume": "582282",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "582282",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 19,
+          "daily_union_volume": "969655",
+          "etf_quote_daily_average_volume": "51034.47368421053",
+          "etf_quote_derived_volume": "969655",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "969655",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202402",
+      "session_count": 19,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 19,
+          "daily_union_volume": "5618702",
+          "etf_quote_daily_average_volume": "295721.15789473685",
+          "etf_quote_derived_volume": "5618702",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5618702",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 19,
+          "daily_union_volume": "32178490",
+          "etf_quote_daily_average_volume": "1693604.7368421052",
+          "etf_quote_derived_volume": "32178490",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "32178490",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 19,
+          "daily_union_volume": "6209357",
+          "etf_quote_daily_average_volume": "326808.2631578947",
+          "etf_quote_derived_volume": "6209357",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6209357",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 19,
+          "daily_union_volume": "376822",
+          "etf_quote_daily_average_volume": "19832.736842105263",
+          "etf_quote_derived_volume": "376822",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "376822",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 19,
+          "daily_union_volume": "616981",
+          "etf_quote_daily_average_volume": "32472.684210526317",
+          "etf_quote_derived_volume": "616981",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "616981",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202403",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "9195246",
+          "etf_quote_daily_average_volume": "459762.3",
+          "etf_quote_derived_volume": "9195246",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "9195246",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "41843400",
+          "etf_quote_daily_average_volume": "2092170",
+          "etf_quote_derived_volume": "41843400",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "41843400",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "7644932",
+          "etf_quote_daily_average_volume": "382246.6",
+          "etf_quote_derived_volume": "7644932",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "7644932",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "475764",
+          "etf_quote_daily_average_volume": "23788.2",
+          "etf_quote_derived_volume": "475764",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "475764",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "658236",
+          "etf_quote_daily_average_volume": "32911.8",
+          "etf_quote_derived_volume": "658236",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "658236",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202404",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "11169146",
+          "etf_quote_daily_average_volume": "531864.0952380953",
+          "etf_quote_derived_volume": "11169146",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "11169146",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "47032660",
+          "etf_quote_daily_average_volume": "2239650.476190476",
+          "etf_quote_derived_volume": "47032660",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "47032660",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "10299411",
+          "etf_quote_daily_average_volume": "490448.14285714284",
+          "etf_quote_derived_volume": "10299411",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "10299411",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "712337",
+          "etf_quote_daily_average_volume": "33920.80952380953",
+          "etf_quote_derived_volume": "712337",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "712337",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "660084",
+          "etf_quote_daily_average_volume": "31432.571428571428",
+          "etf_quote_derived_volume": "660084",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "660084",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202405",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "6002719",
+          "etf_quote_daily_average_volume": "285843.7619047619",
+          "etf_quote_derived_volume": "6002719",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6002719",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "36238200",
+          "etf_quote_daily_average_volume": "1725628.5714285714",
+          "etf_quote_derived_volume": "36238200",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "36239200",
+          "monthly_market_table_difference_vs_daily_union": "-1000",
+          "official_product_difference": "1000",
+          "status": "QUOTE_MATCH_MARKET_TABLE_DIFFERS",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "5625225",
+          "etf_quote_daily_average_volume": "267867.85714285716",
+          "etf_quote_derived_volume": "5625225",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5625228",
+          "monthly_market_table_difference_vs_daily_union": "-3",
+          "official_product_difference": "3",
+          "status": "QUOTE_MATCH_MARKET_TABLE_DIFFERS",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "458160",
+          "etf_quote_daily_average_volume": "21817.14285714286",
+          "etf_quote_derived_volume": "458160",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "458160",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "566530",
+          "etf_quote_daily_average_volume": "26977.619047619046",
+          "etf_quote_derived_volume": "566530",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "566530",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 3,
+      "unresolved_official_product_differences": [
+        {
+          "symbol": "1306",
+          "difference": "1000"
+        },
+        {
+          "symbol": "1321",
+          "difference": "3"
+        }
+      ],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202406",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "5325210",
+          "etf_quote_daily_average_volume": "266260.5",
+          "etf_quote_derived_volume": "5325210",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5325210",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "34994910",
+          "etf_quote_daily_average_volume": "1749745.5",
+          "etf_quote_derived_volume": "34994910",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "34994910",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "4625723",
+          "etf_quote_daily_average_volume": "231286.15",
+          "etf_quote_derived_volume": "4625723",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "4625723",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "390887",
+          "etf_quote_daily_average_volume": "19544.35",
+          "etf_quote_derived_volume": "390887",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "390887",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "784863",
+          "etf_quote_daily_average_volume": "39243.15",
+          "etf_quote_derived_volume": "784863",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "784863",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202407",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "15013227",
+          "etf_quote_daily_average_volume": "682419.4090909091",
+          "etf_quote_derived_volume": "15013227",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "15013227",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "49309220",
+          "etf_quote_daily_average_volume": "2241328.1818181816",
+          "etf_quote_derived_volume": "49309220",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "49309220",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "8620981",
+          "etf_quote_daily_average_volume": "391862.7727272727",
+          "etf_quote_derived_volume": "8620981",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "8620981",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "642272",
+          "etf_quote_daily_average_volume": "29194.18181818182",
+          "etf_quote_derived_volume": "642272",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "642272",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "1163426",
+          "etf_quote_daily_average_volume": "52883",
+          "etf_quote_derived_volume": "1163426",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "1163426",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202408",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "32957261",
+          "etf_quote_daily_average_volume": "1569393.380952381",
+          "etf_quote_derived_volume": "32957261",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "32957261",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "75801970",
+          "etf_quote_daily_average_volume": "3609617.619047619",
+          "etf_quote_derived_volume": "75801970",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "75801970",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "13484999",
+          "etf_quote_daily_average_volume": "642142.8095238095",
+          "etf_quote_derived_volume": "13484999",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "13484999",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "929627",
+          "etf_quote_daily_average_volume": "44267.95238095238",
+          "etf_quote_derived_volume": "929627",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "929627",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "1215633",
+          "etf_quote_daily_average_volume": "57887.28571428572",
+          "etf_quote_derived_volume": "1215633",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "1215633",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202409",
+      "session_count": 19,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 19,
+          "daily_union_volume": "57610390",
+          "etf_quote_daily_average_volume": "3032125.789473684",
+          "etf_quote_derived_volume": "57610390",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "57610390",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 19,
+          "daily_union_volume": "36007730",
+          "etf_quote_daily_average_volume": "1895143.6842105263",
+          "etf_quote_derived_volume": "36007730",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "36007730",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 19,
+          "daily_union_volume": "8594531",
+          "etf_quote_daily_average_volume": "452343.7368421053",
+          "etf_quote_derived_volume": "8594531",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "8594531",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 19,
+          "daily_union_volume": "615767",
+          "etf_quote_daily_average_volume": "32408.78947368421",
+          "etf_quote_derived_volume": "615767",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "615767",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 19,
+          "daily_union_volume": "751074",
+          "etf_quote_daily_average_volume": "39530.21052631579",
+          "etf_quote_derived_volume": "751074",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "751074",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202410",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "84058850",
+          "etf_quote_daily_average_volume": "3820856.8181818184",
+          "etf_quote_derived_volume": "84058850",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "84058850",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "37639510",
+          "etf_quote_daily_average_volume": "1710886.8181818181",
+          "etf_quote_derived_volume": "37639510",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "37639510",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "6898809",
+          "etf_quote_daily_average_volume": "313582.2272727273",
+          "etf_quote_derived_volume": "6898809",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6898809",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "810308",
+          "etf_quote_daily_average_volume": "36832.181818181816",
+          "etf_quote_derived_volume": "810308",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "810308",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "808824",
+          "etf_quote_daily_average_volume": "36764.72727272727",
+          "etf_quote_derived_volume": "808824",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "808824",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202411",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "37460520",
+          "etf_quote_daily_average_volume": "1873026",
+          "etf_quote_derived_volume": "37460520",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "37460520",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "34220240",
+          "etf_quote_daily_average_volume": "1711012",
+          "etf_quote_derived_volume": "34220240",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "34220240",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "6586766",
+          "etf_quote_daily_average_volume": "329338.3",
+          "etf_quote_derived_volume": "6586766",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6586766",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "558061",
+          "etf_quote_daily_average_volume": "27903.05",
+          "etf_quote_derived_volume": "558061",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "558061",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "961046",
+          "etf_quote_daily_average_volume": "48052.3",
+          "etf_quote_derived_volume": "961046",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "961046",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202412",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "44579060",
+          "etf_quote_daily_average_volume": "2122812.380952381",
+          "etf_quote_derived_volume": "44579060",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "44579060",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "38018740",
+          "etf_quote_daily_average_volume": "1810416.1904761905",
+          "etf_quote_derived_volume": "38018740",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "38018740",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "6042306",
+          "etf_quote_daily_average_volume": "287728.85714285716",
+          "etf_quote_derived_volume": "6042306",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6042306",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "464875",
+          "etf_quote_daily_average_volume": "22136.904761904763",
+          "etf_quote_derived_volume": "464875",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "464875",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "860670",
+          "etf_quote_daily_average_volume": "40984.28571428572",
+          "etf_quote_derived_volume": "860670",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "860670",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202501",
+      "session_count": 19,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 19,
+          "daily_union_volume": "40358330",
+          "etf_quote_daily_average_volume": "2124122.6315789474",
+          "etf_quote_derived_volume": "40358330",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "40358330",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 19,
+          "daily_union_volume": "33384290",
+          "etf_quote_daily_average_volume": "1757067.894736842",
+          "etf_quote_derived_volume": "33384290",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "33384290",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 19,
+          "daily_union_volume": "6563112",
+          "etf_quote_daily_average_volume": "345426.94736842107",
+          "etf_quote_derived_volume": "6563112",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6563112",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 19,
+          "daily_union_volume": "461930",
+          "etf_quote_daily_average_volume": "24312.105263157893",
+          "etf_quote_derived_volume": "461930",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "461930",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 19,
+          "daily_union_volume": "817424",
+          "etf_quote_daily_average_volume": "43022.31578947369",
+          "etf_quote_derived_volume": "817424",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "817424",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202502",
+      "session_count": 18,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 18,
+          "daily_union_volume": "51866810",
+          "etf_quote_daily_average_volume": "2881489.4444444445",
+          "etf_quote_derived_volume": "51866810",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "51866810",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 18,
+          "daily_union_volume": "38320390",
+          "etf_quote_daily_average_volume": "2128910.5555555555",
+          "etf_quote_derived_volume": "38320390",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "38320390",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 18,
+          "daily_union_volume": "5978476",
+          "etf_quote_daily_average_volume": "332137.55555555556",
+          "etf_quote_derived_volume": "5978476",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5978476",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 18,
+          "daily_union_volume": "467873",
+          "etf_quote_daily_average_volume": "25992.944444444445",
+          "etf_quote_derived_volume": "467873",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "467873",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 18,
+          "daily_union_volume": "717019",
+          "etf_quote_daily_average_volume": "39834.38888888889",
+          "etf_quote_derived_volume": "717019",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "717019",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202503",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "34480760",
+          "etf_quote_daily_average_volume": "1724038",
+          "etf_quote_derived_volume": "34480760",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "34480760",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "37969860",
+          "etf_quote_daily_average_volume": "1898493",
+          "etf_quote_derived_volume": "37969860",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "37969860",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "7171378",
+          "etf_quote_daily_average_volume": "358568.9",
+          "etf_quote_derived_volume": "7171378",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "7171378",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "387806",
+          "etf_quote_daily_average_volume": "19390.3",
+          "etf_quote_derived_volume": "387806",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "387806",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "805106",
+          "etf_quote_daily_average_volume": "40255.3",
+          "etf_quote_derived_volume": "805106",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "805106",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202504",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "83146240",
+          "etf_quote_daily_average_volume": "3959344.761904762",
+          "etf_quote_derived_volume": "83146240",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "83146240",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "57156720",
+          "etf_quote_daily_average_volume": "2721748.5714285714",
+          "etf_quote_derived_volume": "57156720",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "57156720",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "12172197",
+          "etf_quote_daily_average_volume": "579628.4285714285",
+          "etf_quote_derived_volume": "12172197",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "12172197",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "824905",
+          "etf_quote_daily_average_volume": "39281.19047619047",
+          "etf_quote_derived_volume": "824905",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "824905",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "986338",
+          "etf_quote_daily_average_volume": "46968.47619047619",
+          "etf_quote_derived_volume": "986338",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "986338",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202505",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "33156480",
+          "etf_quote_daily_average_volume": "1657824",
+          "etf_quote_derived_volume": "33156480",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "33156480",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "29210400",
+          "etf_quote_daily_average_volume": "1460520",
+          "etf_quote_derived_volume": "29210400",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "29210400",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "5632773",
+          "etf_quote_daily_average_volume": "281638.65",
+          "etf_quote_derived_volume": "5632773",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5632773",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "701619",
+          "etf_quote_daily_average_volume": "35080.95",
+          "etf_quote_derived_volume": "701619",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "701619",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "618507",
+          "etf_quote_daily_average_volume": "30925.35",
+          "etf_quote_derived_volume": "618507",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "618507",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202506",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "100641500",
+          "etf_quote_daily_average_volume": "4792452.380952381",
+          "etf_quote_derived_volume": "100641500",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "100641500",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "21506930",
+          "etf_quote_daily_average_volume": "1024139.5238095238",
+          "etf_quote_derived_volume": "21506930",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "21506930",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "4942448",
+          "etf_quote_daily_average_volume": "235354.66666666666",
+          "etf_quote_derived_volume": "4942448",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "4942448",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "512971",
+          "etf_quote_daily_average_volume": "24427.190476190477",
+          "etf_quote_derived_volume": "512971",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "512971",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "385541",
+          "etf_quote_daily_average_volume": "18359.095238095237",
+          "etf_quote_derived_volume": "385541",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "385541",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202507",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "39176600",
+          "etf_quote_daily_average_volume": "1780754.5454545454",
+          "etf_quote_derived_volume": "39176600",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "39176600",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "33676510",
+          "etf_quote_daily_average_volume": "1530750.4545454546",
+          "etf_quote_derived_volume": "33676510",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "33676510",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "4355991",
+          "etf_quote_daily_average_volume": "197999.5909090909",
+          "etf_quote_derived_volume": "4355991",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "4355991",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "480923",
+          "etf_quote_daily_average_volume": "21860.136363636364",
+          "etf_quote_derived_volume": "480923",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "480923",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "469157",
+          "etf_quote_daily_average_volume": "21325.31818181818",
+          "etf_quote_derived_volume": "469157",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "469157",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202508",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "43924410",
+          "etf_quote_daily_average_volume": "2196220.5",
+          "etf_quote_derived_volume": "43924410",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "43924410",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "23130200",
+          "etf_quote_daily_average_volume": "1156510",
+          "etf_quote_derived_volume": "23130200",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "23130200",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "4610207",
+          "etf_quote_daily_average_volume": "230510.35",
+          "etf_quote_derived_volume": "4610207",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "4610207",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "379434",
+          "etf_quote_daily_average_volume": "18971.7",
+          "etf_quote_derived_volume": "379434",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "379434",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "410344",
+          "etf_quote_daily_average_volume": "20517.2",
+          "etf_quote_derived_volume": "410344",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "410344",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202509",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "48499310",
+          "etf_quote_daily_average_volume": "2424965.5",
+          "etf_quote_derived_volume": "48499310",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "48499310",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "29593470",
+          "etf_quote_daily_average_volume": "1479673.5",
+          "etf_quote_derived_volume": "29593470",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "29593470",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "5170480",
+          "etf_quote_daily_average_volume": "258524",
+          "etf_quote_derived_volume": "5170480",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5170480",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "361320",
+          "etf_quote_daily_average_volume": "18066",
+          "etf_quote_derived_volume": "361320",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "361320",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "446441",
+          "etf_quote_daily_average_volume": "22322.05",
+          "etf_quote_derived_volume": "446441",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "446441",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202510",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "73173750",
+          "etf_quote_daily_average_volume": "3326079.5454545454",
+          "etf_quote_derived_volume": "73173750",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "73173750",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "39407190",
+          "etf_quote_daily_average_volume": "1791235.9090909092",
+          "etf_quote_derived_volume": "39407190",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "39407190",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "7847289",
+          "etf_quote_daily_average_volume": "356694.95454545453",
+          "etf_quote_derived_volume": "7847289",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "7847289",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "639889",
+          "etf_quote_daily_average_volume": "29085.863636363636",
+          "etf_quote_derived_volume": "639889",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "639889",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "480566",
+          "etf_quote_daily_average_volume": "21843.909090909092",
+          "etf_quote_derived_volume": "480566",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "480566",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202511",
+      "session_count": 18,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 18,
+          "daily_union_volume": "52968200",
+          "etf_quote_daily_average_volume": "2942677.777777778",
+          "etf_quote_derived_volume": "52968200",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "52968200",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 18,
+          "daily_union_volume": "41327100",
+          "etf_quote_daily_average_volume": "2295950",
+          "etf_quote_derived_volume": "41327100",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "41327100",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 18,
+          "daily_union_volume": "6057659",
+          "etf_quote_daily_average_volume": "336536.6111111111",
+          "etf_quote_derived_volume": "6057659",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6057659",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 18,
+          "daily_union_volume": "362840",
+          "etf_quote_daily_average_volume": "20157.777777777777",
+          "etf_quote_derived_volume": "362840",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "362840",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 18,
+          "daily_union_volume": "397911",
+          "etf_quote_daily_average_volume": "22106.166666666668",
+          "etf_quote_derived_volume": "397911",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "397911",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202512",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "258963680",
+          "etf_quote_daily_average_volume": "11771076.363636363",
+          "etf_quote_derived_volume": "258963680",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "258963680",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "59106650",
+          "etf_quote_daily_average_volume": "2686665.909090909",
+          "etf_quote_derived_volume": "59106650",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "59106650",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "4783645",
+          "etf_quote_daily_average_volume": "217438.4090909091",
+          "etf_quote_derived_volume": "4783645",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "4783645",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "322606",
+          "etf_quote_daily_average_volume": "14663.90909090909",
+          "etf_quote_derived_volume": "322606",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "322606",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "536528",
+          "etf_quote_daily_average_volume": "24387.636363636364",
+          "etf_quote_derived_volume": "536528",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "536528",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202601",
+      "session_count": 19,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 19,
+          "daily_union_volume": "92274230",
+          "etf_quote_daily_average_volume": "4856538.421052632",
+          "etf_quote_derived_volume": "92274230",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "92274230",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 19,
+          "daily_union_volume": "34431450",
+          "etf_quote_daily_average_volume": "1812181.5789473683",
+          "etf_quote_derived_volume": "34431450",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "34431450",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 19,
+          "daily_union_volume": "5552209",
+          "etf_quote_daily_average_volume": "292221.5263157895",
+          "etf_quote_derived_volume": "5552209",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5552209",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 19,
+          "daily_union_volume": "344636",
+          "etf_quote_daily_average_volume": "18138.736842105263",
+          "etf_quote_derived_volume": "344636",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "344636",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 19,
+          "daily_union_volume": "628820",
+          "etf_quote_daily_average_volume": "33095.78947368421",
+          "etf_quote_derived_volume": "628820",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "628820",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202602",
+      "session_count": 18,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 18,
+          "daily_union_volume": "171899690",
+          "etf_quote_daily_average_volume": "9549982.777777778",
+          "etf_quote_derived_volume": "171899690",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "171899690",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 18,
+          "daily_union_volume": "38748650",
+          "etf_quote_daily_average_volume": "2152702.777777778",
+          "etf_quote_derived_volume": "38748650",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "38748650",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 18,
+          "daily_union_volume": "6601939",
+          "etf_quote_daily_average_volume": "366774.3888888889",
+          "etf_quote_derived_volume": "6601939",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6601939",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 18,
+          "daily_union_volume": "391430",
+          "etf_quote_daily_average_volume": "21746.11111111111",
+          "etf_quote_derived_volume": "391430",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "391430",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 18,
+          "daily_union_volume": "426853",
+          "etf_quote_daily_average_volume": "23714.055555555555",
+          "etf_quote_derived_volume": "426853",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "426853",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202603",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "195367930",
+          "etf_quote_daily_average_volume": "9303234.761904761",
+          "etf_quote_derived_volume": "195367930",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "195367930",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "94726640",
+          "etf_quote_daily_average_volume": "4510792.380952381",
+          "etf_quote_derived_volume": "94726640",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "94726640",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "12023079",
+          "etf_quote_daily_average_volume": "572527.5714285715",
+          "etf_quote_derived_volume": "12023079",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "12023079",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "647786",
+          "etf_quote_daily_average_volume": "30846.95238095238",
+          "etf_quote_derived_volume": "647786",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "647786",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "442121",
+          "etf_quote_daily_average_volume": "21053.380952380954",
+          "etf_quote_derived_volume": "442121",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "442121",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202604",
+      "session_count": 21,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 21,
+          "daily_union_volume": "94644910",
+          "etf_quote_daily_average_volume": "4506900.476190476",
+          "etf_quote_derived_volume": "94644910",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "94644910",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 21,
+          "daily_union_volume": "333131650",
+          "etf_quote_daily_average_volume": "15863411.904761905",
+          "etf_quote_derived_volume": "333131650",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "333131650",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 21,
+          "daily_union_volume": "8061937",
+          "etf_quote_daily_average_volume": "383901.7619047619",
+          "etf_quote_derived_volume": "8061937",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "8061937",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 21,
+          "daily_union_volume": "640045",
+          "etf_quote_daily_average_volume": "30478.333333333332",
+          "etf_quote_derived_volume": "640045",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "640045",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 21,
+          "daily_union_volume": "457187",
+          "etf_quote_daily_average_volume": "21770.809523809523",
+          "etf_quote_derived_volume": "457187",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "457187",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202605",
+      "session_count": 18,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 18,
+          "daily_union_volume": "62469660",
+          "etf_quote_daily_average_volume": "3470536.6666666665",
+          "etf_quote_derived_volume": "62469660",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "62469660",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 18,
+          "daily_union_volume": "268843500",
+          "etf_quote_daily_average_volume": "14935750",
+          "etf_quote_derived_volume": "268843500",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "268843500",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 18,
+          "daily_union_volume": "6768191",
+          "etf_quote_daily_average_volume": "376010.6111111111",
+          "etf_quote_derived_volume": "6768191",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "6768191",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 18,
+          "daily_union_volume": "428429",
+          "etf_quote_daily_average_volume": "23801.61111111111",
+          "etf_quote_derived_volume": "428429",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "428429",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 18,
+          "daily_union_volume": "432247",
+          "etf_quote_daily_average_volume": "24013.722222222223",
+          "etf_quote_derived_volume": "432247",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "432247",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202606",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "130670550",
+          "etf_quote_daily_average_volume": "5939570.454545454",
+          "etf_quote_derived_volume": "130670550",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "130670550",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "525616110",
+          "etf_quote_daily_average_volume": "23891641.363636363",
+          "etf_quote_derived_volume": "525616110",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "525616110",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "11447440",
+          "etf_quote_daily_average_volume": "520338.1818181818",
+          "etf_quote_derived_volume": "11447440",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "11447440",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "591553",
+          "etf_quote_daily_average_volume": "26888.772727272728",
+          "etf_quote_derived_volume": "591553",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "591553",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "3311751",
+          "etf_quote_daily_average_volume": "150534.13636363635",
+          "etf_quote_derived_volume": "3311751",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "3311751",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202607",
+      "session_count": 22,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 22,
+          "daily_union_volume": "117398930",
+          "etf_quote_daily_average_volume": "5336315",
+          "etf_quote_derived_volume": "117398930",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "117398930",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 22,
+          "daily_union_volume": "444367010",
+          "etf_quote_daily_average_volume": "20198500.454545453",
+          "etf_quote_derived_volume": "444367010",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "444367010",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 22,
+          "daily_union_volume": "8541644",
+          "etf_quote_daily_average_volume": "388256.54545454547",
+          "etf_quote_derived_volume": "8541644",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "8541644",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 22,
+          "daily_union_volume": "543917",
+          "etf_quote_daily_average_volume": "24723.5",
+          "etf_quote_derived_volume": "543917",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "543917",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 22,
+          "daily_union_volume": "3983797",
+          "etf_quote_daily_average_volume": "181081.68181818182",
+          "etf_quote_derived_volume": "3983797",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "3983797",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202608",
+      "session_count": 20,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 20,
+          "daily_union_volume": "63986810",
+          "etf_quote_daily_average_volume": "3199340.5",
+          "etf_quote_derived_volume": "63986810",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "63986810",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 20,
+          "daily_union_volume": "270155510",
+          "etf_quote_daily_average_volume": "13507775.5",
+          "etf_quote_derived_volume": "270155510",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "270155510",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 20,
+          "daily_union_volume": "5191703",
+          "etf_quote_daily_average_volume": "259585.15",
+          "etf_quote_derived_volume": "5191703",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "5191703",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 20,
+          "daily_union_volume": "327127",
+          "etf_quote_daily_average_volume": "16356.35",
+          "etf_quote_derived_volume": "327127",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "327127",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 20,
+          "daily_union_volume": "3070814",
+          "etf_quote_daily_average_volume": "153540.7",
+          "etf_quote_derived_volume": "3070814",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "3070814",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    },
+    {
+      "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+      "year_month": "202609",
+      "session_count": 19,
+      "inventory": [
+        {
+          "symbol": "1475",
+          "sessions": 19,
+          "daily_union_volume": "67103160",
+          "etf_quote_daily_average_volume": "3531745.263157895",
+          "etf_quote_derived_volume": "67103160",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "67103160",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1306",
+          "sessions": 19,
+          "daily_union_volume": "275418950",
+          "etf_quote_daily_average_volume": "14495734.210526315",
+          "etf_quote_derived_volume": "275418950",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "275418950",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1321",
+          "sessions": 19,
+          "daily_union_volume": "4744845",
+          "etf_quote_daily_average_volume": "249728.68421052632",
+          "etf_quote_derived_volume": "4744845",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "4744845",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "1346",
+          "sessions": 19,
+          "daily_union_volume": "356724",
+          "etf_quote_daily_average_volume": "18774.947368421053",
+          "etf_quote_derived_volume": "356724",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "356724",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        },
+        {
+          "symbol": "2558",
+          "sessions": 19,
+          "daily_union_volume": "3266145",
+          "etf_quote_daily_average_volume": "171902.36842105264",
+          "etf_quote_derived_volume": "3266145",
+          "etf_quote_difference_vs_daily_union": "0",
+          "monthly_market_table_volume": "3266145",
+          "monthly_market_table_difference_vs_daily_union": "0",
+          "official_product_difference": "0",
+          "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+          "daily_volume_independently_certified": false
+        }
+      ],
+      "etf_quote_matches": 5,
+      "monthly_market_table_matches": 5,
+      "unresolved_official_product_differences": [],
+      "limitations": [
+        "Official products disagree for 1306 and 1321; cause is not inferred",
+        "A monthly average multiplied by session count does not independently certify each daily volume",
+        "This reconciliation does not verify exceptional or intraday halts"
+      ],
+      "qualified_for_real_data": false,
+      "authorized_runs": 0,
+      "pnl_runs": 0
+    }
+  ],
+  "source_files": [
+    {
+      "year_month": "202401",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202401.xlsx",
+      "sha256": "3e7c861b01031585aa1a19756f4f4beef752c7b60bb655c874b95fc296d5f257"
+    },
+    {
+      "year_month": "202401",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202401.xlsx",
+      "sha256": "e2a79f97bf8a110de369506f97e206df0bbf07c2e0922680d2a5d3fa808a17e7"
+    },
+    {
+      "year_month": "202402",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202402.xlsx",
+      "sha256": "c63e6bffd703cc035bf5abf2f97465ead87bf94265c79b08983568acabdbb622"
+    },
+    {
+      "year_month": "202402",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202402.xlsx",
+      "sha256": "d2c2703dcda9179b198cbb211afe4c27e5e361a985dac8c247e8a5a4ba138b22"
+    },
+    {
+      "year_month": "202403",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202403.xlsx",
+      "sha256": "e680aadac4624b8eb2414e498f0ff301e8c6e40eee4801a1a8778f7a6c9ab98b"
+    },
+    {
+      "year_month": "202403",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202403.xlsx",
+      "sha256": "49d055d383e490c0436dc520ed90b2643ecdd8eac4545d85da5bc2235a19ee13"
+    },
+    {
+      "year_month": "202404",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202404.xlsx",
+      "sha256": "6ba5ca924d71bfd926e9239e0550d409af5c36617ac600fc9a8469d644333526"
+    },
+    {
+      "year_month": "202404",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202404.xlsx",
+      "sha256": "be7384346a1e822f209309ec733f3dbd01fbd6ebe069ec93b6dbc015747921a9"
+    },
+    {
+      "year_month": "202405",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202405.xlsx",
+      "sha256": "7c9036bfe57482f027719ee29e6db5b9c1d493cc30c5a120bba0a76f89e17152"
+    },
+    {
+      "year_month": "202405",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202405.xlsx",
+      "sha256": "0977313b6933f49b813638d94c477872a9fc8a448294f4a13100373f1530174c"
+    },
+    {
+      "year_month": "202406",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202406.xlsx",
+      "sha256": "3fdae7f4011e8bf757a76a1e6486dbb17296c6c1cddffe994deaa36e1afba859"
+    },
+    {
+      "year_month": "202406",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202406.xlsx",
+      "sha256": "c3eb0f5ceb4d41923be70e6739500140a75e75a11440eb54b32d6115f5ac5d3b"
+    },
+    {
+      "year_month": "202407",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202407.xlsx",
+      "sha256": "73d2e21ac04614b6eca5bf2f95bf27419b6d5527bc0a29eed4d42172e6d0d95c"
+    },
+    {
+      "year_month": "202407",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202407.xlsx",
+      "sha256": "537ca2999c4b67ea9522a51c1a17d0cf4ec835283ce32ddca374b1ddd873b90b"
+    },
+    {
+      "year_month": "202408",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202408.xlsx",
+      "sha256": "6858ea9d08d624bcd997e57f22785c3b1cf317ac499598111e8411e2a7549ab1"
+    },
+    {
+      "year_month": "202408",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202408.xlsx",
+      "sha256": "02a005def86478a544b2fefc35d95b891e0f74f07b1bf2fb26b8cc14a761bfc7"
+    },
+    {
+      "year_month": "202409",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202409.xlsx",
+      "sha256": "66b6a3dba10d05e70cb5953d1030b03fbfa16bf0ed8d2142f69408b0a736fe96"
+    },
+    {
+      "year_month": "202409",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202409.xlsx",
+      "sha256": "6045fdeb031af5b241745c2bd788d598e1ea31cfc34d5325ffc7aafce8f69c61"
+    },
+    {
+      "year_month": "202410",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202410.xlsx",
+      "sha256": "81c232132d4e77e3e02d57fe7891f954cb574eb29baa8f5c6018002a2c75fa3c"
+    },
+    {
+      "year_month": "202410",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202410.xlsx",
+      "sha256": "1a03a3e628a954071a4ed84bfc27ed274e521c9d4a4eb16df9c226269e09d328"
+    },
+    {
+      "year_month": "202411",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202411.xlsx",
+      "sha256": "1ba55d516e16cb7dc9c419373196fcd8b83fcc2c38f582105cabcb6f00eff693"
+    },
+    {
+      "year_month": "202411",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202411.xlsx",
+      "sha256": "9cdd1067da629afbf7631453af9081fbeb8a507c26cfb05f948785ea3febf0f7"
+    },
+    {
+      "year_month": "202412",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202412.xlsx",
+      "sha256": "f5de03f79ac22a7e5e7e454a721957452efc490f7dd27a9e8f3252d19e0d0ff9"
+    },
+    {
+      "year_month": "202412",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202412.xlsx",
+      "sha256": "618c4d658acf90fa3645f9b79c0440041d5eaecd21c17b7ec9266464cc1a8b8f"
+    },
+    {
+      "year_month": "202501",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202501.xlsx",
+      "sha256": "1852642794ed3feb84a1471d0299a391c3e24bcea603395f243c39aca61bc5e8"
+    },
+    {
+      "year_month": "202501",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202501.xlsx",
+      "sha256": "0596e9a679558fa4923be9736382c4cfc333a62906bdb6ce1b44cad0cefebfb2"
+    },
+    {
+      "year_month": "202502",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202502.xlsx",
+      "sha256": "00dfbd157bc7f31834d590854e73f675d8a1ebf6394b8a6590f7abfd27468b65"
+    },
+    {
+      "year_month": "202502",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202502.xlsx",
+      "sha256": "f24c08b8b6e83487d9c50506347a139d4faeb8a3cdde5327c5285cd81f6dd58b"
+    },
+    {
+      "year_month": "202503",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202503.xlsx",
+      "sha256": "30228cbdbdb04d402ba97c22198404cfa2906c98fef9d92659894a67479903b7"
+    },
+    {
+      "year_month": "202503",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202503.xlsx",
+      "sha256": "0fbb78c3ca100bf41c0ac6bf8de6cdff343a51a3ad3b2903ce0e2baa5b8dbfce"
+    },
+    {
+      "year_month": "202504",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202504.xlsx",
+      "sha256": "16743e45f05fdbd32b778eb215d49e8680850c100710a2142ba9ffdcb4257c13"
+    },
+    {
+      "year_month": "202504",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202504.xlsx",
+      "sha256": "f444aa4ae96a15067bc464c50eb9879837f5a101f518a7f0b167f8a48135f0b9"
+    },
+    {
+      "year_month": "202505",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202505.xlsx",
+      "sha256": "227ce013342080d192274bd46aa07ec7eb2f9ce8270d603238af4aac47a733a1"
+    },
+    {
+      "year_month": "202505",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202505.xlsx",
+      "sha256": "a8218b6a9c663004aa2cd6d6b73b5da376d12d190f9f2abd76bd04a0768d51db"
+    },
+    {
+      "year_month": "202506",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202506.xlsx",
+      "sha256": "54826f0cbd0ba91fb3b8eddd40b83f330f97c1d18de056402f29b3b7e7a0f8b9"
+    },
+    {
+      "year_month": "202506",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202506.xlsx",
+      "sha256": "968ec9561107db461882366f57efe2eb51c3e32d5806a5f9f50a5aac363e23bb"
+    },
+    {
+      "year_month": "202507",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202507.xlsx",
+      "sha256": "b264fa3d98fb71068ec486fe7c19f41f405909b31a389c94db71d8fa0eb0bbc3"
+    },
+    {
+      "year_month": "202507",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202507.xlsx",
+      "sha256": "208490f7521a451ad38307faf4c1dd885a7878439dfd52e09c17f75dbe7d1a16"
+    },
+    {
+      "year_month": "202508",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202508.xlsx",
+      "sha256": "15a929c5aea0e31208c75e7c24ec083354b3e654859ddc5f7be2d9a14b8bf785"
+    },
+    {
+      "year_month": "202508",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202508.xlsx",
+      "sha256": "8a44d667d2a0f8b3eeb9279c72345beed8f3e056e2db10a334e8ba4d4dcbb870"
+    },
+    {
+      "year_month": "202509",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202509.xlsx",
+      "sha256": "c2781bb818071d9fb59140d55cea89dacdf6bad362c04be2382a26be9f5be24f"
+    },
+    {
+      "year_month": "202509",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202509.xlsx",
+      "sha256": "6847408c09e8ff0361786d7830877aea90cecb3e20056f54fbbef7de0e1e985f"
+    },
+    {
+      "year_month": "202510",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202510.xlsx",
+      "sha256": "2415c10c8539f8e31ca8a7509732e3b087f687e7d50577c15f1ece47c7063426"
+    },
+    {
+      "year_month": "202510",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202510.xlsx",
+      "sha256": "7986e8e63b209bcb7fb386c0dc760883566b00d8ed52c86b1552934d3d824ec9"
+    },
+    {
+      "year_month": "202511",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202511.xlsx",
+      "sha256": "c57aea7c4c96aab89c20094a3c920c09c73dc8ac8f837543b6bde40ee7fa3737"
+    },
+    {
+      "year_month": "202511",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202511.xlsx",
+      "sha256": "9c6ff2cb7b16dd685f596b21b807fa89d9c7ea810fe11eeadfb3c993e93dd809"
+    },
+    {
+      "year_month": "202512",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202512.xlsx",
+      "sha256": "00511d4aa220fdbfc060ccd10807c53225c7f341c1b1c5adcee7c79ce2f3a9dc"
+    },
+    {
+      "year_month": "202512",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202512.xlsx",
+      "sha256": "461741d37b8aa2c362582e876917f17420e9b1a8715a2acea6f2c1965ad2ec52"
+    },
+    {
+      "year_month": "202601",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202601.xlsx",
+      "sha256": "23ae0abbfcf61ce6497435fc49258f7f8f89357f7948cc1535adbfdf031cb03f"
+    },
+    {
+      "year_month": "202601",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202601.xlsx",
+      "sha256": "87c1b4ece5c6a0e7e47f019f2d987b7c314348a6bec10c172e19b4fc76f3d65e"
+    },
+    {
+      "year_month": "202602",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202602.xlsx",
+      "sha256": "8ad0e187f689801fffc78a01dd595cc676170915e02f38377b3327350be72339"
+    },
+    {
+      "year_month": "202602",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202602.xlsx",
+      "sha256": "d55db6b8d446bc05ab6309506ce0aeab2eb9d33c76e4b43e6aba7239c0b10dff"
+    },
+    {
+      "year_month": "202603",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202603.xlsx",
+      "sha256": "2047e23b53fe7ca84d3a7341da0d66517d550638d148c5cad1d8e84f7b8da98f"
+    },
+    {
+      "year_month": "202603",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202603.xlsx",
+      "sha256": "7a411635165a8944f18b40cca9638d8aca4157b4746959b2b544d47f49aadbd9"
+    },
+    {
+      "year_month": "202604",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202604.xlsx",
+      "sha256": "d6705698edd1c7aa4d5a1288cfd9cda9484f49c12ff5ff318b3f82617bd99904"
+    },
+    {
+      "year_month": "202604",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202604.xlsx",
+      "sha256": "57db330eef417422594db88a08005b5629c74fb175fef2409d660e4a947566c3"
+    },
+    {
+      "year_month": "202605",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202605.xlsx",
+      "sha256": "e67aa666ad55cbe4bd0070f0b6b9992cb2574da25e8de78b45810eb9178c56a3"
+    },
+    {
+      "year_month": "202605",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202605.xlsx",
+      "sha256": "3a8b9a5b4bf936ce2573abc9d2bcc610c8d7ffb0af505aa8e4fb229613b75a6c"
+    },
+    {
+      "year_month": "202606",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202606.xlsx",
+      "sha256": "79b651e1d4417e7a4362d09d867f4456d7de25821d1a5eb363a36980f5f354a5"
+    },
+    {
+      "year_month": "202606",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202606.xlsx",
+      "sha256": "e5affb1f83a29d243c2892db4365aee45995202bae11a353948ec01efb83a0df"
+    },
+    {
+      "year_month": "202607",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202607.xlsx",
+      "sha256": "3311d7e0ac0cdb73bdb9bab3e784628f4c15d5c65e41615e00dbd65d316b7438"
+    },
+    {
+      "year_month": "202607",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202607.xlsx",
+      "sha256": "4028cde24976cc1121806336e1e43292ece2b65dee29f5b50a35e9ed946375e3"
+    },
+    {
+      "year_month": "202608",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202608.xlsx",
+      "sha256": "36a4fe369fe715f4e1aaadad44578284fb64fd168570c9db841e99bd46b3e42a"
+    },
+    {
+      "year_month": "202608",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202608.xlsx",
+      "sha256": "7e82291b6a50094c770408f1c4681e662e6062cffe43dc1574a020128542dfab"
+    },
+    {
+      "year_month": "202609",
+      "product": "ETF銘柄別取引状況",
+      "path": "data/raw/jpx-etf-quotes/202609.xlsx",
+      "sha256": "5b586fc89108c19d0206cf0bb7ec7b0b3be075d31f436e274577e51705d79958"
+    },
+    {
+      "year_month": "202609",
+      "product": "月間相場表",
+      "path": "data/raw/jpx-monthly/ivt_202609.xlsx",
+      "sha256": "e2c2f20c313fc3f4acc4a3771654fb0ce13a4b73babebe12d97bf37a454a4cc9"
+    }
+  ],
+  "inventory_path": "data/results/multi-etf-official-inventory-2026-11-21.json",
+  "inventory_sha256": "b7574312f844f3d503994956128308388bf6f22ba2fe9935c7bdaaddd25cc1d9",
+  "as_of": "2026-12-04T13:26:57.096559+00:00",
+  "limitations": [
+    "Monthly agreement does not independently certify individual daily volumes",
+    "Official product differences are preserved without inferred cause or correction",
+    "Exceptional and intraday halts remain unverified"
+  ],
+  "qualified_for_real_data": false,
+  "authorized_runs": 0,
+  "pnl_runs": 0
+}

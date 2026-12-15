@@ -1,0 +1,54 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T13:38:14.556047+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.3"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-25-v13.json": "7460db04f51867f64a72783151cce4a266e87d1013166fb3d5958a1db29e6e76",
+    "src/stock_ai/backtest/execution_cost_check.py": "af24e88f09ddea013cf3c34bdf47519977e4a9550dd88d9d45ad3cfab2866637",
+    "src/stock_ai/backtest/rehearsal_runner.py": "40e7e26e9fd1920f3ea3b76b34b39eceb6ef9bb92c28f139f70126c2df2e171e",
+    "tests/test_execution_cost_check.py": "dcc7103128d9629a47c245ba441676cd81cba99807e0505c71098253e8f5fa1b",
+    "tests/test_rehearsal_runner.py": "d1b9c6f90bdcef2e73e4e606f83f13fd51cae1edaabdce7e60da800034c4b5ff",
+    "docs/multi-etf/execution-cost-gate-2026-11-25-v1.md": "b1c1ae0f601c3e741981f26e19cc35fc3b288da6681ac22d74dfd671b1afcd65"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 3,
+    "full_passed": 823,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-25-v13.json",
+  "partial_scope": "D2.3 synthetic cost gate connected; real-market evidence semantics and contract pending"
+}

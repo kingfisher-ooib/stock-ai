@@ -1,0 +1,30 @@
+{
+  "schema": "stock-ai-market-fill-assumption-1",
+  "assumption_id": "multi_etf_daily_auction_full_fill_v1",
+  "registered_at": "2026-11-22T00:00:00+09:00",
+  "entry": {
+    "decision": "previous_session_close",
+    "order": "limit_at_previous_close_101_percent_rounded_down_to_tick",
+    "execution_point": "next_session_open",
+    "allocation": "full_quantity_if_open_at_or_below_limit"
+  },
+  "exit": {
+    "decision": "previous_session_close",
+    "execution_point": "next_session_open",
+    "allocation": "full_quantity"
+  },
+  "terminal": {
+    "decision": "predeclared_before_period",
+    "execution_point": "final_session_close",
+    "allocation": "full_quantity"
+  },
+  "unsupported": [
+    "partial_allocation",
+    "no_open_or_close_auction_price",
+    "trading_halt_or_special_quote_unverified",
+    "order_acceptance_unverified"
+  ],
+  "unsupported_action": "stop_without_metrics",
+  "actual_allocation_verified": false,
+  "qualified_for_real_data": false
+}

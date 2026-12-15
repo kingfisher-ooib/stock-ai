@@ -1,0 +1,16 @@
+[
+  {
+    "symbol": "1306",
+    "screen_directory": "data/raw/manual-rakuten-1306-screen-20261204-v1",
+    "screen_manifest_sha256": "21918fc7aee8dc9152fdde7291b12ee835ee33905abcc18d5e1251a3534a59e2",
+    "csv_directory": "data/raw/manual-rakuten-1306-20261203-v1",
+    "csv_manifest_sha256": "2fb2ca01e9f856cbb5ecbd2e2462be10132db8fe82641836f8f13ceecad977d8"
+  },
+  {
+    "symbol": "1321",
+    "screen_directory": "data/raw/manual-rakuten-1321-screen-20261204-v1",
+    "screen_manifest_sha256": "97697c87118a9d52d5e8a88db9830a44b41c23a67d333c77b2defb1a13aa5044",
+    "csv_directory": "data/raw/manual-rakuten-1321-20261203-v1",
+    "csv_manifest_sha256": "00e88d4b99f5893a6824086198893c0d405e760989f22d36512d62489f831d9a"
+  }
+]

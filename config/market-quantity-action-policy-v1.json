@@ -1,0 +1,13 @@
+{
+  "schema": "stock-ai-market-quantity-action-policy-1",
+  "policy_id": "multi_etf_frozen_quantity_dated_lot_action_v1",
+  "registered_at": "2026-11-23T00:00:00+09:00",
+  "quantity_basis": "previous_session_frozen_quantity",
+  "opening_price_can_increase_quantity": false,
+  "lot_requirement": "certified_dated_lot_and_exact_multiple",
+  "corporate_action_requirement": "certified_target_session_state",
+  "known_target_session_action": "expire_order_before_cash_mutation",
+  "unknown_lot_or_action": "stop_without_metrics",
+  "gap_loss_above_budget": "record_not_cancel_or_resize",
+  "qualified_for_real_data": false
+}

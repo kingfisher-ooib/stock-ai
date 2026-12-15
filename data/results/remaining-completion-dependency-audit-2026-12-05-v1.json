@@ -1,0 +1,77 @@
+{
+  "adapter_calls": 0,
+  "as_of": "2026-12-05T15:00:00+09:00",
+  "audited_official_observation_paths": [
+    "jpx_daily_stock_report",
+    "jquants_daily_ohlcv"
+  ],
+  "authorized_runs": 0,
+  "completed_main_items": 7,
+  "completed_subitems": 34,
+  "completion_claims_authorized": 0,
+  "items": [
+    {
+      "item": "D1.2",
+      "reason": "historical_publication_and_version_not_certified",
+      "status": "BLOCKED",
+      "unblock_class": "external_primary_evidence"
+    },
+    {
+      "item": "D1.3",
+      "reason": "full_calendar_halt_price_volume_certification_missing",
+      "status": "BLOCKED",
+      "unblock_class": "external_primary_evidence"
+    },
+    {
+      "item": "D1.5",
+      "reason": "positive_market_quality_certification_missing",
+      "status": "BLOCKED",
+      "unblock_class": "depends_on_D1.2_and_D1.3"
+    },
+    {
+      "item": "D4.2",
+      "reason": "no_audited_same_session_ohlcv_path_before_16_00_jst",
+      "status": "BLOCKED",
+      "unblock_class": "new_external_path_or_elapsed_forward_observation"
+    },
+    {
+      "item": "D4.3",
+      "reason": "real_observation_provenance_and_execution_unverified",
+      "status": "BLOCKED",
+      "unblock_class": "depends_on_D4.2"
+    },
+    {
+      "item": "D4.4",
+      "reason": "actual_market_run_not_started_or_observed_for_fixed_period",
+      "status": "BLOCKED",
+      "unblock_class": "depends_on_D1.5_D4.2_and_elapsed_time"
+    },
+    {
+      "item": "D4.5",
+      "reason": "real_market_comparison_and_out_of_period_replication_absent",
+      "status": "BLOCKED",
+      "unblock_class": "depends_on_D4.4"
+    }
+  ],
+  "main_progress_percent": 50.0,
+  "metrics": null,
+  "observation_loads": 0,
+  "orders_sent": 0,
+  "pins": {
+    "forward_registration": "3270ebeefee0090ef591aa1cfe129003a0d0cd37ba7d54328e7fe1b380ff000d",
+    "market_preflight": "809699862011b15c7307a08bd84eaf752bd4d344838a67958793f53391dd27f1",
+    "observation_paths": {
+      "jpx_daily_stock_report": "3a465a460a067c24c4716225f9e02051fac029ff039a7c46f2ae865f9766c96a",
+      "jquants_daily_ohlcv": "d3375cbc46b2547b5590985bf35e7a7b936e2ff2aff6cbd89b5b0ffb45a50184"
+    },
+    "source_timing": "fda5e8580519ea03a7e170caded0c935916a84ada551f64d327538297365d2eb"
+  },
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "remaining_main_items": 7,
+  "schema": "stock-ai-remaining-completion-dependency-audit-1",
+  "state_initializations": 0,
+  "status": "NO_IN_SCOPE_COMPLETION_RELEASE",
+  "total_subitems": 42,
+  "user_action_required": false
+}

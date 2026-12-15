@@ -1,0 +1,59 @@
+{
+  "role": "partial_lot_tick_notice_evidence_not_backtest_input",
+  "created_at": "2026-11-23T14:59:35.093518+00:00",
+  "sources": [
+    {
+      "name": "1321-tse-lot-tick",
+      "url": "https://www.jpx.co.jp/news/1030/20260915-01.html",
+      "started_at": "2026-11-23T14:59:09.432239+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/news/1030/20260915-01.html",
+      "path": "data/raw/jpx-lot-notices-20261123T145909431989Z/1321-tse-lot-tick.html",
+      "sha256": "d2e74de916cc81a63538084efa005cd5933cb13c4a7f5f8c511803f06aca214e",
+      "bytes": 27857,
+      "retrieved_at": "2026-11-23T14:59:09.878679+00:00"
+    },
+    {
+      "name": "1321-ose-options",
+      "url": "https://www.jpx.co.jp/news/2020/20260918-01.html",
+      "started_at": "2026-11-23T14:59:09.878706+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www.jpx.co.jp/news/2020/20260918-01.html",
+      "path": "data/raw/jpx-lot-notices-20261123T145909431989Z/1321-ose-options.html",
+      "sha256": "d03033bde12e0dfe6a025fd1a215e1c0d7447fe266da20077ead2f3b1d6f5883",
+      "bytes": 27063,
+      "retrieved_at": "2026-11-23T14:59:10.114497+00:00"
+    }
+  ],
+  "manifest_sha256": "59b29cecdbc37456c3608eaa339acc99401c84578740cef6d9ece5894b44ac8e",
+  "symbol": "1321",
+  "exchange_notice_date": "2026-09-15",
+  "lot_change_date": "2026-10-05",
+  "lot_before": 1,
+  "lot_after": 10,
+  "tick_table_before": "ETF等（1口）呼値テーブル",
+  "tick_table_after": "TOPIX500呼値テーブル",
+  "tick_table_change_date": "2026-10-05",
+  "available_at": null,
+  "market_price_switch_date": null,
+  "options_adjustment": {
+    "notice_date": "2026-09-18",
+    "adjustment_date": "2026-10-05",
+    "strike_price_ratio": "1/100",
+    "open_interest_ratio": "10",
+    "underlying_units_before": 1,
+    "underlying_units_after": 10,
+    "scope": "securities_options_only_not_cash_market_price_confirmation"
+  },
+  "full_lot_history_verified": false,
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "notes": [
+    "Named tick table confirmed; historical price-band increments and effective rule versions still require verification",
+    "Publication dates are not verified intraday available_at timestamps",
+    "OSE option adjustments are not cash ETF split ratios; do not apply open-interest ratio to ETF positions",
+    "Cash-market price switch remains pending direct confirmation; previous monthly segment evidence preserved"
+  ]
+}

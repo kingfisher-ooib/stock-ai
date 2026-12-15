@@ -1,0 +1,45 @@
+{
+  "authorized_runs": 0,
+  "candidates": [
+    {
+      "metrics": null,
+      "reason_code": "input_audit_or_contract_failed",
+      "status": "EXCLUDED",
+      "symbol": "1475"
+    },
+    {
+      "metrics": null,
+      "reason_code": "input_audit_or_contract_failed",
+      "status": "EXCLUDED",
+      "symbol": "1306"
+    },
+    {
+      "metrics": null,
+      "reason_code": "input_audit_or_contract_failed",
+      "status": "EXCLUDED",
+      "symbol": "1321"
+    },
+    {
+      "metrics": null,
+      "reason_code": "input_audit_or_contract_failed",
+      "status": "EXCLUDED",
+      "symbol": "1346"
+    },
+    {
+      "metrics": null,
+      "reason_code": "input_audit_or_contract_failed",
+      "status": "EXCLUDED",
+      "symbol": "2558"
+    }
+  ],
+  "error_type": "ValueError",
+  "failed_stage": "official_daily_price_binding",
+  "metrics": null,
+  "parent_plan": null,
+  "parent_plan_reason": "fixed_comparison_not_fully_validated",
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "reason_code": "input_audit_or_contract_failed",
+  "schema": "stock-ai-market-research-failure-1",
+  "status": "BLOCKED_INPUT"
+}

@@ -1,0 +1,377 @@
+{
+  "role": "partial_corporate_evidence_gap_inventory_not_market_certification",
+  "as_of": "2026-11-27T11:17:44.090579+00:00",
+  "distribution_sha256": "215cd0ad7bf32650cffe3269d46857ae650ba5f96ef3cb00e3eeb2f97e0f557e",
+  "action_sha256": "60a7d56dca5ee88a52bab694a4fee278cfbcf88d5d1879ea175e36ce94d895bf",
+  "inventory": [
+    {
+      "symbol": "1475",
+      "known_distribution_rows": 6,
+      "event_gaps": {
+        "account_cash_available_at_unconfirmed": 6,
+        "ex_date_actual_not_independently_confirmed": 1,
+        "ex_date_unconfirmed": 5,
+        "historical_amount_availability_unconfirmed": 6,
+        "payment_start_date_not_independently_verified": 6,
+        "record_date_not_independently_verified": 6
+      },
+      "corporate_missing": [
+        "distribution_history_not_certified_complete",
+        "action_history_not_certified_complete",
+        "event_lot_before_after_not_independently_verified",
+        "market_switch_date_not_independently_verified"
+      ],
+      "events": [
+        {
+          "period_label": "2024-02",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2024-08",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-02",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-08",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-02",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-08",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        }
+      ],
+      "qualified_for_real_data": false
+    },
+    {
+      "symbol": "1306",
+      "known_distribution_rows": 3,
+      "event_gaps": {
+        "account_cash_available_at_unconfirmed": 3,
+        "ex_date_actual_not_independently_confirmed": 3,
+        "historical_amount_availability_unconfirmed": 3,
+        "payment_start_date_not_independently_verified": 3,
+        "record_date_not_independently_verified": 1,
+        "record_date_unconfirmed": 2
+      },
+      "corporate_missing": [
+        "distribution_history_not_certified_complete",
+        "action_history_not_certified_complete",
+        "event_lot_before_after_unconfirmed",
+        "market_switch_date_not_independently_verified"
+      ],
+      "events": [
+        {
+          "period_label": "2024-07",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-07",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-07",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        }
+      ],
+      "qualified_for_real_data": false
+    },
+    {
+      "symbol": "1321",
+      "known_distribution_rows": 3,
+      "event_gaps": {
+        "account_cash_available_at_unconfirmed": 3,
+        "ex_date_actual_not_independently_confirmed": 3,
+        "historical_amount_availability_unconfirmed": 3,
+        "payment_start_date_not_independently_verified": 3,
+        "record_date_not_independently_verified": 1,
+        "record_date_unconfirmed": 2
+      },
+      "corporate_missing": [
+        "distribution_history_not_certified_complete",
+        "action_history_not_certified_complete",
+        "event_lot_before_after_not_independently_verified",
+        "market_switch_date_unconfirmed_or_no_event_evidence"
+      ],
+      "events": [
+        {
+          "period_label": "2024-07",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-07",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-07",
+          "missing": [
+            "ex_date_actual_not_independently_confirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        }
+      ],
+      "qualified_for_real_data": false
+    },
+    {
+      "symbol": "1346",
+      "known_distribution_rows": 6,
+      "event_gaps": {
+        "account_cash_available_at_unconfirmed": 6,
+        "ex_date_unconfirmed": 6,
+        "historical_amount_availability_unconfirmed": 6,
+        "payment_start_date_not_independently_verified": 6,
+        "record_date_not_independently_verified": 2,
+        "record_date_unconfirmed": 4
+      },
+      "corporate_missing": [
+        "distribution_history_not_certified_complete",
+        "action_history_not_certified_complete",
+        "event_lot_before_after_unconfirmed",
+        "market_switch_date_unconfirmed_or_no_event_evidence"
+      ],
+      "events": [
+        {
+          "period_label": "2024-01",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2024-07",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-01",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-07",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-01",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-07",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        }
+      ],
+      "qualified_for_real_data": false
+    },
+    {
+      "symbol": "2558",
+      "known_distribution_rows": 5,
+      "event_gaps": {
+        "account_cash_available_at_unconfirmed": 5,
+        "ex_date_unconfirmed": 5,
+        "historical_amount_availability_unconfirmed": 5,
+        "payment_start_date_not_independently_verified": 5,
+        "record_date_not_independently_verified": 2,
+        "record_date_unconfirmed": 3
+      },
+      "corporate_missing": [
+        "distribution_history_not_certified_complete",
+        "action_history_not_certified_complete",
+        "event_lot_before_after_not_independently_verified",
+        "market_switch_date_not_independently_verified"
+      ],
+      "events": [
+        {
+          "period_label": "2024-06",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2024-12",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-06",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2025-12",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_not_independently_verified",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        },
+        {
+          "period_label": "2026-06",
+          "missing": [
+            "ex_date_unconfirmed",
+            "record_date_unconfirmed",
+            "historical_amount_availability_unconfirmed",
+            "account_cash_available_at_unconfirmed",
+            "payment_start_date_not_independently_verified"
+          ],
+          "qualified_for_real_data": false
+        }
+      ],
+      "qualified_for_real_data": false
+    }
+  ],
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "limitations": [
+    "Event list is incomplete; absence of an event is not proof of no corporate action",
+    "Ledger hashes and declared flags do not independently authenticate source contents or PIT",
+    "Scheduled payment is not confirmed account cash availability"
+  ],
+  "input_paths": {
+    "distribution": "data/results/multiyear-distribution-evidence-2026-11-27-v9.json",
+    "actions": "data/results/corporate-action-evidence-2026-11-23-v1.json"
+  }
+}

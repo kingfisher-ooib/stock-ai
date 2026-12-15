@@ -1,0 +1,105 @@
+{
+  "role": "jpx_official_volume_product_reconciliation_not_daily_certification",
+  "year_month": "202405",
+  "session_count": 21,
+  "inventory": [
+    {
+      "symbol": "1475",
+      "sessions": 21,
+      "daily_union_volume": "6002719",
+      "etf_quote_daily_average_volume": "285843.7619047619",
+      "etf_quote_derived_volume": "6002719",
+      "etf_quote_difference_vs_daily_union": "0",
+      "monthly_market_table_volume": "6002719",
+      "monthly_market_table_difference_vs_daily_union": "0",
+      "official_product_difference": "0",
+      "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+      "daily_volume_independently_certified": false
+    },
+    {
+      "symbol": "1306",
+      "sessions": 21,
+      "daily_union_volume": "36238200",
+      "etf_quote_daily_average_volume": "1725628.5714285714",
+      "etf_quote_derived_volume": "36238200",
+      "etf_quote_difference_vs_daily_union": "0",
+      "monthly_market_table_volume": "36239200",
+      "monthly_market_table_difference_vs_daily_union": "-1000",
+      "official_product_difference": "1000",
+      "status": "QUOTE_MATCH_MARKET_TABLE_DIFFERS",
+      "daily_volume_independently_certified": false
+    },
+    {
+      "symbol": "1321",
+      "sessions": 21,
+      "daily_union_volume": "5625225",
+      "etf_quote_daily_average_volume": "267867.85714285716",
+      "etf_quote_derived_volume": "5625225",
+      "etf_quote_difference_vs_daily_union": "0",
+      "monthly_market_table_volume": "5625228",
+      "monthly_market_table_difference_vs_daily_union": "-3",
+      "official_product_difference": "3",
+      "status": "QUOTE_MATCH_MARKET_TABLE_DIFFERS",
+      "daily_volume_independently_certified": false
+    },
+    {
+      "symbol": "1346",
+      "sessions": 21,
+      "daily_union_volume": "458160",
+      "etf_quote_daily_average_volume": "21817.14285714286",
+      "etf_quote_derived_volume": "458160",
+      "etf_quote_difference_vs_daily_union": "0",
+      "monthly_market_table_volume": "458160",
+      "monthly_market_table_difference_vs_daily_union": "0",
+      "official_product_difference": "0",
+      "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+      "daily_volume_independently_certified": false
+    },
+    {
+      "symbol": "2558",
+      "sessions": 21,
+      "daily_union_volume": "566530",
+      "etf_quote_daily_average_volume": "26977.619047619046",
+      "etf_quote_derived_volume": "566530",
+      "etf_quote_difference_vs_daily_union": "0",
+      "monthly_market_table_volume": "566530",
+      "monthly_market_table_difference_vs_daily_union": "0",
+      "official_product_difference": "0",
+      "status": "BOTH_OFFICIAL_PRODUCTS_MATCH",
+      "daily_volume_independently_certified": false
+    }
+  ],
+  "etf_quote_matches": 5,
+  "monthly_market_table_matches": 3,
+  "unresolved_official_product_differences": [
+    {
+      "symbol": "1306",
+      "difference": "1000"
+    },
+    {
+      "symbol": "1321",
+      "difference": "3"
+    }
+  ],
+  "limitations": [
+    "Official products disagree for 1306 and 1321; cause is not inferred",
+    "A monthly average multiplied by session count does not independently certify each daily volume",
+    "This reconciliation does not verify exceptional or intraday halts"
+  ],
+  "qualified_for_real_data": false,
+  "authorized_runs": 0,
+  "pnl_runs": 0,
+  "as_of": "2026-12-04T13:21:02.933379+00:00",
+  "source_files": [
+    {
+      "product": "ETF銘柄別取引状況_立会内1日平均売買高",
+      "path": "data/raw/jpx-etf-quotes/202405.xlsx",
+      "sha256": "7c9036bfe57482f027719ee29e6db5b9c1d493cc30c5a120bba0a76f89e17152"
+    },
+    {
+      "product": "月間相場表_売買高からToSTNeTを控除",
+      "path": "data/raw/jpx-monthly/ivt_202405.xlsx",
+      "sha256": "0977313b6933f49b813638d94c477872a9fc8a448294f4a13100373f1530174c"
+    }
+  ]
+}

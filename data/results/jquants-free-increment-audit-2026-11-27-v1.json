@@ -1,0 +1,247 @@
+{
+  "role": "raw_range_source_audit_not_backtest_input",
+  "period": [
+    "2026-09-03",
+    "2026-09-04"
+  ],
+  "manifest_sha256": "c48206a562496e341395c5b8775d16cf74777090d4aefa30ba5e00697bfa9737",
+  "as_of": "2026-11-27T08:32:59.901997+00:00",
+  "inventory": {
+    "1475": {
+      "expected": 2,
+      "raw_ohlcv_sessions": [
+        "2026-09-03",
+        "2026-09-04"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "1306": {
+      "expected": 2,
+      "raw_ohlcv_sessions": [
+        "2026-09-03",
+        "2026-09-04"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "1321": {
+      "expected": 2,
+      "raw_ohlcv_sessions": [
+        "2026-09-03",
+        "2026-09-04"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "1346": {
+      "expected": 2,
+      "raw_ohlcv_sessions": [
+        "2026-09-03",
+        "2026-09-04"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "2558": {
+      "expected": 2,
+      "raw_ohlcv_sessions": [
+        "2026-09-03",
+        "2026-09-04"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    }
+  },
+  "rows": [
+    {
+      "symbol": "1306",
+      "date": "2026-09-03",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 428.3,
+        "high": 430.7,
+        "low": 426.3,
+        "close": 427.2
+      },
+      "volume": 22256820,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 9536052946.0,
+      "source_sha256": "4984476af2d31862e8652dc1a6f48858e0af92546a4870cb665f06868180838c",
+      "observed_at": "2026-11-27T08:31:59.043248+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1306",
+      "date": "2026-09-04",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 428.5,
+        "high": 429.1,
+        "low": 424.3,
+        "close": 427.5
+      },
+      "volume": 11631790,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 4971016207.0,
+      "source_sha256": "4984476af2d31862e8652dc1a6f48858e0af92546a4870cb665f06868180838c",
+      "observed_at": "2026-11-27T08:31:59.043248+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1321",
+      "date": "2026-09-03",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 66920.0,
+        "high": 66970.0,
+        "low": 65990.0,
+        "close": 66480.0
+      },
+      "volume": 275395,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 18336099580.0,
+      "source_sha256": "f48f422e63764df5a91d8f08a5fdf87ae0a9abc6bc4b69aa3aae7f0a64970400",
+      "observed_at": "2026-11-27T08:32:12.052870+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1321",
+      "date": "2026-09-04",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 66800.0,
+        "high": 67470.0,
+        "low": 66550.0,
+        "close": 67330.0
+      },
+      "volume": 269220,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 18067750420.0,
+      "source_sha256": "f48f422e63764df5a91d8f08a5fdf87ae0a9abc6bc4b69aa3aae7f0a64970400",
+      "observed_at": "2026-11-27T08:32:12.052870+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1346",
+      "date": "2026-09-03",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 66910.0,
+        "high": 67000.0,
+        "low": 66010.0,
+        "close": 66530.0
+      },
+      "volume": 9552,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 635790590.0,
+      "source_sha256": "e2954a06653c83adbf29738dbb3435914e649385cccc1e7b74880d389c9f7658",
+      "observed_at": "2026-11-27T08:32:25.087034+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1346",
+      "date": "2026-09-04",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 66890.0,
+        "high": 67460.0,
+        "low": 66560.0,
+        "close": 67400.0
+      },
+      "volume": 12841,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 861041940.0,
+      "source_sha256": "e2954a06653c83adbf29738dbb3435914e649385cccc1e7b74880d389c9f7658",
+      "observed_at": "2026-11-27T08:32:25.087034+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1475",
+      "date": "2026-09-03",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 421.4,
+        "high": 424.0,
+        "low": 419.8,
+        "close": 421.1
+      },
+      "volume": 1978240,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 835004706.0,
+      "source_sha256": "2069bee09e2d051f1943db0117de780980d96140736e31e6ca91adfa97e8bfb9",
+      "observed_at": "2026-11-27T08:31:46.169680+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1475",
+      "date": "2026-09-04",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 421.8,
+        "high": 422.5,
+        "low": 417.6,
+        "close": 421.6
+      },
+      "volume": 4024800,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 1694929794.0,
+      "source_sha256": "2069bee09e2d051f1943db0117de780980d96140736e31e6ca91adfa97e8bfb9",
+      "observed_at": "2026-11-27T08:31:46.169680+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "2558",
+      "date": "2026-09-03",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 3506.0,
+        "high": 3506.0,
+        "low": 3467.0,
+        "close": 3468.0
+      },
+      "volume": 279387,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 972508906.0,
+      "source_sha256": "32ef687f2b63f5e58baaf6719350140086d31bfdbdd95f1e3134717697d9d61d",
+      "observed_at": "2026-11-27T08:32:38.071812+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "2558",
+      "date": "2026-09-04",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 3468.0,
+        "high": 3489.0,
+        "low": 3459.0,
+        "close": 3485.0
+      },
+      "volume": 152400,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 529412867.0,
+      "source_sha256": "32ef687f2b63f5e58baaf6719350140086d31bfdbdd95f1e3134717697d9d61d",
+      "observed_at": "2026-11-27T08:32:38.071812+00:00",
+      "ohlc_independently_crosschecked": false
+    }
+  ],
+  "qualified_for_backtest": false,
+  "pnl_runs": 0,
+  "unresolved": [
+    "independent price checks",
+    "no-trade reason and trading halts",
+    "corporate actions and lot history",
+    "distributions and costs",
+    "historical publication timestamps"
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T00:10:04.645316+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v70.json": "d498a223af299d34590fd3750aa5cadc63b61fad6cb44792b602a98a07b8c69c",
+    "data/results/progress-separated-2026-11-28-v8.json": "1efe4cd1d69881559b1e78fac087feecbc97a368e536edb7cf24f52eec9780a0",
+    "src/stock_ai/backtest/cash_v3.py": "a9536b0dfccdfe5f42c74e4a4b8d1b560ad2fc974dd942e5cbb2b8b59dae913f",
+    "src/stock_ai/backtest/positions_v3.py": "14ff45d66b83c0b397c6022703602d970328caa97be13984716416b15f5476e2",
+    "src/stock_ai/backtest/forward_open_synthetic.py": "436f11e36eed128fed4a3729dd2183ff419c5729e8fa1a8e9a171db40028d948",
+    "tests/test_forward_open_synthetic.py": "c5917119bf1afde4350f5adda59888047d77642139926253312a13d4c6311ca5",
+    "tests/test_positions_v3.py": "9139e3ccd42d0fdda6dfed064446c19cdd09fd2393f59fd828ff4943134708ec",
+    "docs/multi-etf/synthetic-forward-gated-open-2026-11-28-v1.md": "b5081a67527dcc5fadac521aa841a77ae108a9026c78e8ef1752b543e42767ec"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 8,
+    "full_passed": 1129,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v70.json",
+  "partial_scope": "D4.3 gated synthetic opening replay; daily loss, strategy, corporate actions and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v8.json"
+}

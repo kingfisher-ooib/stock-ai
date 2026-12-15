@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T23:01:01.545948+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v64.json": "9408a2adeb20cd15571232f92623cd44a01d031bc8e6a74ad4d6320b81f00a42",
+    "data/results/progress-separated-2026-11-28-v2.json": "bff106bfbba2c44e018b91bcc18ad1f8e695bf391dfc1584afa926edb7db7b54",
+    "src/stock_ai/backtest/forward_journal_synthetic.py": "233410551d9bd3c1266e7d13ff92258bc91245f8e1ed4eea90d5123930051fcc",
+    "tests/test_forward_snapshot_journal.py": "f1304a08a57583c46998303e3ef6731d7d19d1f5a5c0cdc9465cb88fef333f65",
+    "docs/multi-etf/synthetic-forward-snapshot-journal-2026-11-28-v1.md": "fbe828d6c2663878d29971be850f9b517168acdb609d7df2b373686c27d10c60"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 7,
+    "full_passed": 1097,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v64.json",
+  "partial_scope": "D4.3 optional snapshot-bound synthetic journal; engine state persistence and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v2.json"
+}

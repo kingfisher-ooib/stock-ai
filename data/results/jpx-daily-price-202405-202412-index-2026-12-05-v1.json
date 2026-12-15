@@ -1,0 +1,27 @@
+{
+  "role": "official_jpx_daily_price_period_index_without_volume_or_intraday_halt_certification",
+  "as_of": "2026-12-05T08:20:00+09:00",
+  "period": ["2024-05-01", "2024-12-30"],
+  "audits": [
+    {"year_month": "2024-05", "path": "data/results/jpx-daily-price-202405-audit-2026-12-04-v1.json", "sha256": "dc08c2e8a02fe5ce7174c8034214cde24ea9aadf26832697821488d4dd0b154e"},
+    {"year_month": "2024-06", "path": "data/results/jpx-daily-price-202406-audit-2026-12-04-v1.json", "sha256": "de33bca886dec9bbb3525445efc44823b9f3f73917ef6afb7b222c7c7362b55c"},
+    {"year_month": "2024-07", "path": "data/results/jpx-daily-price-202407-audit-2026-12-05-v1.json", "sha256": "abad275ccfcaeb40b712c348fa535d8966617775c20c26172ac6378da071a34d"},
+    {"year_month": "2024-08", "path": "data/results/jpx-daily-price-202408-audit-2026-12-05-v1.json", "sha256": "76e4074eff9a43f6b06d19a15ba135a03888e7e5a3eef483ae74e0931ce4a09b"},
+    {"year_month": "2024-09", "path": "data/results/jpx-daily-price-202409-audit-2026-12-05-v1.json", "sha256": "883912e29311dd10ebf29d39399e88f028bde6e5dde6098ace9a3a368844b276"},
+    {"year_month": "2024-10", "path": "data/results/jpx-daily-price-202410-audit-2026-12-05-v1.json", "sha256": "859ed871be542dd5bd10afdf679b3f098c1b3d2fb86745b00e17cad5a32cff9b"},
+    {"year_month": "2024-11", "path": "data/results/jpx-daily-price-202411-audit-2026-12-05-v1.json", "sha256": "8846b91d114d5afa38c62531a8c5cd77463c7a97f3e3dcac2c056d8e637908aa"},
+    {"year_month": "2024-12", "path": "data/results/jpx-daily-price-202412-audit-2026-12-05-v1.json", "sha256": "954d79d509c6867ebff4b2939a73636a2e9b56de67750d2da112ebcbf2677a0c"}
+  ],
+  "matched_symbol_days": 830,
+  "volume_certified": false,
+  "intraday_halts_certified": false,
+  "qualified_for_real_data": false,
+  "authorized_runs": 0,
+  "pnl_runs": 0,
+  "limitations": [
+    "The official PDFs contain daily prices but no daily volume.",
+    "Price-row presence does not certify intraday or exceptional trading halts.",
+    "JPX daily prices and J-Quants rows may share upstream exchange data.",
+    "The PDFs were acquired after the historical trading months."
+  ]
+}

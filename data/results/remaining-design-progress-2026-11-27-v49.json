@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T11:43:51.339816+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v48.json": "68fa60766ec95303ce536feaec9189cfc52d18e616eda77ae8e94d3f8f4c18bd",
+    "data/results/progress-separated-2026-11-27-v4.json": "a54feac3efa545ac92f3775b28b13d39d8fa8298eb8599a47f6818632579777d",
+    "src/stock_ai/backtest/synthetic_readiness_plan.py": "da5051ce27669de2f549855908884b62ff014b58ab37c8f6f4aa27eb721831dd",
+    "tests/test_synthetic_readiness_plan.py": "57d074a61ba60bdceffa1086371207c288494305c27a858131f54e881c9e4072",
+    "docs/multi-etf/synthetic-readiness-parent-2026-11-27-v1.md": "c72c138b5295cc869247b1cf4706c7b6949bcd0f662458a389fc1d664b45a937"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 5,
+    "full_passed": 993,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v48.json",
+  "partial_scope": "D1.5 synthetic diagnostics linked to fixed parent and shared ledger; actual market certification and positive gate remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v4.json"
+}

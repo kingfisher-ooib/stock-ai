@@ -1,0 +1,63 @@
+{
+  "role": "retrospective_monthly_diagnostic_not_approval",
+  "rakuten_sha256": {
+    "1475": "fa8a843ba2fbc562c1eb3b5e63b882643e3a382c33db86845b96ba1428c8b876",
+    "1306": "3a0be977d32c8e46b9c029af2632b27d918b71f27ac63d9e177cc6290678cb90",
+    "1321": "23c1fe5299c096944e73d7ac04aa0d7d0202ba14abbd8848fc303ed2cf78d4a0",
+    "1346": "d935644cc099ee3fcfc721e94cae9de29ffa0a2a14e2fff29ca9b2ad85a3bd59",
+    "2558": "c19aee618dbc6ed9d944d79fa4d942ec6e2f63bf65c6c643a76bd70d27948a07"
+  },
+  "jpx_monthly_sha256": "c790c3c445969faa43d64eb9862a9f51eb2a1e308c315bd4dee9be0b77eb0f13",
+  "results": [
+    {
+      "symbol": "1306",
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-02",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "first_date": "2026-10-05",
+      "last_date": "2026-10-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "first_date": "2026-10-01",
+      "last_date": "2026-10-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    }
+  ],
+  "qualified_for_real_data": false,
+  "pnl_runs": 0
+}

@@ -1,0 +1,58 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T03:14:26.262888+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v22.json": "f1a46d095b9dc90bccdee780faba4931ac91a7754f94ddf3fb6fed1566712fc6",
+    "src/stock_ai/data/readiness_warmup.py": "0e003d6b813e228674908086739d64801500dcb3d9d80ec0532c596aca1b977e",
+    "scripts/audit_readiness_warmup.py": "49793c1c54222fc4b97a5d2434aedd0d46008646a3b94a7ed3dc9db8cc5200c9",
+    "tests/test_readiness_warmup.py": "cc87aaff50e451dc55557d50e149f3945f12c9b168115d2b0336e46306ff0cb6",
+    "data/results/extra-warmup-snapshot-index-2026-11-26-v1.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+    "data/results/readiness-with-extra-warmup-2026-11-26-v1.json": "af3fd5029b0e7a7231849caa8ae83c704e5d6ceeea1bf273720bfa82be546387",
+    "docs/multi-etf/readiness-extra-warmup-2026-11-26-v1.md": "dd83b509999811ea62e6846dbff09b5e29673bbaa7693ded72b267c1d0c3a29b"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 5,
+    "full_passed": 877,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v22.json",
+  "partial_scope": "D1.3 extra warmup linked to readiness, synthetic originals tested; real missing observations and halt evidence remain"
+}

@@ -1,0 +1,145 @@
+{
+  "role": "separate_implementation_and_market_evidence_status",
+  "created_at": "2026-11-27T11:54:02.124927+00:00",
+  "design": {
+    "defined": 20,
+    "total": 20,
+    "note": "仕様定義済みは実装または市場証拠の合格を意味しない"
+  },
+  "implementation": {
+    "legacy_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5"
+    ],
+    "legacy_complete_count": 6,
+    "legacy_incomplete_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D1.5",
+      "D2.1",
+      "D2.2",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "legacy_incomplete_count": 14,
+    "scope_note": "旧完了6件には合成専用の実装完了を含み、市場適格を意味しない",
+    "newly_completed_components": [
+      {
+        "item": "D1.5",
+        "component": "blocked diagnostics to fixed 450-slot parent registration",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "independently audited market PASS path"
+      },
+      {
+        "item": "D4.1",
+        "component": "synthetic forward fixed config, strategy and primary cost validation",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "live data, evidence, state and actual-market preflight integration"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic PASS/BLOCKED/OUT_OF_SCOPE aggregation with required logical AND",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D1.5",
+        "component": "synthetic diagnostics to fixed parent registration and shared trial ledger",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "market source authentication and real-market positive gate"
+      },
+      {
+        "item": "D2.2",
+        "component": "multi-symbol frozen orders, gaps, cash reservation and known lot-change synthetic integration tests",
+        "status": "tested",
+        "full_item_complete": false,
+        "remaining": "dated action information provenance and actual-market execution evidence"
+      },
+      {
+        "item": "D2.2",
+        "component": "time-bound synthetic action and price-band declarations before corporate and v4 rehearsal",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "mandatory binding to parent trial registry and independently verified market evidence"
+      },
+      {
+        "item": "D2.2",
+        "component": "timed synthetic action and band gate pinned to parent trial and v4 engine",
+        "status": "implemented_and_tested",
+        "full_item_complete": false,
+        "remaining": "actual-market evidence, validated publication times and non-scenario legacy paths"
+      }
+    ],
+    "synthetic_or_blocked_core_complete_ids": [
+      "D1.1",
+      "D3.1",
+      "D3.2",
+      "D3.3",
+      "D3.4",
+      "D3.5",
+      "D1.5",
+      "D2.2"
+    ],
+    "synthetic_or_blocked_core_complete_count": 8,
+    "synthetic_or_blocked_core_remaining_ids": [
+      "D1.2",
+      "D1.3",
+      "D1.4",
+      "D2.1",
+      "D2.3",
+      "D2.4",
+      "D2.5",
+      "D4.1",
+      "D4.2",
+      "D4.3",
+      "D4.4",
+      "D4.5"
+    ],
+    "synthetic_or_blocked_core_remaining_count": 12,
+    "synthetic_core_scope_note": "D1.5の合成状態集計・親登録と実市場全除外の停止経路。実市場の原本認証・PASS経路は未完了。"
+  },
+  "market_evidence": {
+    "candidates": 5,
+    "eligible_candidates": 0,
+    "raw_fixed_sessions_per_candidate": 492,
+    "fixed_missing_per_candidate": 206,
+    "extra_warmup_missing_per_candidate": 60,
+    "note": "市場証拠は項目数ではなく候補・資料別に管理"
+  },
+  "experiment": {
+    "parent_id": "blocked_market_20261127_v1",
+    "slots_excluded": 450,
+    "authorized_runs": 0,
+    "pnl_runs": 0,
+    "adopted_strategies": []
+  },
+  "input_sha256": {
+    "data/results/progress-separated-2026-11-27-v6.json": "a531f42fb171d10325bbec0f27afd7b32ede8bbcb7600094ebac0027dc7f721b",
+    "src/stock_ai/backtest/timed_parent_guard.py": "ef72f271ca514a4aee55da31685c7f08cf2053f6429cb500f3ab21726b847e83",
+    "src/stock_ai/backtest/rehearsal_runner.py": "17895b8176a627c8696f472bcf89633f16ba057871a3c800443acd068423a63f",
+    "tests/test_timed_parent_guard.py": "9149bba65de592c2aa3fcf039b26aa993a583b1203d8776583310eba5fd838ff",
+    "tests/test_rehearsal_runner.py": "24869f827bf03354f941ef90b6c91832f32f8edb0b2b06a01b8bd893a1cfc69b",
+    "docs/multi-etf/timed-parent-gate-2026-11-27-v1.md": "204b2d9e425ab3ef64b634a01620219899ab8423b2957c223674e9fda9ccc602"
+  },
+  "tests": {
+    "passed": 1015,
+    "failed": 0
+  },
+  "qualified_for_real_data": false,
+  "supersedes": "data/results/progress-separated-2026-11-27-v6.json"
+}

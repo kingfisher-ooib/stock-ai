@@ -2,7 +2,99 @@
 
 **複数ETF研究の現在地（2026-11-23）：採用戦略なし、実データの収益性は未判定。** [銘柄別の開始条件・到達点・残資料の基礎報告](docs/multi-etf/readiness-report-2026-11-22.md)と以下の最新設計・実装記録を参照してください。v1の実データ比較は約定モデルの問題で停止し、v2は合成検証専用です。以下の過去研究と最新状態を区別します。
 
+2026-12-01：ユーザー承認に基づく[開始条件の見直し](docs/multi-etf/research-policy-v3-2026-12-01.md)を記録し、[実装・資料・前向き観測の進捗](docs/multi-etf/progress-v3-2026-12-01.md)を分離しました。126予定営業日のフォワード計画は条件付きで事前固定したもので、開始日・実行許可はありません。旧14項目は引き続き未完了です。
+
+実口座の入金記録を必要としない[仮想分配金の合成処理](docs/multi-etf/synthetic-scheduled-distribution-2026-12-01-v1.md)をv4実験へ接続しました。実市場の企業行動・支払日・費用の確認や実データの損益評価は未完了です。
+
+2026-12-01：Free日足の追加取得は[固定計画と共通起動器](docs/multi-etf/free-increment-2026-12-01-plan-v1.md)を準備済みです。指定された提供境界前の取得は行っておらず、データ取得後も別途品質監査が必要です。
+
+2026-12-01：[9月8日分の5銘柄を取得・原本監査](docs/multi-etf/free-increment-2026-12-01-result-v1.md)しました。価格等の独立照合や企業行動・費用は未確認で、実市場の比較枠は全除外のままです。
+
+実市場原本の接続準備として、[実観測時刻を保持する日足入力](docs/multi-etf/observed-history-bridge-2026-12-01-v1.md)を追加しました。原本のSHAと取得時刻を確認して読み込み、判断時点で未取得の日足は渡しません。実市場エンジンへの接続や損益評価を許可するものではありません。
+
+指標用の分割調整履歴はv3・v4と合成フォワードで共通化済みです。観測時刻付きの日足型にも対応しますが、市場の分割履歴・営業日・費用の検証と実市場への実行接続は未完了です。
+
+観測済み日足を共通の履歴処理に渡す試験用ブリッジも追加しました。必要な営業日・判断時刻を検査しますが、カレンダーと分割宣言は未認証として扱い、実市場での実行許可にはなりません。
+
+固定された期間の全履歴と開始前60営業日を、固定期間・ウォームアップの各原本索引から読み直してこのブリッジへ渡せます。欠損や判断時点より後の取得があれば停止します。結果は未認証の試験用データです。
+
+部分的な企業行動の記録も原本のハッシュ・取得時刻と照合して履歴へ渡せます。記録が全分割を網羅することや、原本の記載内容を今回再抽出したことを意味しません。
+
+合成v3・v4の[評価初日にA/B/Cの注文が作られない不具合](docs/multi-etf/first-session-order-fix-2026-12-01-v1.md)を修正しました。初日の注文を前営業日の確定情報で凍結し、ギャップも考慮します。実市場の評価は未実施です。
+
+実装更新：[追加warmup原本とreadinessの接続](docs/multi-etf/readiness-extra-warmup-2026-11-26-v1.md)。固定期間と別indexを原本から再監査し、重複を避けて不足を更新します。全pytest877成功・0失敗、残14／20。
+
+部分実装：[固定期間外warmup原本の登録・監査](docs/multi-etf/extra-warmup-inventory-2026-11-26-v1.md)。固定期間と二重計上せず原本を再検査します。現在は追加warmup 0/60日、全pytest872成功・0失敗、残14／20。
+
+再監査：[最新日足coverageと旧SHA差分の整理](docs/multi-etf/readiness-reaudit-2026-11-26-v1.md)。明示的に差分を記録したv12で原本・証拠50件を再検査し、各銘柄の不足268日を確認。関連pytest60成功・0失敗、実市場評価は未許可。最新状態は `data/results/research-readiness-2026-11-26-v14.json`、残14／20。
+
+データ更新（2026-11-26）：[Free日足2営業日分の追加監査](docs/multi-etf/free-increment-2026-11-26-v1.md)。各銘柄490日取得、固定期間208日＋開始前60日不足。旧readinessのコード参照2件は後続変更があり、今回の差分報告は旧報告の全再認証ではありません。残14／20。
+
+実装更新：[合成v4のゲート停止理由保存](docs/multi-etf/v4-gate-stop-evidence-2026-11-26-v1.md)。市場条件の停止と実装エラーを区別し、子・親へ理由を記録します。全pytest866成功・0失敗、残14／20。
+
+追加検査：[合成v4の買売を伴う親子統合](docs/multi-etf/parent-v4-trading-test-2026-11-26-v1.md)。ギャップ損失とゲート失敗時の共有枠消費を確認。全pytest864成功・0失敗、残14／20。
+
+実装更新：[合成v4子実験と親台帳の接続](docs/multi-etf/parent-v4-rehearsal-2026-11-26-v1.md)。親固定枠・ゲート・コードSHAを照合し、v3入口への迂回を拒否します。全pytest862成功・0失敗、残14／20。
+
+実装更新：[合成v4の子実験登録](docs/multi-etf/experiment-v4-registration-2026-11-26-v1.md)。ゲート条件・原本・コードをSHA固定し失敗/中断を保存します。全pytest857成功・0失敗、残14／20。共有親台帳は未接続です。
+
+実装更新：[合成v4の売却・期末決済ゲート](docs/multi-etf/swing-v4-sell-gate-2026-11-26-v1.md)。不明な値幅・単位等で現金化前に停止します。全pytest849成功・0失敗、残14／20。実市場証拠と登録実行器接続は未完了。
+
+実装更新：[合成v4の注文前ゲート接続](docs/multi-etf/swing-v4-order-gate-2026-11-26-v1.md)。v3を維持し、別版で買付前のルール・時点・上下限を必須検査します。全pytest845成功・0失敗、残14／20。実市場用・登録実行器への接続は未完了。
+
+部分実装：[D2.2日付別注文形状の検査](docs/multi-etf/order-shape-preflight-2026-11-26-v1.md)。ルール・企業行動・上下限が未知なら停止します。全pytest834成功・0失敗、残14／20。
+
+追加実装：[合成入口の費用ゲート](docs/multi-etf/execution-cost-gate-2026-11-25-v1.md)。固定費用条件を確認し、実市場スコープを拒否します。全pytest823成功・0失敗、残14／20。
+
+追加検査：[費用条件のpreflight接続](docs/multi-etf/execution-cost-preflight-2026-11-25-v1.md)。合成ギャップ取引の往復費用を照合し、資料未確認を停止理由に反映します。全pytest820成功・0失敗、残14／20。
+
+追加検査：[D2.3売却・期末決済の費用](docs/multi-etf/execution-cost-sell-2026-11-25-v1.md)。保有・単位・売指値と往復費用を検査し、合成期末決済と照合。全pytest805成功・0失敗、残14／20。
+
+部分実装：[D2.3買付費用の内訳検査](docs/multi-etf/execution-cost-check-2026-11-25-v1.md)。費用二重計上と指値・拘束額超過を検査します。全pytest798成功・0失敗、残14／20。
+
+実装更新：[D3.5合成比較レポートの検証](docs/multi-etf/comparison-report-validation-2026-11-25-v1.md)。合成の正・ゼロ・負と5方式×5設定を検査し、全pytest790成功・0失敗。残14／20。実市場評価は未実施です。
+
+追加検査：[合成比較の非正損益判定](docs/multi-etf/comparison-assessment-2026-11-25-v1.md)。費用後0以下は不採用、正の合成結果も採用しません。D3.5は部分実装、残15／20。
+
+実装更新：[合成比較結果のSHA紐付け](docs/multi-etf/bound-comparison-report-2026-11-25-v1.md)。子結果の改変を検出し、照合済み指標と算出不能理由を一覧化します。全pytest785成功・0失敗、残15／20。
+
+実装更新：[比較枠の診断一覧と日付別ルール検査](docs/multi-etf/comparison-and-dated-rule-checks-2026-11-25-v1.md)。結果の証拠紐付けと市場ルールの意味監査は未完了。全pytest783成功・0失敗、残15／20。
+
+実装更新：[停止理由の集約と台帳整合性修正](docs/multi-etf/preflight-summary-2026-11-25-v1.md)。未確認の分類を停止として列挙し、既存開始記録に不整合があれば新規開始を拒否します。全pytest769成功・0失敗。D1.5は部分実装、残15／20です。
+
+実装更新（2026-11-25）：[D3.4の共有台帳・合成実行器接続](docs/multi-etf/rehearsal-runner-2026-11-25-v1.md)。開始後の入力/コード/条件照合と終端記録、失敗・中断の消費を接続しました。全pytest759成功・0失敗、残15／20。親登録付きの合成入口専用で、実市場リリースは未実施です。
+
+実装更新：[D3.3の親研究共有450枠台帳](docs/multi-etf/trial-ledger-2026-11-24-v1.md)。合成リハーサルで同一枠再試行・並行開始・失敗/中断後の予算回復を防ぎます。全pytest746成功・0失敗、残16／20。実行器接続はD3.4に残り、実市場実行許可は0です。
+
+実装更新：[D3.2の親研究登録](docs/multi-etf/parent-registration-2026-11-24-v1.md)。450枠の処置・除外理由・入力/コード/証拠SHAを固定し、上書きとID替え再登録を拒否します。全pytest734成功・0失敗、残17／20。実データ研究の登録・実行は未実施で、実行許可は0です。
+
+実装更新：[D3.1の固定比較450枠](docs/multi-etf/comparison-matrix-2026-11-24-v1.md)。既存の5設定・5方式・3期間・6銘柄集合を重複なく列挙し、設定SHAと再現性を検査します。全pytest715成功・0失敗、D3.1完了で残18／20。枠生成のみで実行登録・損益計算・実行許可は0です。
+
+実装更新：[HTML通知の行単位原本照合](docs/multi-etf/html-preflight-2026-11-24-v1.md)。1475・1321の保存済み通知2件を再照合しました。追加15件を含め全pytest705成功・0失敗。静的セル一致と市場事実・公開時刻の認定を区別し、残19／20（D1.2部分実装）です。
+
+実装更新：[MAXIS確定通知PDFの原本照合](docs/multi-etf/pdf-preflight-2026-11-24-v1.md)。限定テンプレートの読取器を追加し、保存済み原本2件を照合しました。公開時刻は未確認のまま、実行許可falseを維持します。全pytest690成功・0失敗、残19／20（D1.2部分実装）。
+
+実装更新：[D1.2のJSON抽出値照合](docs/multi-etf/extraction-preflight-2026-11-24-v1.md)。証拠preflightに接続し、同じ原本レコード内の銘柄・金額・単位を厳密照合します。追加19件を含め全pytest675成功・0失敗。意味・公開時刻の独立監査と他形式は残り、D1.2は部分実装、残19／20です。
+
+実装更新：[M1の実市場証拠preflight契約](docs/multi-etf/market-preflight-contract-2026-11-24-v1.md)。D1.1の別スキーマ・厳格validatorを実装し、追加38件を含む全pytest656成功・0失敗。市場事実の意味監査は残り、全出力で実行許可falseです。残項目は19／20（完了D1.1）。
+
+残詳細設計（2026-11-24）：[実市場入力・執行・全体試行管理・フォワードの決定表](docs/multi-etf/remaining-design-2026-11-24-v1.md)。4領域20項目に入出力・停止条件・受入条件と資料待ちを整理しました。次の実装はM1の実市場証拠preflight専用契約です。開始日・観測日数等の登録時必須値は未登録で、実市場実行許可は0のままです。
+
 最新設計（2026-11-23）：[研究用の統合設計と完了条件](docs/multi-etf/integration-design-2026-11-23-v1.md)。7要求と6段階の実装順序、後日確定分配金と判断時点の情報の分離、資金拘束・原価・税引前/端数停止の扱いを整理しました。実市場用契約・市場資料の確認は未完了です。対応表は `data/results/integration-design-coverage-2026-11-23-v7.json`、最新状態は `data/results/research-readiness-2026-11-23-v11.json`。
+
+分配金更新：[1346の2024年・2026年1月確定通知](docs/multi-etf/maxis-final-notice-audit-2026-11-24-v1.md)。既存の282円・368円と支払予定日を同時期の確定通知でも照合しました。最新分配台帳は `data/results/multiyear-distribution-evidence-2026-11-24-v6.json`（23件維持）。権利落ち日・公開時刻・実際の現金利用日は未確認です。
+
+追加調査：[候補ETFの適用予定銘柄一覧](docs/multi-etf/etf-symbol-tick-assignment-2026-11-24-v1.md)。JPX別紙で1321・1346・2558の2025-05-07からの1口ETF表適用予定を確認し、1475の保存済み変更通知も整理しました。予定と実施済み履歴を区別し、一覧にない候補の適用表は推定していません。
+
+照合更新：[呼値資料と既存実装の整理](docs/multi-etf/tick-evidence-reconciliation-2026-11-24-v1.md)。11月22日に確認済みの改定前一般運用を再参照し、直近記録の参照不足を補いました。現行表と既存関数32件一致、適用外日付3件拒否、呼値関連pytest45件成功。残るのは銘柄別のテーブル割当・変更履歴等です。
+
+追加調査：[2025年ETF呼値改定の新旧対照表](docs/multi-etf/etf-tick-amendment-audit-2026-11-24-v1.md)。新条文の9価格区分を現行表と照合し一致しました。旧欄の数値は別条項への参照で省略されており、改定前表の確認は継続中です。
+
+追加調査（2026-11-24）：[ETFの価格帯別呼値と2025年改定日](docs/multi-etf/etf-tick-table-audit-2026-11-24-v1.md)。公式原本3件を保存し、現行表16価格帯・境界4件・丸め算術4件をPythonで確認しました。改定前履歴と銘柄ごとの適用範囲は未完了で、エンジンへの適用と実データ損益計算は行っていません。
+
+追加調査：[1321の東証売買単位・呼値変更通知](docs/multi-etf/1321-lot-tick-audit-2026-11-23-v1.md)。2026-10-05の1口→10口とTOPIX500呼値テーブルへの変更を公式HTMLで照合し、原本2件のSHAを保存しました。現物価格切替日・価格帯別呼値・全期間の履歴は未確認です。
+
+追加実装：[不足日足の月別取得チェックリスト](docs/multi-etf/missing-observation-checklist-2026-11-23-v1.md)。原本再監査から5銘柄各270日、計1,350銘柄日の必要日を列挙します。重複と取引なし日を区別し、外部取得・損益計算は行いません。全pytestは618成功・0失敗。
 
 最新の追加実装：[原本からの開始条件再監査CLI](docs/multi-etf/readiness-originals-audit-2026-11-23-v1.md)。明示指定したv10報告について証拠37件のSHAと日足coverageを再監査し、各期間の開始前60営業日を再計算しました。集計の改変や参照差し替え・合格への書き換えを拒否します。追加28件を含む全pytestは612成功・0失敗。日足の不足は各270日のままで、実市場リリースと実データ損益計算は行っていません。
 
@@ -27,6 +119,8 @@ v3の基礎部品：[I1入力スキーマ](docs/multi-etf/v3-schema-implementati
 ## ローカルAI推論環境
 
 この環境は研究用です。証券会社への接続、実発注、デモ口座への注文、資金移動は実装していません。日足によるローカルの仮想売買計算のみ行います。LLMはBUY/SELL/HOLDの候補だけを返し、決定的な`RiskEngine`が注文候補を審査します。候補を送るBroker Adapterは存在しません。モデルの一致やconfidenceは収益性の証拠ではありません。
+
+`RiskEngine`の買い判定には、総資産とは別の`available_cash`が必要です。未指定・不正な残高では買い候補を拒否します。買い時の見積手数料も指定する場合は`estimated_buy_fee_yen`を往復手数料の範囲内で指定します。既存の単一銘柄・日次完結の研究計算では、ポジションを持たない時の現金として残高を渡します。これは証券会社の実際の買付余力を認証するものではありません。
 
 ### 構成
 
@@ -106,6 +200,8 @@ du -sh ~/.cache/huggingface
 
 ### 1475日足の探索的検証
 
+**以下は過去の研究記録です。** 旧日中エンジンは寄付を見た数量決定と日足安値による確実な損切り約定を仮定しており、未監査の実市場データを再計算しないよう既定で停止します。関連する旧損益・感度分析スクリプトも実行時に停止し、過去の結果ファイルを上書きしません。
+
 入力のSHA-256を照合して、取得時刻・仮定した利用可能時刻・出所を持つParquetを作成します。実際に2024～2026年の各時点でYahooの後日修正済み日足を入手できたという意味ではありません。通常の`load_bars_as_of`は実際の取得時刻で制限し、過去検証では`historical_assumption`を明示します。
 
 ```bash
@@ -127,13 +223,15 @@ PYTHONPATH=src python scripts/run_1475_three_signal_screen.py
 
 ### 1475ペーパーフォワード検証
 
-2026-11-13より後の日足で、固定した3ルールを継続評価します。楽天証券への接続や注文はありません。初回だけ次を実行し、固定スナップショットから次の取引日用判断を凍結します。
+**旧方式は停止中です。** 日足だけで日中の損切り約定を確定し、寄付を見て数量を決める問題があるため、実データの記録・損益評価には使用できません。既存の状態とログは保存しており、旧記録スクリプトは更新前に停止します。以下は過去の操作記録であり、再開手順ではありません。合成fixture専用の明示的なテスト呼び出しは実市場の前向き実績になりません。
+
+旧方式では固定スナップショットから次の取引日用判断を凍結していました。
 
 ```bash
 PYTHONPATH=src python scripts/init_1475_paper_forward.py
 ```
 
-新しい日足は、次の形式で1日1ファイルのJSONとして保存します。`source_observed_at_utc`には、その値を実際に確認したUTC時刻をタイムゾーン付きで記録します。未来データ混入防止のため、対象日の16:00 JSTより前の観測時刻は拒否します。
+旧入力のJSON形式は次のとおりです。`source_observed_at_utc`は実際に確認したUTC時刻として扱われ、対象日の16:00 JSTより前の時刻は拒否されます。
 
 ```json
 {
@@ -148,13 +246,13 @@ PYTHONPATH=src python scripts/init_1475_paper_forward.py
 }
 ```
 
-価格と出来高を実値へ置き換え、次で記録します。休日は入力せず、次に観測された取引日をそのまま使用します。対象日の16:00 JST以降に実際に観測し、直前の判断が対象日の9:00 JSTより前に存在した場合だけ`forward`として仮想決済を評価します。それ以外は`retrospective`として日足と次回判断を記録しますが、取引件数・損益・残高は変えません。過去に取得済みの日足なら、実際の取得時刻を記入し、取得日を偽装しないでください。
+旧方式は対象日の16:00 JST以降の観測と前日判断の時刻を用いていましたが、その検査では実市場データや約定を認証できません。次の旧コマンドは現在、追記せずに停止します。
 
 ```bash
 PYTHONPATH=src python scripts/record_1475_forward_bar.py --input /path/to/1475-2026-11-16.json
 ```
 
-複数日をまとめて取り込む場合はCSVまたはJSON配列を使用できます。CSVの必須列は次の6列です。
+旧一括取込のCSV形式は次の6列です。
 
 ```csv
 bar_date,open,high,low,close,volume
@@ -162,7 +260,7 @@ bar_date,open,high,low,close,volume
 2026-11-17,402.0,405.0,401.0,404.0,120000
 ```
 
-全行を同時に確認した場合は、確認したUTC時刻を1回指定します。入力ファイル名とSHA-256は自動的に各行の出所へ記録されます。
+次の旧一括取込コマンドも現在は追記せずに停止します。
 
 ```bash
 PYTHONPATH=src python scripts/import_1475_forward_bars.py \
@@ -170,7 +268,7 @@ PYTHONPATH=src python scripts/import_1475_forward_bars.py \
   --observed-at 2026-11-17T08:00:00+00:00
 ```
 
-各行に`source_observed_at_utc`と`provenance`があるCSV/JSONなら`--observed-at`は不要です。日付順は自動整列しますが、重複日付、既存最終日以前、対象日の16:00 JSTより前、不正なOHLCVが1件でもあれば、バッチ全体を保存しません。一括取込の出力には`forward_bar_count`と`retrospective_bar_count`を表示します。例えば11月21日に初めて取得した11月16〜20日足は全件`retrospective`となり、その後の取引日の判断を準備する履歴にだけ使います。
+旧ログのハッシュと内容は引き続き読み取れますが、新しい実市場の記録には継ぎ足しません。
 
 状態は`data/paper/1475-state.json`、ハッシュチェーン付き監査ログは`data/paper/1475-journal.jsonl`に保存され、Git管理外です。重複・過去日付、OHLCV不整合、時刻なし、元データまたはログの改変を検出した場合は更新しません。保存途中で停止して状態とログが不一致になった場合も処理を止め、証拠を自動削除・修復しません。ハッシュは偶発的変更の検出用で、外部署名ではありません。設計は[ペーパーフォワード設計](docs/superpowers/specs/2026-11-15-paper-forward-design.md)を参照してください。
 
@@ -197,7 +295,7 @@ PYTHONPATH=src python scripts/import_1475_forward_bars.py \
 
 2026-11-21時点の状態。1475単独の日中研究と複数ETFスイング研究は別の検証として扱う。どちらも採用戦略はない。
 
-1. **新規日足の記録**：1475ペーパーフォワードは2026-11-13確定足で停止中。11月16〜20日分を今から取得する場合は、実際の取得時刻と出所を記録して[一括インポーター](scripts/import_1475_forward_bars.py)で取り込む。遡及資料は取引件数・損益に含めず、次の取引日から前向き検証を再開する。3ルールの条件は固定する。
+1. **新規日足とフォワード**：旧1475ペーパーフォワードの追記は停止中。資料・取得時刻・執行条件を監査し、新しい複数銘柄用の登録と観測期間を固定してから別途検討する。
 2. **一次資料の照合**：1475の2024-03-29の高値・終値は[JPX原本で確認済み](docs/multi-etf/1475-20240329-audit.md)。同日の出来高と他の日足差分は未確認。JPX過去日報の手動取得資料で5候補のOHLCVと企業行動・分配金を照合し、原本のハッシュと取得時刻を残す。
 3. **執行費用の確定**：楽天証券の現物手数料コース、寄付・引けの実際の気配と約定可能性を確認する。月次平均スプレッドは寄付時の実費用として流用しない。
 4. **研究の再判定**：上記の品質ゲートを満たした銘柄だけ、固定済み[複数ETFスイング計画](docs/multi-etf/plan.md)で評価する。2026年の既視区間を未使用期間と呼ばず、利益・PF・期待値区間が未計算の間は採用しない。現在の詳細な不足項目は[最終研究記録](docs/multi-etf/research-record-2026-11-21-final.md)に記載。
@@ -278,3 +376,201 @@ v2の前日注文モデルを別実験として追加しました：[事前固�
 呼値・値幅・配分の追加監査：[確認記録](docs/multi-etf/market-rules-audit-2026-11-22-v1.md)。2025年5月7日の制度変更を確認し、未確認の過去適用表・日次値幅・配分数量を推測しない独立検査を追加しました。改定後各163営業日、OHLC計3,260項目は、資料上の単位を仮適用した場合の呼値不整合0件。pytest 325成功・0失敗。実データの約定・収益性は未確認です。
 
 権利日の再構成：[T+2ルールと確認済み確定日からの候補](docs/multi-etf/entitlement-reconstruction-2026-11-22-v1.md)。1475の2025年2月・8月について権利落ち候補2/6・8/7を別記録に保存し、直接確認済みの権利落ち日へ格上げしていません。既知の1306・1321スケジュールとの一致を確認。pytest 335成功・0失敗。
+
+2026-11-26：[企業行動・分配金の不足一覧](docs/multi-etf/corporate-gap-inventory-2026-11-26-v1.md)を追加しました。既存の部分台帳23件について権利落ち日、公開時刻、口座での現金利用日などを整理しています。網羅性と原資料の時点は未確認で、実データ損益は評価していません。
+
+2026-11-26：[約定シナリオの合成リハーサル](docs/multi-etf/fill-scenario-rehearsal-2026-11-26-v1.md)を追加しました。事前宣言の検査後に既存v4エンジンを呼び出しますが、親台帳への強制接続と実市場の約定証拠は未完了です。
+
+2026-11-26：[親研究にシナリオを固定した合成リハーサル入口](docs/multi-etf/scenario-parent-rehearsal-2026-11-26-v1.md)を追加しました。旧入口は保持し、実市場への許可は与えません。
+
+2026-11-26：[複数ETFフォワードの合成専用事前登録](docs/multi-etf/synthetic-forward-plan-2026-11-26-v1.md)を追加しました。実市場の観測・売買は開始しておらず、カレンダーと適時データの検証も未了です。
+
+2026-11-26：[複数ETFフォワードの合成連続記録](docs/multi-etf/synthetic-forward-journal-2026-11-26-v1.md)を追加しました。欠測・時刻遅延時に停止し、実市場データの確認や注文は行いません。
+
+2026-11-26：[合成フォワード記録の直前ハッシュ照合](docs/multi-etf/synthetic-forward-receipt-2026-11-26-v1.md)を追加しました。呼び出し側が独立に保持する受領値と照合し、末尾削除や並行追記の競合を検出します。
+
+2026-11-26：[楽天証券の分配金受取と買付可能額の公開案内](docs/multi-etf/rakuten-distribution-cash-2026-11-26-v1.md)を確認しました。受取方法と口座への反映に依存するため、発行会社の支払開始日を現金利用時刻として扱っていません。
+
+2026-11-26：[売買単位・分割区間の合成検査](docs/multi-etf/corporate-interval-synthetic-2026-11-26-v1.md)を追加しました。口数基準の切替の欠落や不一致を検出しますが、原資料の認証や実市場での適格判定は行いません。
+
+2026-11-26：[合成スナップショットと企業行動区間検査の接続](docs/multi-etf/corporate-rehearsal-2026-11-26-v1.md)を追加しました。不整合時は合成エンジンの呼出し前に停止します。実市場への利用は不可です。
+
+2026-11-26：[合成フォワードの停止理由と予定日数の集計](docs/multi-etf/synthetic-forward-summary-2026-11-26-v1.md)を追加しました。観測完了でも売買損益は算出していません。
+
+2026-11-26：[親登録済み合成研究への企業行動ゲート接続](docs/multi-etf/parent-corporate-gate-2026-11-26-v1.md)を追加しました。対象入口で不整合なら試行開始前に停止します。実市場への実行許可はありません。
+
+2026-11-26：[シナリオ付き親研究の共通入口ガード](docs/multi-etf/parent-guard-enforcement-2026-11-26-v1.md)を追加しました。共通入口からも企業行動の合成検査を必須化し、従来のシナリオなし研究は保持します。
+
+2026-11-26：[1306・1321の2024年7月分配スケジュール](docs/multi-etf/nf-2024-exdate-schedule-2026-11-26-v1.md)を発行体の一次資料で確認しました。権利落ち日は予定として記録し、実施結果・公開時刻・口座での現金利用時刻は未確認です。
+
+2026-11-26：[企業行動の不足一覧の自己申告判定](docs/multi-etf/corporate-gap-proof-fix-2026-11-26-v1.md)を修正しました。台帳上の日時や完了フラグだけでは原資料の時点・履歴の確認済みとしません。
+
+2026-11-26：[分配金部分台帳の数値・日付検査](docs/multi-etf/corporate-numeric-validation-2026-11-26-v1.md)を強化しました。口数換算は丸めのない計算で照合し、形式検査を実市場の証拠認証とは扱いません。
+
+2026-11-27：[J-Quants Freeの日足2営業日追加と再監査](docs/multi-etf/free-increment-2026-11-27-v1.md)を行いました。固定期間の原本は各銘柄492/698日、追加ウォームアップを含む不足は各266日で、実データ損益は未評価です。
+
+2026-11-27：[2558の2024年12月分配金の見込・確定額](docs/multi-etf/2558-202412-revision-2026-11-27-v1.md)を発行体資料で照合しました。見込122円と確定126円は当時の1口基準で、当時の公開時刻・口座入金時刻は未確認です。
+
+2026-11-27：[1346・2558の分配金見込額と確定額の追加照合](docs/multi-etf/maxis-estimate-revisions-2026-11-27-v1.md)を記録しました。見込と確定は別改訂で、2026年6月の2558は分割前の権利口数を基準にしています。
+
+2026-11-27：[1346・2558の分配見込資料4件](docs/multi-etf/maxis-estimate-revisions-2026-11-27-v2.md)を追加し、確定額と別改訂で保存しました。当時の公表時刻は未確認です。
+
+2026-11-27：[提供済みJPX原本の2024年3月価格部分抽出](docs/multi-etf/manual-jpx-march-extraction-2026-11-27-v1.md)を実施しました。5銘柄×20営業日の価格を抽出しましたが出来高は原本になく、実市場のOHLCV適格性は未確認です。
+
+2026-11-27：[実データ評価に必要な資料と取得上の制約](docs/multi-etf/source-collection-blockers-2026-11-27-v1.md)を整理しました。2024年3月の提供済み原本から価格を追加抽出しましたが、日次出来高と全期間の資料は未収集です。
+
+2026-11-27：[1475の2024年3月29日出来高に関する二次情報](docs/multi-etf/1475-volume-secondary-lead-2026-11-27-v1.md)を調査メモに記録しました。一次資料と単位が未確認のため、検証データには使用していません。
+
+2026-11-27：[市場資料不足による450比較枠の事前除外](docs/multi-etf/blocked-parent-registration-2026-11-27-v1.md)を親研究に登録しました。実行と損益計算は0回で、進捗は実装と市場資料を分けて記録しています。
+
+2026-11-27：[合成フォワード事前登録の固定条件検査](docs/multi-etf/synthetic-forward-fixed-config-2026-11-27-v1.md)を強化しました。変更後の設定に自分でハッシュを付け直しても、固定済みの資金・リスク・費用条件を通過できません。
+
+2026-11-27：[開始条件の合成状態集計](docs/multi-etf/readiness-synthetic-matrix-2026-11-27-v1.md)を追加しました。必須項目の欠落を停止にし、合成PASSを実市場の実行許可に変換しません。
+
+2026-11-27：[合成開始条件から固定比較枠・親登録への接続](docs/multi-etf/synthetic-readiness-parent-2026-11-27-v1.md)を追加しました。不適格候補を含む枠を除外し、合成PASSでも実市場の実行を許可しません。
+
+2026-11-27：[合成v4の複数銘柄・ギャップ・売買単位変更](docs/multi-etf/v4-multisymbol-gaps-2026-11-27-v1.md)を追加検査しました。実市場の配分や収益性は未確認です。
+
+2026-11-27：[合成注文ゲートの情報利用時刻](docs/multi-etf/synthetic-timed-order-gate-2026-11-27-v1.md)を追加しました。前日16時より遅い企業行動・値幅の宣言は実行前に拒否し、実市場の時点証拠とは区別します。
+
+2026-11-27：[時刻付き合成注文ゲートの親台帳接続](docs/multi-etf/timed-parent-gate-2026-11-27-v1.md)を追加しました。前日の判断時刻を超えた合成宣言やv4入力との差異は子エンジン開始前に停止します。
+
+合成の時点付き親台帳での費用照合と決済不能時停止の検証は [研究記録](docs/multi-etf/timed-parent-cost-reconciliation-2026-11-27-v1.md) を参照。実市場データの適格性や収益性を確認したものではありません。
+
+合成約定シナリオの資料参照検査の範囲は [研究記録](docs/multi-etf/scenario-source-binding-2026-11-27-v1.md) を参照。
+
+合成フォワード記録の任意入力ハッシュ照合と制約は [研究記録](docs/multi-etf/synthetic-forward-source-hash-2026-11-27-v1.md) を参照。
+
+費用監査と実行設定の一致検査、および対象範囲は [研究記録](docs/multi-etf/cost-config-binding-2026-11-27-v1.md) を参照。
+
+合成親研究での注文時刻・取引原価・損益の再照合は [研究記録](docs/multi-etf/synthetic-trade-chronology-audit-2026-11-27-v1.md) を参照。
+
+合成ポートフォリオの分割後数量と取得・売却履歴の整合検査は [研究記録](docs/multi-etf/portfolio-ownership-integrity-2026-11-27-v1.md) を参照。
+
+合成の決済指示に対する時刻・所有権検査は [研究記録](docs/multi-etf/exit-instruction-integrity-2026-11-27-v1.md) を参照。
+
+合成の買付注文と取得記録を照合する検査は [研究記録](docs/multi-etf/filled-order-ownership-integrity-2026-11-27-v1.md) を参照。
+
+合成買付予約の前日確定・資金拘束の再照合は [研究記録](docs/multi-etf/frozen-reservation-integrity-2026-11-27-v1.md) を参照。
+
+テストの棚卸しと通常実行・全件実行の考え方は [研究記録](docs/multi-etf/test-suite-review-2026-11-27-v1.md) を参照。
+
+合成の実行済み決済指示と売却記録の対応検査は [研究記録](docs/multi-etf/executed-exit-provenance-2026-11-27-v1.md) を参照。
+
+合成フォワード用の連続スナップショット検査と未接続の制約は [研究記録](docs/multi-etf/synthetic-forward-snapshot-continuity-2026-11-28-v1.md) を参照。
+
+合成日誌と連続スナップショットの任意接続、および残る制約は [研究記録](docs/multi-etf/synthetic-forward-snapshot-journal-2026-11-28-v1.md) を参照。
+
+合成ポートフォリオの限定的なスナップショット更新とフォワード実行に必要な残課題は [研究記録](docs/multi-etf/synthetic-forward-portfolio-roll-2026-11-28-v1.md) を参照。
+
+合成フォワードで翌営業日カレンダーと日足を分離する買付予約の範囲は [研究記録](docs/multi-etf/synthetic-forward-calendar-orders-2026-11-28-v1.md) を参照。
+
+合成フォワードでの翌寄付売却と売却代金の利用時点は [研究記録](docs/multi-etf/synthetic-forward-sell-calendar-2026-11-28-v1.md) を参照。
+
+合成フォワードの状態固定・復元と未接続の制約は [研究記録](docs/multi-etf/synthetic-forward-checkpoint-2026-11-28-v1.md) を参照。
+
+合成日誌で前回状態を必須にする任意モードと制約は [研究記録](docs/multi-etf/synthetic-forward-checkpoint-mode-2026-11-28-v1.md) を参照。
+
+合成フォワードの事前固定注文と寄付リプレイ、および未実装の制約は [研究記録](docs/multi-etf/synthetic-forward-gated-open-2026-11-28-v1.md) を参照。
+
+合成寄付リプレイの前日比損失制限と未対応範囲は [研究記録](docs/multi-etf/synthetic-forward-daily-loss-2026-11-28-v1.md) を参照。
+
+checkpointに固定した合成寄付リプレイと残る一貫性上の制約は [研究記録](docs/multi-etf/synthetic-forward-checkpoint-replay-2026-11-28-v1.md) を参照。
+
+登録済みA/B/Cの合成判断とcheckpointリプレイへの接続は [研究記録](docs/multi-etf/synthetic-forward-strategy-decision-2026-11-28-v1.md) を参照。
+
+合成日誌へ状態遷移を一体記録するリプレイと復旧範囲は [研究記録](docs/multi-etf/synthetic-forward-atomic-replay-2026-11-28-v1.md) を参照。
+
+合成日誌リプレイの現金のみの初期状態とコードSHAの固定は [研究記録](docs/multi-etf/synthetic-forward-replay-integrity-2026-11-28-v1.md) を参照。
+
+合成フォワードの複数セッション連続検査は [研究記録](docs/multi-etf/synthetic-forward-multisession-2026-11-28-v1.md) を参照。
+
+合成フォワードの予定終了時決済と最終checkpointの扱いは [研究記録](docs/multi-etf/synthetic-forward-terminal-2026-11-28-v1.md) を参照。
+
+既存バックテストと合成フォワードの期末登録期限の扱いは [研究記録](docs/multi-etf/synthetic-terminal-compatibility-2026-11-28-v1.md) を参照。
+
+合成フォワードの終了後指標と保存条件は [研究記録](docs/multi-etf/synthetic-forward-metrics-2026-11-28-v1.md) を参照。
+
+合成リプレイの集計コードを最初の観測時に固定する扱いは [研究記録](docs/multi-etf/synthetic-forward-report-pinning-2026-11-28-v1.md) を参照。
+
+事前通知済みの合成分割と数量調整の範囲は [研究記録](docs/multi-etf/synthetic-forward-preannounced-split-2026-11-28-v1.md) を参照。
+
+合成分割後の継続・期末決済・集計の検証は [研究記録](docs/multi-etf/synthetic-forward-split-completion-2026-11-28-v1.md) を参照。
+
+合成フォワードの期間固定と停止結果の取り扱いは [研究記録](docs/multi-etf/forward-period-and-stop-report-2026-11-28-v1.md) を参照。
+
+合成フォワードの登録・初期化とA/B/Cシグナルの接続検証は [研究記録](docs/multi-etf/synthetic-forward-abc-initialization-2026-11-28-v1.md) を参照。
+
+合成フォワードの約定仮定の事前固定と未確認事項は [研究記録](docs/multi-etf/synthetic-forward-fill-scenario-2026-11-28-v1.md) を参照。
+
+JSON原本の登録箇所と判断時刻を照合するBLOCKED専用診断は [研究記録](docs/multi-etf/json-point-in-time-triage-2026-11-28-v1.md) を参照。
+
+複数形式の抽出箇所と判断時刻のBLOCKED専用診断は [研究記録](docs/multi-etf/multiformat-point-in-time-triage-2026-11-28-v1.md) を参照。
+
+合成分配権利の独立した状態保存と再計算による検査は [研究記録](docs/multi-etf/synthetic-rights-checkpoint-2026-11-29-v1.md) を参照。通常のフォワード日誌との統合は未完了。
+
+合成分配権利の再計算結果と日誌の観測記録の照合は [研究記録](docs/multi-etf/synthetic-rights-journal-binding-2026-11-29-v1.md) を参照。通常の戦略日誌での分配権利処理は未完了。
+
+注文を実行しない合成分配権利の専用日誌モードと復旧は [研究記録](docs/multi-etf/synthetic-rights-journal-replay-2026-11-29-v1.md) を参照。通常の戦略モードへの統合は未完了。
+
+同モードでの複数の合成権利落ち・分割の継続は [研究記録](docs/multi-etf/synthetic-rights-multiple-events-2026-11-29-v1.md) を参照。
+
+手動価格監査と原本SHA・出典の紐付け検査は [研究記録](docs/multi-etf/manual-price-provenance-2026-11-29-v1.md) を参照。内容・取得時刻の独立確認は未完了。
+
+実市場研究の原本再監査と全除外を保存する停止入口、および旧エンジンの実データ遮断は [研究記録](docs/multi-etf/market-research-fail-closed-2026-11-29-v1.md) を参照。実市場向けの正の実行経路は未実装。
+
+停止入口における企業行動・分配金の部分資料再監査は [研究記録](docs/multi-etf/market-preflight-corporate-2026-11-29-v1.md) を参照。
+
+停止入口における固定費用・約定仮定の監査は [研究記録](docs/multi-etf/market-preflight-cost-2026-11-29-v1.md) を参照。実際の口座費用・約定可能性は未確認。
+
+呼値・売買単位の部分資料とその原本の再検査は [研究記録](docs/multi-etf/market-preflight-tick-2026-11-29-v1.md) を参照。全期間の適用や約定可能性は未確認。
+
+事前検査に使用した監査コードのSHA固定は [研究記録](docs/multi-etf/market-preflight-runtime-2026-11-30-v1.md) を参照。
+
+事前検査の入力不備による除外記録は [研究記録](docs/multi-etf/market-preflight-input-failure-2026-11-30-v1.md) を参照。
+
+手動価格原本を研究停止入口で再検査する経路は [研究記録](docs/multi-etf/market-preflight-manual-price-2026-11-30-v1.md) を参照。原本内容・当時の公開時刻の独立確認は未完了。
+
+J-Quants Freeの次回取得予定と実行条件は [研究記録](docs/multi-etf/free-increment-plan-2026-11-30-v1.md) を参照。取得は自動起動されていない。
+
+2026-09-07の5候補のFree日足取得・原本再監査は [研究記録](docs/multi-etf/free-increment-2026-11-30-v1.md) を参照。全期間の品質・執行条件は未確認。
+
+固定した費用条件と停止専用の市場研究事前点検の照合は [研究記録](docs/multi-etf/registered-cost-binding-2026-12-02-v1.md) を参照。実測費用・約定可能性と将来の実行器への接続は未確認。
+
+合成分配権利を含む日誌の復旧から、固定戦略による次回仮想寄付までの限定接続は [研究記録](docs/multi-etf/synthetic-recovered-rights-opening-2026-12-02-v1.md) を参照。継続的な日誌への追記と実市場データの認証は未完了。
+
+復旧した合成日誌に結び付く次回仮想寄付プレビューの保存・再計算は [研究記録](docs/multi-etf/synthetic-open-preview-recovery-2026-12-02-v1.md) を参照。１回のプレビューに限り、継続日誌への追記と実市場の認証は未完了。
+
+分配権利を保持した合成日誌から、固定戦略の複数日継続と再計算による復旧は [研究記録](docs/multi-etf/synthetic-rights-continuation-2026-12-02-v1.md) を参照。新たな権利・分割と期末決済、実市場入力は未対応。
+
+合成継続日誌での追加の分配・分割と事前指定された期末決済は [研究記録](docs/multi-etf/synthetic-rights-continuation-actions-terminal-2026-12-02-v1.md) を参照。起点の保有・注文の独立検証と実市場認証は未完了。
+
+10万円の現金起点からの合成戦略注文・分配・期末の継続と停止記録は [研究記録](docs/multi-etf/synthetic-verified-origin-continuation-2026-12-02-v1.md) を参照。実観測・執行条件の認証は未完了。
+
+注文・分配を含む合成継続日誌の評価と停止記録は [研究記録](docs/multi-etf/synthetic-rights-continuation-report-2026-12-02-v1.md) を参照。実市場での費用・成績と期間外再現性は未確認。
+
+1321の2026年10月分割に関する東証の権利落ち一次資料と時点上の制約は [研究記録](docs/multi-etf/1321-jpx-exrights-audit-2026-12-02-v1.md) を参照。実データの収益性評価の開始条件は未充足。
+
+1306の2026年分割前後の売買単位については [一次資料の照合記録](docs/multi-etf/1306-lot-split-evidence-2026-12-03-v1.md) を参照。期間全体の証拠と実市場適格性は未確認。
+
+追加した企業行動資料を使った停止専用の市場研究再点検と分配日程の版に関する注意は [研究記録](docs/multi-etf/new-corporate-preflight-2026-12-03-v1.md) を参照。
+
+1346の分配基準日の部分的な資料照合は [研究記録](docs/multi-etf/1346-record-dates-2026-12-03-v1.md) を参照。権利落ち日と資料の過去時点での利用可能性は未確認。
+
+2558の分配基準日の部分的な資料照合は [研究記録](docs/multi-etf/2558-record-dates-2026-12-03-v1.md) を参照。権利落ち日と資料の過去時点での利用可能性は未確認。
+
+2026-12-03の無料日足追加取得・原本監査と残存欠損は [研究記録](docs/multi-etf/free-increment-2026-12-03-result-v1.md) を参照。実データの収益性評価は未実施。
+
+1306・1321の分配基準日に関する部分的な根拠と過去時点の制約は [研究記録](docs/multi-etf/nf-record-date-support-2026-12-03-v1.md) を参照。
+
+日足監査コマンドは未来の監査時刻を拒否する。背景と直接関数を呼ぶ場合の制約は [研究記録](docs/multi-etf/audit-asof-guard-2026-12-03-v1.md) を参照。
+
+5ETFの日足と東証月間相場表の区間集計を照合する診断と限界は [研究記録](docs/multi-etf/multi-etf-monthly-crosscheck-2026-12-03-v1.md) を参照。
+
+提供済み東証2025年10月原本と5ETFの日足価格の比較・目視照合は [研究記録](docs/multi-etf/jpx-202510-price-crosscheck-2026-12-03-v1.md) を参照。出来高や過去の利用可能時刻は未確認。
+
+2024年無料民間日足の品質・差異・不採用の理由は [研究記録](docs/multi-etf/secondary-2024-quality-investigation-2026-12-03-v1.md) を参照。
+
+2024年の日足不足に対する取得候補と各経路の制約は [調査記録](docs/multi-etf/2024-daily-alternative-paths-2026-12-03-v1.md) に整理した。
+
+合成フォワードの明示された売却未約定と保有継続は [研究記録](docs/multi-etf/synthetic-unfilled-exit-2026-12-03-v1.md) を参照。実市場や部分約定には未接続。

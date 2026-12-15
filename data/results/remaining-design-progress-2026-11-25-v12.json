@@ -1,0 +1,52 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T12:18:55.225984+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.3"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-25-v11.json": "3b17e6319c49348f9e7a8a835e92ea13d03633f70fc3fc15237d4e3b6ae43c5a",
+    "src/stock_ai/backtest/execution_cost_check.py": "297645502afc07551f7612a2e1d8a14dd5022ff0f621bb6590459ca555547aff",
+    "tests/test_execution_cost_check.py": "b10f2034c121655d33780be04c6c8f571772b7dcaf18c132a3243c1e6deae89e",
+    "docs/multi-etf/execution-cost-sell-2026-11-25-v1.md": "ea1bc91212fc775aee9d0ebbc3cb814364bec28fee1484ec9a0717a83f54787b"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 15,
+    "full_passed": 805,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-25-v11.json",
+  "partial_scope": "D2.3 buy/sell calculation and synthetic terminal reconciliation; real evidence and execution integration pending"
+}

@@ -1,0 +1,19 @@
+{
+  "schema": "stock-ai-small-start-manual-pilot-policy-1",
+  "policy_id": "multi_etf_small_start_manual_cash_buy_v1",
+  "allowed_symbols": ["1475", "1306", "1321", "1346", "2558"],
+  "account_type": "cash",
+  "allowed_side": "BUY",
+  "account_capital_reference_yen": 100000,
+  "max_notional_yen": 10000,
+  "max_modeled_loss_yen": 100,
+  "max_open_positions": 1,
+  "max_orders_per_day": 1,
+  "max_holding_calendar_days": 7,
+  "observation_max_age_seconds": 900,
+  "manual_entry_required": true,
+  "broker_adapter_allowed": false,
+  "strategy_recommendation_allowed": false,
+  "gap_loss_can_exceed_budget": true,
+  "research_gate_unchanged": true
+}

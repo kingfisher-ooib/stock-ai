@@ -1,0 +1,153 @@
+{
+  "role": "raw_range_source_audit_not_backtest_input",
+  "period": [
+    "2026-09-08",
+    "2026-09-08"
+  ],
+  "manifest_sha256": "a87145757ff23146acce14cc12f4bcd609de941a383c2215d649e575d94d9b6a",
+  "as_of": "2026-12-01T03:49:04.343567+00:00",
+  "inventory": {
+    "1475": {
+      "expected": 1,
+      "raw_ohlcv_sessions": [
+        "2026-09-08"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "1306": {
+      "expected": 1,
+      "raw_ohlcv_sessions": [
+        "2026-09-08"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "1321": {
+      "expected": 1,
+      "raw_ohlcv_sessions": [
+        "2026-09-08"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "1346": {
+      "expected": 1,
+      "raw_ohlcv_sessions": [
+        "2026-09-08"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    },
+    "2558": {
+      "expected": 1,
+      "raw_ohlcv_sessions": [
+        "2026-09-08"
+      ],
+      "no_trade_sessions": [],
+      "missing_sessions": []
+    }
+  },
+  "rows": [
+    {
+      "symbol": "1306",
+      "date": "2026-09-08",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 426.1,
+        "high": 429.0,
+        "low": 422.2,
+        "close": 422.2
+      },
+      "volume": 8363220,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 3564937745.0,
+      "source_sha256": "2f9b8b55c1232e4d911b310849e0056b96ba5374cbdc7dc4cb53124a053017da",
+      "observed_at": "2026-12-01T03:47:49.935777+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1321",
+      "date": "2026-09-08",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 68170.0,
+        "high": 69110.0,
+        "low": 67510.0,
+        "close": 67510.0
+      },
+      "volume": 189867,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 12993735620.0,
+      "source_sha256": "49d2d891c8699089f9d7c439a0fff532aa9ca8c93793cd56ac5ffe80a2a23670",
+      "observed_at": "2026-12-01T03:48:02.943663+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1346",
+      "date": "2026-09-08",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 68130.0,
+        "high": 69110.0,
+        "low": 67640.0,
+        "close": 67680.0
+      },
+      "volume": 48939,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 3359202030.0,
+      "source_sha256": "893567db89d75189158c8368bd055e162ab74e1bfe930fb2ee1f8600d8e1ee7d",
+      "observed_at": "2026-12-01T03:48:15.940117+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "1475",
+      "date": "2026-09-08",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 419.6,
+        "high": 422.5,
+        "low": 415.8,
+        "close": 415.8
+      },
+      "volume": 8311710,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 3491495894.0,
+      "source_sha256": "edb260ffe2c0fb26690ea93aec117dea6f0490dec120dfed7647b69c44e4d345",
+      "observed_at": "2026-12-01T03:47:36.952876+00:00",
+      "ohlc_independently_crosschecked": false
+    },
+    {
+      "symbol": "2558",
+      "date": "2026-09-08",
+      "status": "raw_ohlcv_available",
+      "ohlc": {
+        "open": 3410.0,
+        "high": 3411.0,
+        "low": 3392.0,
+        "close": 3400.0
+      },
+      "volume": 400717,
+      "volume_unit": "units",
+      "price_basis": "raw",
+      "turnover_yen": 1363793719.0,
+      "source_sha256": "9275d74fc7071490177b5f5b5a7b22c703e9033c44c94e6596e5caa0bd893909",
+      "observed_at": "2026-12-01T03:48:28.958311+00:00",
+      "ohlc_independently_crosschecked": false
+    }
+  ],
+  "qualified_for_backtest": false,
+  "pnl_runs": 0,
+  "unresolved": [
+    "independent price checks",
+    "no-trade reason and trading halts",
+    "corporate actions and lot history",
+    "distributions and costs",
+    "historical publication timestamps"
+  ],
+  "calendar_sha256": "709da30dc5203d587975a55ffd10561b03ff60b63da48467dd8ed9641e006396"
+}

@@ -1,0 +1,63 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-26T13:26:19.250183+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v36.json": "597b12c2657b47e6baf9006f47311775510dd2c45e3d68b86d8e9df9c99c4733",
+    "src/stock_ai/data/corporate_gaps.py": "d89b435da65c4b1eebc275709283e195313d70f99dfc72a505cac1ab146bda7e",
+    "tests/test_corporate_gaps.py": "e55cd9102adb10f0ed5e1e80a8f4bdf316c59084ec2541079f175f6804e9ad9d",
+    "data/results/corporate-gap-inventory-2026-11-26-v3.json": "2b40da093d07e2372d4fdf0e7753fc4b85c3d325bb4d56eba2d438b1e2105b5a",
+    "docs/multi-etf/corporate-gap-proof-fix-2026-11-26-v1.md": "0cbc3e978f7a3864684b6327ea51a21f15c24f2ed7d1b52264a5100c42d38bbf"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 6,
+    "full_passed": 961,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v36.json",
+  "partial_scope": "D1.4 evidence flags cannot independently certify completeness or historical timestamps; original-source review and market proof remain outstanding"
+}

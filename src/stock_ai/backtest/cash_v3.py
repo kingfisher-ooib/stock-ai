@@ -3,9 +3,12 @@ from dataclasses import dataclass, replace
 from datetime import timedelta, timezone
 from decimal import Decimal
 from fractions import Fraction
+import hashlib
+import json
 
 from stock_ai.backtest.entitlement_v3 import _exact_decimal, _snapshot_hash, value_rights
-from stock_ai.data.swing_v3_schema import instant
+from stock_ai.data.swing_v3_schema import day,instant
+from stock_ai.data.jquants_audit import _object
 
 
 def _amount(value, positive=False):
@@ -41,6 +44,7 @@ class BuyRequest:
     limit: Decimal
     impact_bps: Decimal
     fee: Decimal
+    stop: Decimal | None = None
 
 
 @dataclass(frozen=True)
@@ -74,6 +78,8 @@ class CashBook:
     sale_credits: Decimal = Decimal('0')
     distribution_credits: Decimal = Decimal('0')
     purchase_debits: Decimal = Decimal('0')
+    synthetic_calendar_json: str | None = None
+    synthetic_calendar_sha256: str | None = None
 
     @property
     def qualified_for_real_data(self):
@@ -87,11 +93,56 @@ def new_cash_book(snapshot, *, as_of, initial_cash=Decimal('100000')):
                     (CashLot('initial', initial_cash, as_of, as_of, 'initial'),))
 
 
+def _sessions(snapshot,book):
+    if book.synthetic_calendar_json is None:
+        if book.synthetic_calendar_sha256 is not None:raise ValueError('invalid synthetic calendar')
+        return snapshot.sessions
+    raw=book.synthetic_calendar_json.encode('utf-8')
+    if hashlib.sha256(raw).hexdigest()!=book.synthetic_calendar_sha256:raise ValueError('synthetic calendar SHA mismatch')
+    value=json.loads(raw,object_pairs_hook=_object)
+    fields={'schema','synthetic','prior_session','next_session','available_at'}
+    if (not isinstance(value,dict) or value.get('synthetic') is not True
+            or not ((set(value)==fields and value.get('schema')=='stock-ai-synthetic-next-session-1')
+                    or (set(value)==fields|{'following_session'} and value.get('schema')=='stock-ai-synthetic-next-session-2'))):
+        raise ValueError('invalid synthetic calendar')
+    prior=day(value['prior_session']);target=day(value['next_session'])
+    if (prior not in snapshot.sessions or target<=prior
+            or instant(value['available_at'])>instant(prior+'T07:00:00Z')):
+        raise ValueError('invalid synthetic calendar timing')
+    future=(target,)
+    if 'following_session' in value:
+        following=day(value['following_session'])
+        if following<=target:raise ValueError('invalid synthetic following session')
+        future+=(following,)
+    index=snapshot.sessions.index(prior);known=snapshot.sessions[index+1:]
+    overlap=min(len(known),len(future))
+    if known[:overlap]!=future[:overlap]:raise ValueError('synthetic calendar conflicts with snapshot')
+    return snapshot.sessions+future[overlap:] if len(known)<len(future) else snapshot.sessions
+
+
+def attach_synthetic_next_session(snapshot,book,*,calendar_raw,calendar_sha256):
+    """Attach a synthetic next-session declaration; no prices or orders are created."""
+    _check(snapshot,book,book.as_of)
+    if (not isinstance(calendar_raw,bytes) or hashlib.sha256(calendar_raw).hexdigest()!=calendar_sha256
+            or any(r.status=='pending' for r in book.reservations)):
+        raise ValueError('invalid synthetic calendar or pending reservation')
+    try: text=calendar_raw.decode('utf-8')
+    except UnicodeDecodeError:raise ValueError('synthetic calendar must be UTF-8') from None
+    candidate=replace(book,synthetic_calendar_json=text,synthetic_calendar_sha256=calendar_sha256)
+    sessions=_sessions(snapshot,candidate)
+    if (len(sessions)-len(snapshot.sessions) not in (1,2) or _jst_day(book.as_of)!=snapshot.sessions[-1]
+            or instant(book.as_of)!=instant(snapshot.sessions[-1]+'T07:00:00Z')):
+        raise ValueError('calendar must extend prior-close snapshot')
+    _check(snapshot,candidate,book.as_of)
+    return candidate
+
+
 def _check(snapshot, book, as_of):
     if book.snapshot_sha256 != _snapshot_hash(snapshot):
         raise ValueError('cash book bound to different snapshot')
     if instant(as_of) < instant(book.as_of):
         raise ValueError('cash clock cannot go backwards')
+    sessions=_sessions(snapshot,book)
     total = _sum(lot.amount for lot in book.lots)
     expected = _difference(_sum((book.initial_cash, book.sale_credits,
                                 book.distribution_credits)), book.purchase_debits)
@@ -101,6 +152,35 @@ def _check(snapshot, book, as_of):
         _amount(lot.amount)
     if len({l.lot_id for l in book.lots}) != len(book.lots):
         raise ValueError('duplicate cash lot')
+    lots={lot.lot_id:lot for lot in book.lots}
+    if len({r.request.order_id for r in book.reservations})!=len(book.reservations):
+        raise ValueError('duplicate reservation order')
+    for reservation in book.reservations:
+        request=reservation.request
+        try:
+            _amount(request.limit,positive=True);_amount(request.impact_bps);_amount(request.fee)
+            if request.stop is not None:_amount(request.stop,positive=True)
+            day=_jst_day(reservation.decision_at);index=sessions.index(day)
+            rule=max((r for r in snapshot.lots if r.symbol==request.symbol and r.effective_session<=day),
+                     key=lambda r:r.effective_session)
+            allocations=reservation.allocations
+            needed=Fraction(request.quantity)*Fraction(request.limit)*(1+Fraction(request.impact_bps)/10000)+Fraction(request.fee)
+            valid=(isinstance(request.order_id,str) and bool(request.order_id)
+                   and request.symbol in snapshot.symbols and type(request.quantity) is int and request.quantity>0
+                   and type(request.lot_size) is int and request.lot_size>0 and request.quantity%request.lot_size==0
+                   and rule.size==request.lot_size and instant(rule.available_at)<=instant(reservation.decision_at)
+                   and instant(reservation.decision_at)==instant(day+'T07:00:00Z')
+                   and instant(reservation.decision_at)<=instant(book.as_of)
+                   and index+1<len(sessions) and reservation.target_session==sessions[index+1]
+                   and reservation.status in ('pending','filled','expired')
+                   and bool(allocations) and len({lid for lid,_ in allocations})==len(allocations)
+                   and all(lid in lots and isinstance(amount,Decimal) and amount.is_finite() and amount>0
+                           and max(instant(lots[lid].usable_at),instant(lots[lid].recorded_at))<=instant(reservation.decision_at)
+                           for lid,amount in allocations)
+                   and sum((Fraction(amount) for _,amount in allocations),Fraction(0))==needed)
+        except (ValueError,TypeError,AttributeError,StopIteration,ZeroDivisionError):
+            valid=False
+        if not valid:raise ValueError('invalid reservation journal')
     for lot in book.lots:
         held = _sum(a for r in book.reservations if r.status == 'pending'
                     for lid, a in r.allocations if lid == lot.lot_id)
@@ -139,8 +219,8 @@ def freeze_buys(snapshot, book, *, decision_at, target_session, requests,
     day = _jst_day(decision_at)
     if day not in snapshot.sessions or instant(decision_at) != instant(day+'T07:00:00Z'):
         raise ValueError('orders require conservative prior-close cutoff')
-    i = snapshot.sessions.index(day)
-    if i+1 >= len(snapshot.sessions) or snapshot.sessions[i+1] != target_session:
+    sessions=_sessions(snapshot,book);i = sessions.index(day)
+    if i+1 >= len(sessions) or sessions[i+1] != target_session:
         raise ValueError('target must be next session')
     if any(instant(decision_at) == instant(t) for t in book.decision_batches):
         raise ValueError('decision batch already frozen')
@@ -174,6 +254,7 @@ def freeze_buys(snapshot, book, *, decision_at, target_session, requests,
                 or rule.size != request.lot_size):
             raise ValueError('lot rule unknown or inconsistent with request')
         _amount(request.limit, positive=True); _amount(request.impact_bps); _amount(request.fee)
+        if request.stop is not None:_amount(request.stop,positive=True)
         needed = _exact_decimal(Fraction(request.quantity)*Fraction(request.limit)
                     * (1+Fraction(request.impact_bps)/10000)+Fraction(request.fee))
         allocations = []
@@ -234,10 +315,10 @@ def credit_sale(snapshot, book, *, transaction_id, net_amount, at, source):
     if (source != 'synthetic' or not transaction_id or identifier in book.receipts
             or day not in snapshot.sessions):
         raise ValueError('invalid or duplicate synthetic sale')
-    i = snapshot.sessions.index(day)
-    if i+1 >= len(snapshot.sessions):
+    sessions=_sessions(snapshot,book);i = sessions.index(day)
+    if i+1 >= len(sessions):
         raise ValueError('next usable session not covered')
-    usable = snapshot.sessions[i+1]+'T07:00:00Z'
+    usable = sessions[i+1]+'T07:00:00Z'
     lot = CashLot(identifier, net_amount, usable, at, 'sale')
     updated = replace(book, as_of=at, lots=book.lots+(lot,),
         receipts=book.receipts+(identifier,), sale_credits=_sum((book.sale_credits,net_amount)))
@@ -275,6 +356,53 @@ def receive_distributions(snapshot, rights, book, *, as_of):
         payments=tuple(payments), distribution_credits=_sum((book.distribution_credits,credits)))
     _check(snapshot, updated, as_of)
     outstanding_receivable(snapshot, rights, updated, as_of=as_of)
+    return updated
+
+
+SYNTHETIC_SCHEDULED_DISTRIBUTION = 'synthetic_gross_next_session_after_payment_date_v1'
+
+
+class SyntheticDistributionBlocked(ValueError):
+    """A scheduled synthetic payment cannot yet be valued without guessing."""
+
+
+def receive_scheduled_synthetic_distributions(snapshot, rights, book, *, as_of, assumption_id):
+    """Credit a synthetic gross payment under an explicit assumption.
+
+    A published payment date is not evidence of real account cash. This
+    synthetic-only assumption credits the final amount known at processing
+    time on or after the next listed session, never backdating an observation.
+    The caller must register this assumption before a research run.
+    Unknown dates or amounts remain unresolved rather than becoming zero.
+    """
+    if assumption_id!=SYNTHETIC_SCHEDULED_DISTRIBUTION:
+        raise ValueError('fixed synthetic payment assumption required')
+    _check(snapshot,book,as_of)
+    valuation=value_rights(snapshot,rights,as_of=as_of,mode='restated')
+    sessions=_sessions(snapshot,book)
+    lots,receipts,payments=list(book.lots),list(book.receipts),list(book.payments)
+    credits=Decimal('0')
+    for evidence in sorted(snapshot.cash_evidence,key=lambda e:e.event_id):
+        identifier='distribution:'+evidence.event_id
+        if evidence.status!='schedule_only' or identifier in receipts:continue
+        if evidence.scheduled_payment_date is None or instant(evidence.available_at)>instant(as_of):continue
+        following=next((d for d in sessions if d>evidence.scheduled_payment_date),None)
+        if following is None or instant(following+'T00:00:00Z')>instant(as_of):continue
+        lines=[line for line in valuation.lines if line.event_id==evidence.event_id]
+        if any(line.amount is None for line in lines):
+            raise SyntheticDistributionBlocked('final entitlement unknown; assumed payment cannot be calculated')
+        total=_sum(line.amount for line in lines)
+        # Use the processing time, not the scheduled date, so late information
+        # cannot create buying power retrospectively.
+        if total:
+            lots.append(CashLot(identifier,total,as_of,as_of,'synthetic_assumed_distribution'))
+        receipts.append(identifier)
+        payments.extend(Payment(line.event_id,line.position_id,line.amount,line.revision_id,as_of) for line in lines)
+        credits=_sum((credits,total))
+    updated=replace(book,as_of=as_of,lots=tuple(lots),receipts=tuple(receipts),payments=tuple(payments),
+                    distribution_credits=_sum((book.distribution_credits,credits)))
+    _check(snapshot,updated,as_of)
+    outstanding_receivable(snapshot,rights,updated,as_of=as_of)
     return updated
 
 

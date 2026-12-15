@@ -1,0 +1,19 @@
+{
+  "schema": "stock-ai-marketspeed-forward-capture-policy-1",
+  "policy_id": "multi_etf_marketspeed_forward_capture_v1",
+  "symbols": ["1475", "1306", "1321", "1346", "2558"],
+  "application_bundle_id": "jp.co.rakuten-sec.MarketSpeed",
+  "bar_frequency": "日々",
+  "price_basis": "原株価",
+  "preflight_time_jst": "15:25:00",
+  "capture_not_before_jst": "15:35:00",
+  "capture_deadline_jst": "15:55:00",
+  "decision_cutoff_jst": "16:00:00",
+  "screen_recording_required": true,
+  "orders_allowed": false,
+  "demo_orders_allowed": false,
+  "fund_transfers_allowed": false,
+  "passkey_automation_allowed": false,
+  "overwrite_allowed": false,
+  "qualified_for_real_data": false
+}

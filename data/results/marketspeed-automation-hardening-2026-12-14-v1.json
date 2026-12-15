@@ -1,0 +1,51 @@
+{
+  "schema": "stock-ai-marketspeed-automation-hardening-1",
+  "completed_at_jst": "2026-12-14T17:55:24+09:00",
+  "fixed_findings": [
+    "Retry same-day daily-row absence until the fixed 15:55 deadline while skipping CSV files already exported by a partial batch.",
+    "Reject scheduled invocations after 15:35 and require screen recording to start within 30 seconds of 15:35.",
+    "Reject recordings ending before 15:55, QuickTime durations shorter than the fixed interval, and completion after 16:00.",
+    "Attempt a local macOS notification for every scheduled stop and record the attempt and result in the manifest.",
+    "Preserve LaunchServices TCC attribution while relaying the native helper exit code to launchd with a per-run token.",
+    "Preflight screen-capture authorization in the signed native helper before the scheduled runner starts."
+  ],
+  "installed_artifacts": {
+    "runner_sha256": "b7e3dc094c6b3f06abcd111ae2c60651c1c119a565fed106c391a59b6dbca5ba",
+    "launchd_wrapper_sha256": "de48dfaa3af08908e85f118bc0e2526545646d84da62a4dd72e24e9d19b15aa9",
+    "capture_module_sha256": "38b07dfc05f3902e44d0550c8f009afae34d2c7a947d949f68150068e54d7c52",
+    "native_helper_sha256": "d27af3970c6104540d5fc44430bd896698cf1935d3f30c8628143d31f656e27d",
+    "installed_native_helper_sha256": "d27af3970c6104540d5fc44430bd896698cf1935d3f30c8628143d31f656e27d",
+    "launchd_template_sha256": "c949457d829d35a3e27eef88517e021716b76c5a8e4c62b1057e6fe2c55e0782",
+    "installed_launchd_plist_sha256": "c949457d829d35a3e27eef88517e021716b76c5a8e4c62b1057e6fe2c55e0782"
+  },
+  "verification": {
+    "focused_tests_passed": 20,
+    "full_tests_passed": 1533,
+    "tests_failed": 0,
+    "python_compile": "passed",
+    "native_compile": "passed",
+    "jxa_compile": "passed",
+    "plist_validation": "passed",
+    "git_diff_check": "passed",
+    "launchd_weekdays": [1, 2, 3, 4, 5],
+    "launchd_time_jst": "15:25",
+    "launchd_program": "/bin/zsh /Users/yuki/dev/stock-pj/scripts/run_marketspeed_launchd.sh",
+    "launchd_runs_after_rebootstrap": 0,
+    "exit_status_relay_negative_probe": 2
+  },
+  "live_acceptance": {
+    "status": "BLOCKED_BY_MACOS_TCC_AFTER_RESIGNING",
+    "screen_capture_preflight_in_launchd": false,
+    "ui_probe_in_launchd": "MARKETSPEED_WINDOW_NOT_FOUND",
+    "required_manual_actions": [
+      "Re-enable StockPJMarketspeedCapture under Screen Recording and System Audio.",
+      "Re-enable StockPJMarketspeedCapture to control System Events under Automation."
+    ],
+    "note": "The final helper build changed the ad-hoc code signature. The next scheduled run must not be considered verified until both permissions are re-enabled and a launchd probe succeeds."
+  },
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false
+}

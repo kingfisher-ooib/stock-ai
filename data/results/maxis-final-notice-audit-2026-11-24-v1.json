@@ -1,0 +1,60 @@
+{
+  "role": "final_distribution_notice_corroboration_not_pnl",
+  "created_at": "2026-11-24T11:26:08.818880+00:00",
+  "previous_ledger_sha256": "0219f179721d460f5cce8cc92c479bccdead29a3be0be26049f3ea7bd5a03044",
+  "updated_ledger_sha256": "698b1daf84c42270631e3d46c447b95b730eaff5b28faf48cf3bebcd5991ddb2",
+  "sources": [
+    {
+      "name": "1346-final-202401",
+      "url": "https://www2.jpx.co.jp/disc/13460/140120240116515861.pdf",
+      "started_at": "2026-11-24T11:25:28.652180+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www2.jpx.co.jp/disc/13460/140120240116515861.pdf",
+      "path": "data/raw/maxis-final-notices-20261124T112528651970Z/1346-final-202401.pdf",
+      "sha256": "27223cea4a5cd0592eb28f1c81c2a9ac555df6fcd3644e9b9273c403d462830c",
+      "bytes": 3272,
+      "retrieved_at": "2026-11-24T11:25:28.829588+00:00"
+    },
+    {
+      "name": "1346-final-202601",
+      "url": "https://www2.jpx.co.jp/disc/25230/140120260116535291.pdf",
+      "started_at": "2026-11-24T11:25:28.829599+00:00",
+      "retries": 0,
+      "status": 200,
+      "final_url": "https://www2.jpx.co.jp/disc/25230/140120260116535291.pdf",
+      "path": "data/raw/maxis-final-notices-20261124T112528651970Z/1346-final-202601.pdf",
+      "sha256": "7c8b517ba5a2b4b62abb389316c4351b8b340c430cd69a677054c1d3f5bd96a2",
+      "bytes": 55113,
+      "retrieved_at": "2026-11-24T11:25:29.051964+00:00"
+    }
+  ],
+  "checks": [
+    {
+      "symbol": "1346",
+      "period_label": "2024-01",
+      "amount_yen": "282",
+      "units": "1",
+      "payment_scheduled": "2024-02-22",
+      "amount_matches": true,
+      "payment_matches": true
+    },
+    {
+      "symbol": "1346",
+      "period_label": "2026-01",
+      "amount_yen": "368",
+      "units": "1",
+      "payment_scheduled": "2026-02-24",
+      "amount_matches": true,
+      "payment_matches": true
+    }
+  ],
+  "original_hash_checks": 2,
+  "records_before": 23,
+  "records_after": 23,
+  "exdates_added": 0,
+  "known_at_added": 0,
+  "actual_cash_available_dates_added": 0,
+  "qualified_for_real_data": false,
+  "pnl_runs": 0
+}

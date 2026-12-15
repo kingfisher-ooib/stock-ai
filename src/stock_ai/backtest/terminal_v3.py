@@ -23,9 +23,11 @@ class TerminalResult:
     terminal: bool = True
 
 
-def _policy_check(snapshot,policy):
+def _policy_check(snapshot,policy,*,start_session=None):
     _amount(policy.impact_bps);_amount(policy.fee)
-    start=snapshot.evaluation_start_session
+    start=snapshot.evaluation_start_session if start_session is None else start_session
+    if start not in snapshot.sessions or snapshot.sessions.index(start)<1 or start>policy.end_session:
+        raise ValueError('invalid predeclared terminal liquidation')
     previous=snapshot.sessions[snapshot.sessions.index(start)-1]
     if (policy.end_session!=snapshot.evaluation_end_session or policy.impact_bps>=10000
             or instant(policy.registered_at)>instant(previous+'T07:00:00Z')):
@@ -63,13 +65,14 @@ def execute_final_open(snapshot,state,*,sell_id,policy):
         proceeds,_difference(proceeds,p.total_cost_basis),snapshot.sessions.index(end)-snapshot.sessions.index(p.entry_session),
         price,e.fee,e.decision_at,e.reason)
     result=replace(state,cash=cash,positions=tuple(x for x in state.positions if x.position_id!=p.position_id),
-        exits=tuple(x for x in state.exits if x.sell_id!=sell_id),trades=state.trades+(trade,))
+        exits=tuple(x for x in state.exits if x.sell_id!=sell_id),trades=state.trades+(trade,),
+        executed_exits=state.executed_exits+(e,))
     _check(snapshot,result,at)
     return result
 
 
-def liquidate_terminal(snapshot, state, policy):
-    _policy_check(snapshot,policy)
+def _liquidate_terminal(snapshot, state, policy, *, start_session=None):
+    _policy_check(snapshot,policy,start_session=start_session)
     end=policy.end_session;at=end+'T07:00:00Z'
     _check(snapshot,state,at);_splits_current(snapshot,state,end)
     if state.exits or any(r.status=='pending' for r in state.cash.reservations):
@@ -98,3 +101,8 @@ def liquidate_terminal(snapshot, state, policy):
     result=replace(state,cash=replace(cash,as_of=at),positions=(),trades=tuple(trades))
     _check(snapshot,result,at)
     return TerminalResult(result)
+
+
+def liquidate_terminal(snapshot, state, policy):
+    """Apply the original backtest start-date contract."""
+    return _liquidate_terminal(snapshot,state,policy)

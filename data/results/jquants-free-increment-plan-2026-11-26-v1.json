@@ -1,0 +1,39 @@
+{
+  "role": "bounded_free_increment_acquisition_plan",
+  "registered_at": "2026-11-25T22:57:52.124331+00:00",
+  "client_date": "2026-11-26",
+  "source_spec_urls": [
+    "https://jpx-jquants.com/ja/spec/data-spec",
+    "https://jpx-jquants.com/ja/spec/rate-limits",
+    "https://jpx-jquants.com/ja/spec/eq-bars-daily"
+  ],
+  "period": [
+    "2026-09-01",
+    "2026-09-02"
+  ],
+  "candidate_priority": [
+    "1475",
+    "1306",
+    "1321",
+    "1346",
+    "2558"
+  ],
+  "max_requests": 5,
+  "max_pages_per_symbol": 1,
+  "min_request_start_interval_seconds": 13,
+  "retries": 0,
+  "stop_on_first_http_or_payload_failure": true,
+  "endpoint": "https://api.jquants.com/v2/equities/bars/daily",
+  "expected_raw_records_per_symbol": 2,
+  "acquisition_not_profitability": true,
+  "prior_coverage_sha256": "4dd6105dad8537d73a1370243c513c3b9a4a2eef7542d3a74ee2f06589998f3e",
+  "fixed_config_sha256": "e56eee7a7d6978f2757717bed79e908c9ef0ed1b9b4b5f05d3488e8bce7f57b4",
+  "calendar_sha256": "709da30dc5203d587975a55ffd10561b03ff60b63da48467dd8ed9641e006396",
+  "restrictions": [
+    "Free only",
+    "no orders",
+    "no source overwrite",
+    "no strategy PnL",
+    "UTC-conservative 12-week boundary"
+  ]
+}

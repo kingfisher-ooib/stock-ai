@@ -1,0 +1,221 @@
+{
+  "as_of": "2026-12-04T22:00:00+09:00",
+  "index_sha256": "07134ad64b8de678d399287f5a800877364842957419cbd138af20943d2f9412",
+  "limitations": [
+    "Manual transcription is limited to rows clearly visible in the supplied screenshots",
+    "The screenshots do not prove that the pinned CSV was exported by the visible export control",
+    "The volume unit and included venue or session scope remain unconfirmed",
+    "Capture time remains unknown and the screenshots contain sensitive account context"
+  ],
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "results": [
+    {
+      "capture_time": "unknown",
+      "comparisons": [
+        {
+          "date": "2024-05-31",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-28",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-27",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-24",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-23",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-22",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-21",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-20",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-17",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-16",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-15",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-14",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-13",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "csv_directory": "data/raw/manual-rakuten-1306-20261203-v1",
+      "csv_manifest_sha256": "2fb2ca01e9f856cbb5ecbd2e2462be10132db8fe82641836f8f13ceecad977d8",
+      "csv_sha256": "c9e1c62020d28cad768a89b0606588254382962892614b2468c835bf9ecd972c",
+      "export_action_binding": "unconfirmed",
+      "instrument_identity": "corroborated_by_symbol_label_and_15_visible_OHLCV_rows",
+      "interval_label": "日々",
+      "pnl_runs": 0,
+      "price_basis": "CSV is the unadjusted-scale counterpart of the visible adjusted display for visible rows",
+      "qualified_for_real_data": false,
+      "received_at_utc": "2026-12-04T12:44:30Z",
+      "screen_directory": "data/raw/manual-rakuten-1306-screen-20261204-v1",
+      "screen_manifest_sha256": "21918fc7aee8dc9152fdde7291b12ee835ee33905abcc18d5e1251a3534a59e2",
+      "screen_price_display": "修正株価",
+      "screen_sha256": "eae780afe9bed35dba7fc099bea06ac42e8d2518aa7a28a274291991c21487f1",
+      "symbol": "1306",
+      "venue_label": "東証P",
+      "visible_price_transform": {
+        "csv_divisor": "10",
+        "display_quantum": "0.1",
+        "rounding": "ROUND_DOWN"
+      },
+      "visible_rows": 15,
+      "volume_unit_market_scope": "unconfirmed"
+    },
+    {
+      "capture_time": "unknown",
+      "comparisons": [
+        {
+          "date": "2024-05-31",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-30",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-29",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-28",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-27",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-24",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-23",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-22",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-21",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-20",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-17",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-16",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-15",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-14",
+          "differing_fields": [],
+          "status": "MATCH"
+        },
+        {
+          "date": "2024-05-13",
+          "differing_fields": [],
+          "status": "MATCH"
+        }
+      ],
+      "csv_directory": "data/raw/manual-rakuten-1321-20261203-v1",
+      "csv_manifest_sha256": "00e88d4b99f5893a6824086198893c0d405e760989f22d36512d62489f831d9a",
+      "csv_sha256": "0f4cccb749d9413ffbc5f9ebbd7cfbb227c8cdc3f6f6bef7180b775d985c80bb",
+      "export_action_binding": "unconfirmed",
+      "instrument_identity": "corroborated_by_symbol_label_and_15_visible_OHLCV_rows",
+      "interval_label": "日々",
+      "pnl_runs": 0,
+      "price_basis": "CSV is the unadjusted-scale counterpart of the visible adjusted display for visible rows",
+      "qualified_for_real_data": false,
+      "received_at_utc": "2026-12-04T12:44:30Z",
+      "screen_directory": "data/raw/manual-rakuten-1321-screen-20261204-v1",
+      "screen_manifest_sha256": "97697c87118a9d52d5e8a88db9830a44b41c23a67d333c77b2defb1a13aa5044",
+      "screen_price_display": "修正株価",
+      "screen_sha256": "2140f9b19b00614904b77078ad185ee3381115cdc18b990b293de577e421a094",
+      "symbol": "1321",
+      "venue_label": "東証P",
+      "visible_price_transform": {
+        "csv_divisor": "100",
+        "display_quantum": "0.1",
+        "rounding": "ROUND_DOWN"
+      },
+      "visible_rows": 15,
+      "volume_unit_market_scope": "unconfirmed"
+    }
+  ],
+  "role": "visual_identity_and_visible_price_basis_corroboration_not_quality_certification"
+}

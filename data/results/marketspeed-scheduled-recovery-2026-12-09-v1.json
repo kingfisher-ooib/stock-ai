@@ -1,0 +1,46 @@
+{
+  "schema": "stock-ai-marketspeed-scheduled-recovery-1",
+  "observed_date": "2026-12-09",
+  "launchd_run": {
+    "started_at": "2026-12-09T15:25:05+09:00",
+    "completed_at": "2026-12-09T15:26:35+09:00",
+    "manifest": "data/raw/marketspeed-forward-scheduled-20261209T152505+0900-v1/manifest.json",
+    "manifest_sha256": "5ae4a43e310955a206e3140d58824ddf7f249b2ae3f6dd659bc32e6dc1193752",
+    "status": "CAPTURE_STOPPED",
+    "reason": "JXA probe timed out after 90 seconds",
+    "csv_count": 0,
+    "recording_present": false
+  },
+  "recovery_run": {
+    "started_at": "2026-12-09T15:46:56+09:00",
+    "completed_at": "2026-12-09T15:54:56+09:00",
+    "manifest": "data/raw/marketspeed-forward-scheduled-20261209T154656+0900-v1/manifest.json",
+    "manifest_sha256": "9f1cdbff43eeda75ccc04058e649e2bd1c1d11f7dd2144f2530e174dc3c55349",
+    "status": "CAPTURE_STOPPED",
+    "reason": "TIME_SERIES_TABLE_NOT_FOUND",
+    "csv_count": 0,
+    "recording_present": true,
+    "recording_sha256": "f5cf843e83e28192245484d3ce230baeb0a71b49d1f3bc1530eda7762d9fef0a"
+  },
+  "observations": [
+    "The first launchd process did start on schedule.",
+    "MARKETSPEED was logged in during recovery, but its 2026-12-09 daily row was absent before the fixed deadline.",
+    "macOS UI automation services and display wake state were not reliable without explicit restoration and a power assertion.",
+    "After the recovery run MARKETSPEED entered a zero-window state; passkey automation was not attempted."
+  ],
+  "fixes": {
+    "helper_sha256": "c35aeb52564daf7a085d784833a03df7c2c9e97f3bf76bfc23808415665bde12",
+    "ui_driver_sha256": "fb88d0324de52f1cfe7ae56656200caf4b03971d50bdd4a479d2076ac32fdfec",
+    "details": [
+      "Start a caffeinate assertion for the helper lifetime.",
+      "Open System Events and MARKETSPEED before probing.",
+      "Dismiss the no-information dialog and classify it as a missing trade-date row instead of hanging."
+    ]
+  },
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "manual_action_remaining": "Open MARKETSPEED and complete passkey login manually if the standard window does not return."
+}

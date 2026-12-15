@@ -1,0 +1,63 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T11:27:30.031896+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v42.json": "5740d54672078498b9ca9faf99be59f2f19bf6e1b294ff788e7e8f8f81a1b0b7",
+    "data/results/manual-jpx-march-price-inventory-2026-11-27-v1.json": "369dca14a05982b7251f1f4236f71f1547c224823bda1b5fef9ae7e24c0c25d0",
+    "docs/multi-etf/manual-jpx-march-extraction-2026-11-27-v1.md": "aa1bcfae0d6f720f04c911941652c9a8e556a3851a755e420daff25224479cec"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "last_related_passed": 53,
+    "last_related_failed": 0,
+    "full_last_passed": 971,
+    "full_last_failed": 0,
+    "full_repeated": false
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v42.json",
+  "partial_scope": "D1.3 user-provided March 2024 PDF yielded 100 partial price rows, seven visually checked; no volume, full row validation or OHLCV eligibility"
+}

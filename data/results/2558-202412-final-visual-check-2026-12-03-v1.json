@@ -1,0 +1,19 @@
+{
+  "role": "issuer_final_notice_visual_check_not_market_approval",
+  "symbol": "2558",
+  "period_label": "2024-12",
+  "source_url": "https://www.am.mufg.jp/fund/topics/__icsFiles/afieldfile/2024/12/09/20241209_180014.pdf",
+  "source_path": "data/raw/issuer-2558-distribution-202412-v1/final.pdf",
+  "source_sha256": "6d0e550f0e2e85807e803d65951f83e9893850925e16cd9a38b9eb152adea94a",
+  "page_one_based": 1,
+  "visually_checked_at": "2026-12-03T14:32:45.818228+00:00",
+  "document_date": "2024-12-09",
+  "calculation_end": "2024-12-08",
+  "final_yen_per_unit": "126",
+  "scheduled_payment_start": "2025-01-16",
+  "historical_publication_time": "unconfirmed",
+  "actual_payment_or_broker_availability": "unconfirmed",
+  "ex_date": "unconfirmed",
+  "qualified_for_backtest": false,
+  "pnl_runs": 0
+}

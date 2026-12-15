@@ -1,0 +1,48 @@
+{
+  "authorized_pnl_runs": 0,
+  "market_evidence_approved": false,
+  "orders_sent": 0,
+  "protocol": {
+    "authorized_orders": 0,
+    "authorized_pnl_runs": 0,
+    "candidate_priority": [
+      "1475",
+      "1306",
+      "1321",
+      "1346",
+      "2558"
+    ],
+    "eligibility_rule": "all_required_evidence_audited_before_start",
+    "execution": "research_and_local_paper_only",
+    "extension_rule": "no_extension_for_results_or_trade_count",
+    "initial_cash_yen_per_method": 100000,
+    "input_source": "timely_observed_data_required",
+    "methods": [
+      "cash",
+      "hold",
+      "A",
+      "B",
+      "C"
+    ],
+    "protocol_id": "multi_etf_forward_20261201_v1",
+    "qualifies_market_data": false,
+    "reconciliation_sessions_after_end": 10,
+    "scheduled_sessions": 126,
+    "schema": "stock-ai-conditional-forward-protocol-1",
+    "start_rule": "first_session_after_eligibility_and_registration_jst",
+    "trade_risk_yen": 100
+  },
+  "protocol_sha256": "4b65468ac7435c42984d780e6a2c2f9186186643db4ab8226a17a213b8a2004a",
+  "qualified_for_real_data": false,
+  "registered_at": "2026-12-01T11:56:45.327721+00:00",
+  "registration_code_sha256": "7655e2437cd079580d35c608c3ddb7b0d34d45c0aad7bdff4ea5bc443591b85a",
+  "schema": "stock-ai-conditional-forward-protocol-record-1",
+  "source_sha256": {
+    "config/forward-protocol-v1.json": "4b65468ac7435c42984d780e6a2c2f9186186643db4ab8226a17a213b8a2004a",
+    "config/swing.yaml": "e56eee7a7d6978f2757717bed79e908c9ef0ed1b9b4b5f05d3488e8bce7f57b4",
+    "docs/multi-etf/plan-v2.md": "c73274b3a80f2a42e27385db6c7ef559d3f229eee9988d5951830b168bb073c3",
+    "docs/multi-etf/research-policy-v3-2026-12-01.md": "20a2e7406aeed436cb5b85ffd79dc047fc37ac63eb0025437cec4539fa9545e5"
+  },
+  "start_date": null,
+  "status": "CONDITIONAL_NOT_STARTED"
+}

@@ -1,0 +1,11 @@
+{
+  "schema": "stock-ai-market-observation-timing-policy-1",
+  "policy_id": "multi_etf_same_session_close_timing_v1",
+  "decision_cutoff_jst": "16:00:00",
+  "required_session_relation": "same_trading_session",
+  "required_observation": "complete_daily_ohlcv_after_close_and_by_decision_cutoff",
+  "late_or_next_business_day": "stop_before_signal_state_execution_or_metrics",
+  "orders_allowed": false,
+  "qualified_for_real_data": false,
+  "registered_at": "2026-12-05T14:15:00+09:00"
+}

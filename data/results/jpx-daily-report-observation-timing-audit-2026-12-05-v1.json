@@ -1,0 +1,30 @@
+{
+  "adapter_calls": 0,
+  "as_of": "2026-12-05T14:20:00+09:00",
+  "authorized_runs": 0,
+  "content_scope": "individual_issue_ohlcv",
+  "decision_cutoff_jst": "16:00:00",
+  "documented_publication_relation": "next_business_day",
+  "metrics": null,
+  "next_route": "stop_before_signal_state_execution_or_metrics",
+  "observation_loads": 0,
+  "orders_sent": 0,
+  "path_id": "jpx_daily_stock_report",
+  "pnl_runs": 0,
+  "policy_id": "multi_etf_same_session_close_timing_v1",
+  "qualified_for_real_data": false,
+  "reason_codes": [
+    "published_next_business_day_after_same_session_decision_cutoff"
+  ],
+  "same_session_cutoff_met": false,
+  "schema": "stock-ai-market-observation-timing-path-audit-1",
+  "source": {
+    "manifest_path": "data/raw/manual-jpx-daily-report-guide-20261205-v1/manifest.json",
+    "manifest_sha256": "67e96e8f8ae7af8beb3fce54b6f5da3075d8c3d2380439ab971c1b85b14171ed",
+    "raw_sha256": "c19fbf99c94bb21f8869c46d47701b9dc1bd4fc1d50c6b2e0575ed4d04e3648c",
+    "retrieved_at_utc": "2026-12-05T05:10:50.876325+00:00",
+    "source_url": "https://www.jpx.co.jp/markets/statistics-equities/daily/01.html"
+  },
+  "state_initializations": 0,
+  "status": "PATH_NOT_TIMELY_FOR_FIXED_DECISION"
+}

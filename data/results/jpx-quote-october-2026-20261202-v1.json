@@ -1,0 +1,51 @@
+{
+  "role": "monthly_quote_summary_not_opening_fill_evidence",
+  "source_manifest": "data/raw/jpx-quote-202610-20261202-v1/manifest.json",
+  "source_sha256": "9d3242d284f5ab33a96cb0d78aa47c016e30cbaff96860a9a77420c57bc58167",
+  "observed_at_utc": "2026-12-01T22:30:34.649247+00:00",
+  "month": "2026-10",
+  "rows": [
+    {
+      "symbol": "1475",
+      "sheet_row": 51,
+      "daily_volume_mean_units": 3684048.5714285714,
+      "daily_turnover_mean_yen": 1541704580.3809524,
+      "close_mean_yen": 420.23809523809524,
+      "spread_mean_bps": 4.746666666666667
+    },
+    {
+      "symbol": "1306",
+      "sheet_row": 9,
+      "daily_volume_mean_units": 14756656.666666666,
+      "daily_turnover_mean_yen": 6283584629.380953,
+      "close_mean_yen": 426.74285714285713,
+      "spread_mean_bps": 2.8038095238095235
+    },
+    {
+      "symbol": "1321",
+      "sheet_row": 15,
+      "daily_volume_mean_units": 21234767.38095238,
+      "daily_turnover_mean_yen": 16958868052.428572,
+      "close_mean_yen": 7422.87142857143,
+      "spread_mean_bps": 2.394285714285714
+    },
+    {
+      "symbol": "1346",
+      "sheet_row": 25,
+      "daily_volume_mean_units": 23937.095238095237,
+      "daily_turnover_mean_yen": 1653097251.9047618,
+      "close_mean_yen": 68856.19047619047,
+      "spread_mean_bps": 6.163333333333332
+    },
+    {
+      "symbol": "2558",
+      "sheet_row": 265,
+      "daily_volume_mean_units": 116307.52380952382,
+      "daily_turnover_mean_yen": 408667771.6666667,
+      "close_mean_yen": 3512.809523809524,
+      "spread_mean_bps": 4.536190476190477
+    }
+  ],
+  "qualified_for_daily_backtest": false,
+  "pnl_runs": 0
+}

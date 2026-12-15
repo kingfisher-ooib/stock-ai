@@ -1,0 +1,297 @@
+#!/usr/bin/osascript -l JavaScript
+/* MARKETSPEED read/export-only UI driver. It never references order controls. */
+'use strict';
+
+ObjC.import('Foundation');
+const systemEvents = Application('System Events');
+const host = Application.currentApplication();
+host.includeStandardAdditions = true;
+
+function fail(code, detail) {
+  throw new Error(code + (detail ? ': ' + detail : ''));
+}
+function sleepSeconds(value) { delay(value); }
+function safe(callable, fallback = null) {
+  try { return callable(); } catch (_) { return fallback; }
+}
+function allElements(windowObject) {
+  const found = [];
+  const queue = safe(() => windowObject.uiElements().map(element => ({element, depth: 0})), []);
+  const containers = ['AXGroup', 'AXSplitGroup', 'AXRadioGroup', 'AXSheet', 'AXMenu',
+    'AXScrollArea', 'AXPopover'];
+  while (queue.length && found.length < 512) {
+    const current = queue.shift();
+    found.push(current.element);
+    const currentRole = role(current.element);
+    if (current.depth >= 6 || !containers.includes(currentRole)) continue;
+    const children = safe(() => current.element.uiElements(), []);
+    children.forEach(element => queue.push({element, depth: current.depth + 1}));
+  }
+  return found;
+}
+function marketElements(windowObject) {
+  const top = safe(() => windowObject.uiElements(), []);
+  let panelItems = null;
+  const splitGroups = top.filter(item => role(item) === 'AXSplitGroup');
+  for (let outerIndex = 0; outerIndex < splitGroups.length && !panelItems; outerIndex += 1) {
+    const outerChildren = safe(() => splitGroups[outerIndex].uiElements(), []);
+    const innerGroups = outerChildren.filter(item => role(item) === 'AXSplitGroup');
+    for (let innerIndex = 0; innerIndex < innerGroups.length; innerIndex += 1) {
+      const candidates = safe(() => innerGroups[innerIndex].uiElements(), []);
+      const daily = firstItem(candidates,
+        item => role(item) === 'AXPopUpButton' && value(item) === '日々');
+      const price = firstItem(candidates,
+        item => role(item) === 'AXPopUpButton'
+          && ['修正株価', '原株価'].includes(String(value(item))));
+      if (daily && price) {
+        panelItems = candidates;
+        break;
+      }
+    }
+  }
+  if (!panelItems) fail('TIME_SERIES_PANEL_NOT_FOUND');
+  const nested = [];
+  panelItems.forEach(item => {
+    const itemRole = role(item);
+    if (itemRole === 'AXRadioGroup' || itemRole === 'AXScrollArea') {
+      safe(() => item.uiElements(), []).forEach(child => nested.push(child));
+    }
+  });
+  return top.concat(panelItems, nested);
+}
+function role(element) { return safe(() => element.role(), ''); }
+function description(element) { return safe(() => element.description(), ''); }
+function name(element) { return safe(() => element.name(), ''); }
+function value(element) { return safe(() => element.value(), ''); }
+function helpText(element) { return safe(() => element.help(), ''); }
+function identifier(element) {
+  return safe(() => element.attributes.byName('AXIdentifier').value(), '');
+}
+function hasImageData(element) {
+  return safe(() => Boolean(element.attributes.byName('AXImageData').value()), false);
+}
+function firstElement(windowObject, predicate) {
+  const items = allElements(windowObject);
+  return firstItem(items, predicate);
+}
+function firstItem(items, predicate) {
+  for (let index = 0; index < items.length; index += 1) {
+    if (safe(() => predicate(items[index]), false)) return items[index];
+  }
+  return null;
+}
+function elements(windowObject, predicate) {
+  return allElements(windowObject).filter(item => safe(() => predicate(item), false));
+}
+function matchingItems(items, predicate) {
+  return items.filter(item => safe(() => predicate(item), false));
+}
+function waitFor(callable, seconds, code) {
+  const attempts = Math.ceil(seconds * 4);
+  for (let index = 0; index < attempts; index += 1) {
+    const result = safe(callable, null);
+    if (result) return result;
+    sleepSeconds(0.25);
+  }
+  fail(code);
+}
+function dismissNoInformationDialog(tradeDateSlash) {
+  const processObject = systemEvents.processes.byName('MARKETSPEED');
+  const windows = safe(() => processObject.windows(), []);
+  for (let index = 0; index < windows.length; index += 1) {
+    const message = firstElement(windows[index], item => {
+      const text = String(value(item) || name(item) || '');
+      return text === '該当する情報はありません。';
+    });
+    if (!message) continue;
+    const ok = firstElement(windows[index], item => role(item) === 'AXButton'
+      && name(item) === 'OK');
+    clickElement(ok, 'NO_INFORMATION_DIALOG_OK_NOT_FOUND');
+    fail('TRADE_DATE_ROW_NOT_FOUND_' + tradeDateSlash);
+  }
+}
+function clickElement(element, code) {
+  if (!element) fail(code);
+  try {
+    element.actions.byName('AXPress').perform();
+    return;
+  } catch (_) {
+    try {
+      element.click();
+      return;
+    } catch (error) {
+      fail(code, String(error));
+    }
+  }
+}
+function loggedIn(windowObject) {
+  return firstElement(windowObject, item => role(item) === 'AXButton' && name(item) === 'ログアウト') !== null;
+}
+function loginScreenVisible(windowObject) {
+  return firstElement(windowObject, item => {
+    const text = String(value(item) || name(item) || '');
+    return role(item) === 'AXButton'
+      && ['ログイン', 'パスキーでログイン'].includes(text);
+  }) !== null;
+}
+function probeItems(items) {
+  const logout = firstItem(items,
+    item => role(item) === 'AXButton' && name(item) === 'ログアウト');
+  const login = firstItem(items, item => {
+    const text = String(value(item) || name(item) || '');
+    return role(item) === 'AXButton'
+      && ['ログイン', 'パスキーでログイン'].includes(text);
+  });
+  if (!logout || login) fail('SESSION_EXPIRED');
+  const timeSeries = firstItem(items,
+    item => role(item) === 'AXRadioButton' && description(item) === '時系列');
+  const share = firstItem(items,
+    item => role(item) === 'AXButton' && (name(item) === 'シェア' || helpText(item) === 'シェア'));
+  const daily = firstItem(items,
+    item => role(item) === 'AXPopUpButton' && value(item) === '日々');
+  if (!timeSeries || !share || !daily) fail('UNEXPECTED_MARKETSPEED_LAYOUT');
+  return {status:'READY_LOGGED_IN', time_series_controls:true, order_controls_touched:0};
+}
+function selectTimeSeries(items) {
+  const tabs = matchingItems(items,
+    item => role(item) === 'AXRadioButton' && description(item) === '時系列');
+  if (!tabs.length) fail('TIME_SERIES_TAB_NOT_FOUND');
+  clickElement(tabs[0], 'TIME_SERIES_TAB_NOT_FOUND');
+  sleepSeconds(0.4);
+}
+function selectRawPrices(windowObject, items) {
+  const popup = firstItem(items,
+    item => role(item) === 'AXPopUpButton' && ['修正株価','原株価'].includes(String(value(item))));
+  if (!popup) fail('PRICE_BASIS_POPUP_NOT_FOUND');
+  if (value(popup) === '原株価') return;
+  clickElement(popup, 'PRICE_BASIS_POPUP_NOT_FOUND');
+  const item = waitFor(() => {
+    const menus = safe(() => popup.menus(), []);
+    for (let menuIndex = 0; menuIndex < menus.length; menuIndex += 1) {
+      const menuItems = safe(() => menus[menuIndex].menuItems(), []);
+      const raw = firstItem(menuItems, candidate => name(candidate) === '原株価');
+      if (raw) return raw;
+    }
+    return null;
+  }, 3,
+    'RAW_PRICE_MENU_NOT_FOUND');
+  clickElement(item, 'RAW_PRICE_MENU_NOT_FOUND');
+  sleepSeconds(0.4);
+  if (String(value(popup)) !== '原株価') fail('RAW_PRICE_SELECTION_NOT_CONFIRMED');
+}
+function selectSymbol(windowObject, symbol, items) {
+  const search = firstItem(items,
+    item => role(item) === 'AXSearchField' || (role(item) === 'AXTextField'
+      && (/コード|銘柄名/.test(String(description(item)))
+        || description(item) === '検索テキストフィールド')));
+  if (!search) fail('SYMBOL_SEARCH_FIELD_NOT_FOUND');
+  search.value = symbol;
+  const searchButton = firstItem(items,
+    item => role(item) === 'AXButton' && name(item) === '検索');
+  clickElement(searchButton, 'SYMBOL_SEARCH_BUTTON_NOT_FOUND');
+  sleepSeconds(1);
+  const selected = firstItem(safe(() => windowObject.uiElements(), []), item => {
+    const text=String(value(item) || name(item));
+    return role(item) === 'AXStaticText'
+      && (text === symbol || text.startsWith(symbol + ' '));
+  });
+  if (!selected) fail('SYMBOL_SELECTION_NOT_CONFIRMED_' + symbol);
+  selectTimeSeries(items);
+}
+function setTradeDateAndRefresh(items, tradeDateSlash) {
+  const dateFields = matchingItems(items,
+    item => role(item) === 'AXTextField' && /^\d{4}\/\d{2}\/\d{2}$/.test(String(value(item))));
+  if (dateFields.length < 2) fail('DATE_RANGE_FIELDS_NOT_FOUND');
+  dateFields[0].value = tradeDateSlash;
+  dateFields[1].value = tradeDateSlash;
+  const buttons = matchingItems(items,
+    item => role(item) === 'AXButton' && name(item) === '検索');
+  if (!buttons.length) fail('TIME_SERIES_SEARCH_BUTTON_NOT_FOUND');
+  clickElement(buttons[buttons.length - 1], 'TIME_SERIES_SEARCH_BUTTON_NOT_FOUND');
+  sleepSeconds(0.5);
+  dismissNoInformationDialog(tradeDateSlash);
+  const table = firstItem(items, item => {
+    if (role(item) !== 'AXTable') return false;
+    const rows = safe(() => item.rows(), []);
+    if (!rows.length) return false;
+    const cells = safe(() => rows[0].uiElements(), []);
+    return cells.length && /^\d{4}\/\d{2}\/\d{2}$/.test(String(name(cells[0])));
+  });
+  if (!table) fail('TIME_SERIES_TABLE_NOT_FOUND');
+  waitFor(() => {
+    const rows = safe(() => table.rows(), []);
+    if (!rows.length) return null;
+    const cells = safe(() => rows[0].uiElements(), []);
+    return cells.length && String(name(cells[0])) === tradeDateSlash;
+  }, 8,
+    'TRADE_DATE_ROW_NOT_FOUND_' + tradeDateSlash);
+}
+function exportCsv(windowObject, fileName, items) {
+  const share = firstItem(items,
+    item => role(item) === 'AXButton' && (name(item) === 'シェア' || helpText(item) === 'シェア'));
+  clickElement(share, 'SHARE_BUTTON_NOT_FOUND');
+  const saveToFiles = waitFor(() => {
+    const candidates = matchingItems(allElements(share),
+      item => role(item) === 'AXButton' && hasImageData(item));
+    return candidates.length === 1 ? candidates[0] : null;
+  }, 4, 'SAVE_TO_FILES_NOT_FOUND');
+  clickElement(saveToFiles, 'SAVE_TO_FILES_NOT_FOUND');
+  const sheet = waitFor(() => safe(() => windowObject.sheets[0], null), 5, 'SAVE_PANEL_NOT_FOUND');
+  const nameField = firstElement(sheet,
+    item => role(item) === 'AXTextField' && identifier(item) === 'saveAsNameTextField');
+  if (!nameField) fail('SAVE_NAME_FIELD_NOT_FOUND');
+  nameField.value = fileName;
+  const saveButton = firstElement(sheet,
+    item => role(item) === 'AXButton'
+      && (identifier(item) === 'OKButton' || name(item) === '保存'));
+  clickElement(saveButton, 'SAVE_BUTTON_NOT_FOUND');
+  waitFor(() => safe(() => windowObject.sheets.length === 0, false), 8,
+    'SAVE_PANEL_DID_NOT_CLOSE');
+}
+
+function run(argv) {
+  if (argv.length < 1) fail('MODE_REQUIRED');
+  const mode = argv[0];
+  const processObject = systemEvents.processes.byName('MARKETSPEED');
+  if (!processObject.exists()) fail('MARKETSPEED_NOT_RUNNING');
+  processObject.frontmost = true;
+  let observedWindows = [];
+  let windowObject = null;
+  for (let attempt = 0; attempt < 12 && !windowObject; attempt += 1) {
+    const windows = safe(() => processObject.windows(), []);
+    observedWindows = windows.map(candidate => ({
+      name: String(name(candidate) || ''),
+      subrole: String(safe(() => candidate.subrole(), '') || '')
+    }));
+    windowObject = firstItem(windows, candidate => name(candidate) === 'MARKETSPEED'
+      && safe(() => candidate.subrole(), '') === 'AXStandardWindow');
+    if (!windowObject) sleepSeconds(0.25);
+  }
+  if (!windowObject) fail('MARKETSPEED_WINDOW_NOT_FOUND', JSON.stringify(observedWindows));
+  const items = marketElements(windowObject);
+  const ready = probeItems(items);
+  if (mode === 'probe') return JSON.stringify(ready);
+  function exportOne(symbol, tradeDateSlash, fileName, expectedPrefix) {
+    if (!/^\d{4}$/.test(symbol) || !fileName.startsWith(expectedPrefix + symbol + '-'))
+      fail('UNSAFE_EXPORT_ARGUMENT');
+    selectSymbol(windowObject, symbol, items);
+    selectRawPrices(windowObject, items);
+    setTradeDateAndRefresh(items, tradeDateSlash);
+    exportCsv(windowObject, fileName, items);
+    return {symbol:symbol,trade_date:tradeDateSlash,file_name:fileName};
+  }
+  if (mode === 'export') {
+    if (argv.length !== 5) fail('EXPORT_ARGUMENTS_REQUIRED');
+    const result = exportOne(argv[1], argv[2], argv[3], argv[4]);
+    return JSON.stringify(Object.assign({status:'EXPORTED',order_controls_touched:0}, result));
+  }
+  if (mode === 'batch') {
+    if (argv.length < 5 || (argv.length - 3) % 2 !== 0) fail('BATCH_ARGUMENTS_REQUIRED');
+    const tradeDateSlash=argv[1], expectedPrefix=argv[2], results=[];
+    for (let index=3; index<argv.length; index+=2) {
+      results.push(exportOne(argv[index], tradeDateSlash, argv[index+1], expectedPrefix));
+    }
+    return JSON.stringify({status:'BATCH_EXPORTED',exports:results,order_controls_touched:0});
+  }
+  fail('UNKNOWN_MODE');
+}

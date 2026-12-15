@@ -31,6 +31,15 @@ def test_all_methods_complete_synthetic_with_no_remaining_positions(strategy):
     if strategy=='cash':assert all(p['equity']==100000 for p in result['curve'])
 
 
+@pytest.mark.parametrize('strategy',['A','B','C'])
+def test_active_strategy_enters_first_session_from_prior_close(active,strategy):
+    data=fixture();first=data['evaluation_start_session'];previous=data['sessions'][data['sessions'].index(first)-1]
+    result=run(data,strategy=strategy)
+    orders=[r for r in result['portfolio'].cash.reservations if r.target_session==first]
+    assert orders and all(r.decision_at==previous+'T07:00:00Z' for r in orders)
+    assert any(entry.entry_session==first for entry in result['portfolio'].entries)
+
+
 def test_same_day_split_rights_and_terminal_sale_preserve_prior_units():
     result=run(with_events(),strategy='hold')
     assert result['complete']
@@ -75,8 +84,10 @@ def test_missing_final_amount_cannot_produce_complete_restatement():
     assert not result['complete'] and result['restated_curve'] is None
 
 
-def test_downward_gap_entry_is_not_cancelled_and_loss_exceeds_100(active):
+def test_downward_gap_entry_is_not_cancelled_and_loss_exceeds_100(active,monkeypatch):
     data=fixture();days=data['sessions']
+    monkeypatch.setattr('stock_ai.backtest.swing_v3.signal',
+        lambda h,s:(len(h)>60,h[-1]['close']-1,h[-1]['close']-2))
     for bar in data['bars']:
         if bar['symbol']=='ETF-X' and bar['session_date']>=days[61]:
             factor=D('0.5') if bar['session_date']==days[61] else D('0.25')
@@ -126,7 +137,10 @@ def test_insufficient_minimum_lot_is_rejected_not_a_profitable_trade(active):
     assert any(r['reason']=='minimum_lot_or_budget' for r in result['rejections'])
 
 
-def test_terminal_closes_position_entered_on_last_day_under_prior_policy(active):
+def test_terminal_closes_position_entered_on_last_day_under_prior_policy(active,monkeypatch):
+    last_prior_count=len(fixture()['sessions'])-1
+    monkeypatch.setattr('stock_ai.backtest.swing_v3.signal',
+        lambda h,s:(len(h)>=last_prior_count,h[-1]['close']-1,h[-1]['close']-2))
     result=run(config=SwingConfig(max_holding_days=1))
     end=fixture()['sessions'][-1]
     terminal=[t for t in result['portfolio'].trades if t.reason=='period_end']
@@ -197,6 +211,7 @@ def test_final_day_prior_close_sale_is_handled_before_terminal_close(active):
     result=run(data)
     sales=[t for t in result['portfolio'].trades if t.exit_session==days[-1] and t.reason=='daily_loss_prior_close']
     assert sales and result['complete']
+    assert all(any(e.sell_id==t.sell_id for e in result['portfolio'].executed_exits) for t in sales)
     lots=[l for l in result['portfolio'].cash.lots if l.origin=='final_open_valuation_only']
     assert lots and all(l.usable_at==days[-1]+'T07:00:00Z' for l in lots)
 

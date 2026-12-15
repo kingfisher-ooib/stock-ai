@@ -1,0 +1,54 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T22:37:21.169319+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v17.json": "622507ac6255081210ac03d64c84585d1a6091fe6520da6b27ee6576bea16b07",
+    "src/stock_ai/backtest/experiment_v4.py": "10a56016870378c03552b0da1e7bd65006cbfcc3427df98ad52919c10ed1cb8f",
+    "tests/test_experiment_v4.py": "f80bdaa5bf025d09758115efbb142b27d81f2f07913bacb8df4b2ddb5a5e7a72",
+    "docs/multi-etf/experiment-v4-registration-2026-11-26-v1.md": "6893b5fdb60c9e4748053e966277a34bddae8750f3d2d389c70cf49fa3029a84"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 8,
+    "full_passed": 857,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v17.json",
+  "partial_scope": "D2.2/D2.5 synthetic v4 child registered; global parent integration and market evidence pending"
+}

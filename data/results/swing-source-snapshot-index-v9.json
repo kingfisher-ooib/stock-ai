@@ -1,0 +1,39 @@
+[
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-range-20261121T145539300336Z",
+    "manifest_sha256": "e55b81485467b5415b38e603a7691aad95e1a58af87751150bcd18d51d6f4e24",
+    "price_evidence": "data/results/jpx-202510-15-row-price-audit-2026-12-03-v1.json",
+    "evidence_sha256": "f432968ed269e065c504669b4f4b3f61e31b1e9d81af0d6eb242504369792e79"
+  },
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-increment-20261123T063905378831Z",
+    "manifest_sha256": "31bb12c21fe278ef18d0a4ccf642f21ac46765e1697f47a7af9c1d50611f1ed5"
+  },
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-increment-20261125T225801244334Z",
+    "manifest_sha256": "b738d7e264f3bd0a2173969bb1c5993adfc1658a343b6d2ba00ecb53df73be14"
+  },
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-increment-20261127T083145921201Z",
+    "manifest_sha256": "c48206a562496e341395c5b8775d16cf74777090d4aefa30ba5e00697bfa9737"
+  },
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-increment-20261130T015507171846Z",
+    "manifest_sha256": "028024910035f85da8e5a2d1fa5f091da2e0cb1dafe4e136915dfb167f583e53"
+  },
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-increment-20261201T034736802195Z",
+    "manifest_sha256": "a87145757ff23146acce14cc12f4bcd609de941a383c2215d649e575d94d9b6a"
+  },
+  {
+    "format": "jquants_range_v1",
+    "directory": "data/raw/jquants-free-increment-20261203T032655478458Z",
+    "manifest_sha256": "bddb8ad2555f50a4b7922f2121ff61d0d22ef25084467580c65b0a8911bf2e16"
+  }
+]

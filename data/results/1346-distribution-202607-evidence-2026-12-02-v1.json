@@ -1,0 +1,40 @@
+{
+  "role": "partial_distribution_revision_evidence_not_trade_input",
+  "symbol": "1346",
+  "period_label": "2026-07",
+  "quoted_units": "1",
+  "estimate_yen": "423",
+  "final_yen": "423",
+  "change_yen": "0",
+  "estimate_document_date": "2026-07-14",
+  "estimate_basis_date": "2026-07-13",
+  "final_document_date": "2026-07-16",
+  "scheduled_payment_start_date": "2026-08-24",
+  "historical_publication_time": null,
+  "actual_cash_available_at": null,
+  "qualified_for_backtest": false,
+  "old_ledger_reconciled": true,
+  "source_manifest": "data/raw/issuer-1346-distribution-202607-v1/manifest.json",
+  "source_manifest_sha256": "a96abbb36bdb82ef70f029fc5edc8006023dc296fcbfd07b955bbf4950816e3c",
+  "sources": [
+    {
+      "name": "estimate",
+      "url": "https://www2.jpx.co.jp/disc/13460/140120260714592739.pdf",
+      "final_url": "https://www2.jpx.co.jp/disc/13460/140120260714592739.pdf",
+      "retrieved_at_utc": "2026-12-02T09:30:45.865805+00:00",
+      "status": 200,
+      "bytes": 80889,
+      "sha256": "99e4aa7b4f793af5ea00339b3cbadfc9c39d2b67c060153ac91f1e92efd2ffee"
+    },
+    {
+      "name": "final",
+      "url": "https://www2.jpx.co.jp/disc/13480/140120260716595454.pdf",
+      "final_url": "https://www2.jpx.co.jp/disc/13480/140120260716595454.pdf",
+      "retrieved_at_utc": "2026-12-02T09:30:46.019890+00:00",
+      "status": 200,
+      "bytes": 69983,
+      "sha256": "4a413b7cc75ac655fa41b0215750a1485aec6e3ff2249eaa1dfe16b0aa83bfed"
+    }
+  ],
+  "pnl_runs": 0
+}

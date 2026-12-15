@@ -1,0 +1,66 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-28T00:50:32.473344+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-28-v74.json": "54c5595c45edc110f9c2dcb6a077b8b655c3db6c12ace669cdf0dfa2bafa7c33",
+    "data/results/progress-separated-2026-11-28-v12.json": "5a2eec8e4382dd1bd0fda5c1a369c4a544475aa819a3ba7ba243f7c0850812d6",
+    "src/stock_ai/backtest/forward_journal_synthetic.py": "63e8fb8d70c543a028ac77f550679cdadd2e658fa18e818c50d9886aa832eb30",
+    "src/stock_ai/backtest/forward_checkpoint_synthetic.py": "700a72d1291dca427a2adfe897957ecbc2592222e499e2dbb9b4ef931fbac2b1",
+    "src/stock_ai/backtest/forward_decision_synthetic.py": "09b306946900a9d9d64b5b7523f1f7f5889caa02fd61b732766b1f28e5d57210",
+    "tests/test_forward_atomic_replay_synthetic.py": "653d94b9d2589ce95af4da8f8c881bcdf2b759145b71b572ddef465d16f6800d",
+    "docs/multi-etf/synthetic-forward-atomic-replay-2026-11-28-v1.md": "08b3b66e046d4070887fd0f4c3f05abaf29ad6e3dbfad3930fb2d4b0c7f0a2f3"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 3,
+    "full_passed": 1141,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-28-v74.json",
+  "partial_scope": "D4.3 optional atomic synthetic journal replay and recovery; corporate events, anchors and market evidence remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-28-v12.json"
+}

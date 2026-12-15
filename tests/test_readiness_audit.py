@@ -185,7 +185,8 @@ def test_unregistered_selected_index_refused(bundle):
         audit(bundle)
 
 
-def test_cli_output_is_exclusive_and_contains_no_profitability(bundle, monkeypatch):
+@pytest.mark.parametrize('checklist', [False, True])
+def test_cli_output_is_exclusive_and_contains_no_profitability(bundle, monkeypatch, checklist):
     script=Path(__file__).resolve().parents[1]/'scripts/audit_swing_readiness.py'
     spec=importlib.util.spec_from_file_location('readiness_cli',script)
     cli=importlib.util.module_from_spec(spec);spec.loader.exec_module(cli)
@@ -196,6 +197,8 @@ def test_cli_output_is_exclusive_and_contains_no_profitability(bundle, monkeypat
         source=bundle[k.replace('-','_')+'_path']
         args.extend(['--'+k,str(source)])
     args.extend(['--as-of',bundle['as_of'],'--output',str(output)])
+    if checklist:
+        args.append('--missing-checklist')
     monkeypatch.setattr(sys,'argv',args)
     cli.main()
     assert json.loads(output.read_text())['qualified_for_real_data'] is False

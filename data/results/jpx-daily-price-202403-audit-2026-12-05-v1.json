@@ -1,0 +1,3217 @@
+{
+  "as_of": "2026-12-05T08:35:00+09:00",
+  "authorized_runs": 0,
+  "comparison": {
+    "comparisons": [
+      {
+        "date": "2024-03-01",
+        "differing_fields": [],
+        "official_page_one_based": 460,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-04",
+        "differing_fields": [],
+        "official_page_one_based": 488,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-05",
+        "differing_fields": [],
+        "official_page_one_based": 515,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-06",
+        "differing_fields": [],
+        "official_page_one_based": 543,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-07",
+        "differing_fields": [],
+        "official_page_one_based": 570,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-08",
+        "differing_fields": [],
+        "official_page_one_based": 597,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-11",
+        "differing_fields": [],
+        "official_page_one_based": 625,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-12",
+        "differing_fields": [],
+        "official_page_one_based": 652,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-13",
+        "differing_fields": [],
+        "official_page_one_based": 679,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-14",
+        "differing_fields": [],
+        "official_page_one_based": 707,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-15",
+        "differing_fields": [],
+        "official_page_one_based": 734,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-18",
+        "differing_fields": [],
+        "official_page_one_based": 762,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-19",
+        "differing_fields": [],
+        "official_page_one_based": 789,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-21",
+        "differing_fields": [],
+        "official_page_one_based": 816,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-22",
+        "differing_fields": [],
+        "official_page_one_based": 844,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-25",
+        "differing_fields": [],
+        "official_page_one_based": 871,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-26",
+        "differing_fields": [],
+        "official_page_one_based": 898,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-27",
+        "differing_fields": [],
+        "official_page_one_based": 926,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-28",
+        "differing_fields": [],
+        "official_page_one_based": 953,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-29",
+        "differing_fields": [],
+        "official_page_one_based": 981,
+        "status": "MATCH",
+        "symbol": "1306"
+      },
+      {
+        "date": "2024-03-01",
+        "differing_fields": [],
+        "official_page_one_based": 460,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-04",
+        "differing_fields": [],
+        "official_page_one_based": 488,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-05",
+        "differing_fields": [],
+        "official_page_one_based": 515,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-06",
+        "differing_fields": [],
+        "official_page_one_based": 543,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-07",
+        "differing_fields": [],
+        "official_page_one_based": 570,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-08",
+        "differing_fields": [],
+        "official_page_one_based": 597,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-11",
+        "differing_fields": [],
+        "official_page_one_based": 625,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-12",
+        "differing_fields": [],
+        "official_page_one_based": 652,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-13",
+        "differing_fields": [],
+        "official_page_one_based": 680,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-14",
+        "differing_fields": [],
+        "official_page_one_based": 707,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-15",
+        "differing_fields": [],
+        "official_page_one_based": 734,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-18",
+        "differing_fields": [],
+        "official_page_one_based": 762,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-19",
+        "differing_fields": [],
+        "official_page_one_based": 789,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-21",
+        "differing_fields": [],
+        "official_page_one_based": 816,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-22",
+        "differing_fields": [],
+        "official_page_one_based": 844,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-25",
+        "differing_fields": [],
+        "official_page_one_based": 871,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-26",
+        "differing_fields": [],
+        "official_page_one_based": 899,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-27",
+        "differing_fields": [],
+        "official_page_one_based": 926,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-28",
+        "differing_fields": [],
+        "official_page_one_based": 953,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-29",
+        "differing_fields": [],
+        "official_page_one_based": 981,
+        "status": "MATCH",
+        "symbol": "1321"
+      },
+      {
+        "date": "2024-03-01",
+        "differing_fields": [],
+        "official_page_one_based": 461,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-04",
+        "differing_fields": [],
+        "official_page_one_based": 488,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-05",
+        "differing_fields": [],
+        "official_page_one_based": 515,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-06",
+        "differing_fields": [],
+        "official_page_one_based": 543,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-07",
+        "differing_fields": [],
+        "official_page_one_based": 570,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-08",
+        "differing_fields": [],
+        "official_page_one_based": 598,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-11",
+        "differing_fields": [],
+        "official_page_one_based": 625,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-12",
+        "differing_fields": [],
+        "official_page_one_based": 652,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-13",
+        "differing_fields": [],
+        "official_page_one_based": 680,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-14",
+        "differing_fields": [],
+        "official_page_one_based": 707,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-15",
+        "differing_fields": [],
+        "official_page_one_based": 734,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-18",
+        "differing_fields": [],
+        "official_page_one_based": 762,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-19",
+        "differing_fields": [],
+        "official_page_one_based": 789,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-21",
+        "differing_fields": [],
+        "official_page_one_based": 817,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-22",
+        "differing_fields": [],
+        "official_page_one_based": 844,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-25",
+        "differing_fields": [],
+        "official_page_one_based": 871,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-26",
+        "differing_fields": [],
+        "official_page_one_based": 899,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-27",
+        "differing_fields": [],
+        "official_page_one_based": 926,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-28",
+        "differing_fields": [],
+        "official_page_one_based": 953,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-29",
+        "differing_fields": [],
+        "official_page_one_based": 981,
+        "status": "MATCH",
+        "symbol": "1346"
+      },
+      {
+        "date": "2024-03-01",
+        "differing_fields": [],
+        "official_page_one_based": 461,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-04",
+        "differing_fields": [],
+        "official_page_one_based": 489,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-05",
+        "differing_fields": [],
+        "official_page_one_based": 516,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-06",
+        "differing_fields": [],
+        "official_page_one_based": 543,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-07",
+        "differing_fields": [],
+        "official_page_one_based": 571,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-08",
+        "differing_fields": [],
+        "official_page_one_based": 598,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-11",
+        "differing_fields": [],
+        "official_page_one_based": 626,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-12",
+        "differing_fields": [],
+        "official_page_one_based": 653,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-13",
+        "differing_fields": [],
+        "official_page_one_based": 680,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-14",
+        "differing_fields": [],
+        "official_page_one_based": 708,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-15",
+        "differing_fields": [],
+        "official_page_one_based": 735,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-18",
+        "differing_fields": [],
+        "official_page_one_based": 762,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-19",
+        "differing_fields": [],
+        "official_page_one_based": 790,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-21",
+        "differing_fields": [],
+        "official_page_one_based": 817,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-22",
+        "differing_fields": [],
+        "official_page_one_based": 845,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-25",
+        "differing_fields": [],
+        "official_page_one_based": 872,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-26",
+        "differing_fields": [],
+        "official_page_one_based": 899,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-27",
+        "differing_fields": [],
+        "official_page_one_based": 927,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-28",
+        "differing_fields": [],
+        "official_page_one_based": 954,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-29",
+        "differing_fields": [],
+        "official_page_one_based": 981,
+        "status": "MATCH",
+        "symbol": "1475"
+      },
+      {
+        "date": "2024-03-01",
+        "differing_fields": [],
+        "official_page_one_based": 466,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-04",
+        "differing_fields": [],
+        "official_page_one_based": 493,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-05",
+        "differing_fields": [],
+        "official_page_one_based": 520,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-06",
+        "differing_fields": [],
+        "official_page_one_based": 548,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-07",
+        "differing_fields": [],
+        "official_page_one_based": 575,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-08",
+        "differing_fields": [],
+        "official_page_one_based": 603,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-11",
+        "differing_fields": [],
+        "official_page_one_based": 630,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-12",
+        "differing_fields": [],
+        "official_page_one_based": 657,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-13",
+        "differing_fields": [],
+        "official_page_one_based": 685,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-14",
+        "differing_fields": [],
+        "official_page_one_based": 712,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-15",
+        "differing_fields": [],
+        "official_page_one_based": 739,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-18",
+        "differing_fields": [],
+        "official_page_one_based": 767,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-19",
+        "differing_fields": [],
+        "official_page_one_based": 794,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-21",
+        "differing_fields": [],
+        "official_page_one_based": 822,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-22",
+        "differing_fields": [],
+        "official_page_one_based": 849,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-25",
+        "differing_fields": [],
+        "official_page_one_based": 876,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-26",
+        "differing_fields": [],
+        "official_page_one_based": 904,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-27",
+        "differing_fields": [],
+        "official_page_one_based": 931,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-28",
+        "differing_fields": [],
+        "official_page_one_based": 959,
+        "status": "MATCH",
+        "symbol": "2558"
+      },
+      {
+        "date": "2024-03-29",
+        "differing_fields": [],
+        "official_page_one_based": 986,
+        "status": "MATCH",
+        "symbol": "2558"
+      }
+    ],
+    "differing_symbol_days": 0,
+    "expected_symbol_days": 100,
+    "full_day_price_presence": true,
+    "intraday_halts_certified": false,
+    "matched_symbol_days": 100,
+    "official_price_certification_scope": "daily_OHLC_derived_from_official_morning_and_afternoon_prices",
+    "official_symbol_days": 100,
+    "pnl_runs": 0,
+    "qualified_for_real_data": false,
+    "volume_certified": false
+  },
+  "limitations": [
+    "The JPX PDF contains session prices but not daily volume",
+    "Price presence excludes a full-day absence but does not exclude an intraday halt",
+    "The PDF was acquired after the historical trading month",
+    "JPX daily prices and J-Quants rows may share upstream exchange data"
+  ],
+  "official_rows": [
+    {
+      "afternoon_ohlc": [
+        "2833",
+        "2839.5",
+        "2829.5",
+        "2834.5"
+      ],
+      "daily_ohlc": {
+        "close": "2834.5",
+        "high": "2839.5",
+        "low": "2801",
+        "open": "2802"
+      },
+      "date": "2024-03-01",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2802",
+        "2833.5",
+        "2801",
+        "2833"
+      ],
+      "page_one_based": 460,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41380",
+        "41500",
+        "41320",
+        "41440"
+      ],
+      "daily_ohlc": {
+        "close": "41440",
+        "high": "41500",
+        "low": "40760",
+        "open": "40810"
+      },
+      "date": "2024-03-01",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "40810",
+        "41400",
+        "40760",
+        "41390"
+      ],
+      "page_one_based": 460,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41200",
+        "41300",
+        "41120",
+        "41210"
+      ],
+      "daily_ohlc": {
+        "close": "41210",
+        "high": "41300",
+        "low": "40560",
+        "open": "40600"
+      },
+      "date": "2024-03-01",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "40600",
+        "41200",
+        "40560",
+        "41200"
+      ],
+      "page_one_based": 461,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2773",
+        "2780",
+        "2771",
+        "2778"
+      ],
+      "daily_ohlc": {
+        "close": "2778",
+        "high": "2780",
+        "low": "2743",
+        "open": "2746"
+      },
+      "date": "2024-03-01",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2746",
+        "2775",
+        "2743",
+        "2772"
+      ],
+      "page_one_based": 461,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22055",
+        "22080",
+        "22050",
+        "22075"
+      ],
+      "daily_ohlc": {
+        "close": "22075",
+        "high": "22080",
+        "low": "21960",
+        "open": "21960"
+      },
+      "date": "2024-03-01",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21960",
+        "22055",
+        "21960",
+        "22055"
+      ],
+      "page_one_based": 466,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2836",
+        "2838",
+        "2829",
+        "2834.5"
+      ],
+      "daily_ohlc": {
+        "close": "2834.5",
+        "high": "2853",
+        "low": "2829",
+        "open": "2848.5"
+      },
+      "date": "2024-03-04",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2848.5",
+        "2853",
+        "2833.5",
+        "2840"
+      ],
+      "page_one_based": 488,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41680",
+        "41710",
+        "41520",
+        "41620"
+      ],
+      "daily_ohlc": {
+        "close": "41620",
+        "high": "41870",
+        "low": "41520",
+        "open": "41800"
+      },
+      "date": "2024-03-04",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41800",
+        "41870",
+        "41650",
+        "41750"
+      ],
+      "page_one_based": 488,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41480",
+        "41490",
+        "41310",
+        "41410"
+      ],
+      "daily_ohlc": {
+        "close": "41410",
+        "high": "41660",
+        "low": "41310",
+        "open": "41620"
+      },
+      "date": "2024-03-04",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41620",
+        "41660",
+        "41450",
+        "41520"
+      ],
+      "page_one_based": 488,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2778",
+        "2779",
+        "2770",
+        "2777"
+      ],
+      "daily_ohlc": {
+        "close": "2777",
+        "high": "2795",
+        "low": "2770",
+        "open": "2792"
+      },
+      "date": "2024-03-04",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2792",
+        "2795",
+        "2774",
+        "2782"
+      ],
+      "page_one_based": 489,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22165",
+        "22185",
+        "22150",
+        "22175"
+      ],
+      "daily_ohlc": {
+        "close": "22175",
+        "high": "22185",
+        "low": "22115",
+        "open": "22160"
+      },
+      "date": "2024-03-04",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22160",
+        "22170",
+        "22115",
+        "22170"
+      ],
+      "page_one_based": 493,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2839.5",
+        "2854",
+        "2838.5",
+        "2848.5"
+      ],
+      "daily_ohlc": {
+        "close": "2848.5",
+        "high": "2854",
+        "low": "2821",
+        "open": "2824"
+      },
+      "date": "2024-03-05",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2824",
+        "2838",
+        "2821",
+        "2837"
+      ],
+      "page_one_based": 515,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41490",
+        "41750",
+        "41490",
+        "41660"
+      ],
+      "daily_ohlc": {
+        "close": "41660",
+        "high": "41750",
+        "low": "41360",
+        "open": "41470"
+      },
+      "date": "2024-03-05",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41470",
+        "41590",
+        "41360",
+        "41440"
+      ],
+      "page_one_based": 515,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41280",
+        "41550",
+        "41280",
+        "41400"
+      ],
+      "daily_ohlc": {
+        "close": "41400",
+        "high": "41550",
+        "low": "41140",
+        "open": "41270"
+      },
+      "date": "2024-03-05",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41270",
+        "41390",
+        "41140",
+        "41230"
+      ],
+      "page_one_based": 515,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2778",
+        "2793",
+        "2778",
+        "2790"
+      ],
+      "daily_ohlc": {
+        "close": "2790",
+        "high": "2793",
+        "low": "2762",
+        "open": "2764"
+      },
+      "date": "2024-03-05",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2764",
+        "2777",
+        "2762",
+        "2777"
+      ],
+      "page_one_based": 516,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22165",
+        "22180",
+        "22150",
+        "22160"
+      ],
+      "daily_ohlc": {
+        "close": "22160",
+        "high": "22180",
+        "low": "22150",
+        "open": "22175"
+      },
+      "date": "2024-03-05",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22175",
+        "22175",
+        "22150",
+        "22160"
+      ],
+      "page_one_based": 520,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2854.5",
+        "2864",
+        "2852.5",
+        "2858.5"
+      ],
+      "daily_ohlc": {
+        "close": "2858.5",
+        "high": "2864",
+        "low": "2830",
+        "open": "2836.5"
+      },
+      "date": "2024-03-06",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2836.5",
+        "2856",
+        "2830",
+        "2852.5"
+      ],
+      "page_one_based": 543,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41570",
+        "41680",
+        "41520",
+        "41620"
+      ],
+      "daily_ohlc": {
+        "close": "41620",
+        "high": "41680",
+        "low": "41290",
+        "open": "41340"
+      },
+      "date": "2024-03-06",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41340",
+        "41570",
+        "41290",
+        "41520"
+      ],
+      "page_one_based": 543,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41370",
+        "41450",
+        "41300",
+        "41390"
+      ],
+      "daily_ohlc": {
+        "close": "41390",
+        "high": "41450",
+        "low": "41090",
+        "open": "41140"
+      },
+      "date": "2024-03-06",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41140",
+        "41350",
+        "41090",
+        "41280"
+      ],
+      "page_one_based": 543,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2794",
+        "2801",
+        "2792",
+        "2799"
+      ],
+      "daily_ohlc": {
+        "close": "2799",
+        "high": "2801",
+        "low": "2770",
+        "open": "2777"
+      },
+      "date": "2024-03-06",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2777",
+        "2796",
+        "2770",
+        "2792"
+      ],
+      "page_one_based": 543,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21925",
+        "21940",
+        "21910",
+        "21925"
+      ],
+      "daily_ohlc": {
+        "close": "21925",
+        "high": "21940",
+        "low": "21895",
+        "open": "21925"
+      },
+      "date": "2024-03-06",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21925",
+        "21935",
+        "21895",
+        "21920"
+      ],
+      "page_one_based": 548,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2849",
+        "2857",
+        "2841.5",
+        "2845"
+      ],
+      "daily_ohlc": {
+        "close": "2845",
+        "high": "2884.5",
+        "low": "2841.5",
+        "open": "2874"
+      },
+      "date": "2024-03-07",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2874",
+        "2884.5",
+        "2848",
+        "2851.5"
+      ],
+      "page_one_based": 570,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41260",
+        "41400",
+        "41010",
+        "41080"
+      ],
+      "daily_ohlc": {
+        "close": "41080",
+        "high": "42010",
+        "low": "41010",
+        "open": "41930"
+      },
+      "date": "2024-03-07",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41930",
+        "42010",
+        "41180",
+        "41260"
+      ],
+      "page_one_based": 570,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41050",
+        "41180",
+        "40810",
+        "40880"
+      ],
+      "daily_ohlc": {
+        "close": "40880",
+        "high": "41790",
+        "low": "40810",
+        "open": "41720"
+      },
+      "date": "2024-03-07",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41720",
+        "41790",
+        "40970",
+        "41040"
+      ],
+      "page_one_based": 570,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2789",
+        "2797",
+        "2781",
+        "2786"
+      ],
+      "daily_ohlc": {
+        "close": "2786",
+        "high": "2824",
+        "low": "2781",
+        "open": "2815"
+      },
+      "date": "2024-03-07",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2815",
+        "2824",
+        "2788",
+        "2790"
+      ],
+      "page_one_based": 571,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21785",
+        "21805",
+        "21755",
+        "21800"
+      ],
+      "daily_ohlc": {
+        "close": "21800",
+        "high": "21920",
+        "low": "21755",
+        "open": "21920"
+      },
+      "date": "2024-03-07",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21920",
+        "21920",
+        "21765",
+        "21780"
+      ],
+      "page_one_based": 575,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2863",
+        "2872.5",
+        "2850.5",
+        "2851"
+      ],
+      "daily_ohlc": {
+        "close": "2851",
+        "high": "2872.5",
+        "low": "2829.5",
+        "open": "2849.5"
+      },
+      "date": "2024-03-08",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2849.5",
+        "2865",
+        "2829.5",
+        "2865"
+      ],
+      "page_one_based": 597,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41380",
+        "41500",
+        "41100",
+        "41150"
+      ],
+      "daily_ohlc": {
+        "close": "41150",
+        "high": "41500",
+        "low": "41040",
+        "open": "41210"
+      },
+      "date": "2024-03-08",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41210",
+        "41460",
+        "41040",
+        "41440"
+      ],
+      "page_one_based": 597,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41180",
+        "41290",
+        "40900",
+        "40950"
+      ],
+      "daily_ohlc": {
+        "close": "40950",
+        "high": "41290",
+        "low": "40830",
+        "open": "41010"
+      },
+      "date": "2024-03-08",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41010",
+        "41260",
+        "40830",
+        "41220"
+      ],
+      "page_one_based": 598,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2801",
+        "2812",
+        "2790",
+        "2794"
+      ],
+      "daily_ohlc": {
+        "close": "2794",
+        "high": "2812",
+        "low": "2770",
+        "open": "2790"
+      },
+      "date": "2024-03-08",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2790",
+        "2804",
+        "2770",
+        "2804"
+      ],
+      "page_one_based": 598,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21930",
+        "21950",
+        "21925",
+        "21940"
+      ],
+      "daily_ohlc": {
+        "close": "21940",
+        "high": "21960",
+        "low": "21875",
+        "open": "21920"
+      },
+      "date": "2024-03-08",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21920",
+        "21960",
+        "21875",
+        "21935"
+      ],
+      "page_one_based": 603,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2792",
+        "2793",
+        "2761",
+        "2791.5"
+      ],
+      "daily_ohlc": {
+        "close": "2791.5",
+        "high": "2824",
+        "low": "2761",
+        "open": "2824"
+      },
+      "date": "2024-03-11",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2824",
+        "2824",
+        "2788.5",
+        "2792"
+      ],
+      "page_one_based": 625,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "40250",
+        "40310",
+        "39970",
+        "40310"
+      ],
+      "daily_ohlc": {
+        "close": "40310",
+        "high": "40510",
+        "low": "39970",
+        "open": "40500"
+      },
+      "date": "2024-03-11",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "40500",
+        "40510",
+        "40160",
+        "40200"
+      ],
+      "page_one_based": 625,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "40060",
+        "40100",
+        "39770",
+        "40070"
+      ],
+      "daily_ohlc": {
+        "close": "40070",
+        "high": "40300",
+        "low": "39770",
+        "open": "40290"
+      },
+      "date": "2024-03-11",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "40290",
+        "40300",
+        "39950",
+        "39970"
+      ],
+      "page_one_based": 625,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2733",
+        "2734",
+        "2704",
+        "2734"
+      ],
+      "daily_ohlc": {
+        "close": "2734",
+        "high": "2764",
+        "low": "2704",
+        "open": "2764"
+      },
+      "date": "2024-03-11",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2764",
+        "2764",
+        "2729",
+        "2732"
+      ],
+      "page_one_based": 626,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21645",
+        "21655",
+        "21600",
+        "21650"
+      ],
+      "daily_ohlc": {
+        "close": "21650",
+        "high": "21655",
+        "low": "21595",
+        "open": "21645"
+      },
+      "date": "2024-03-11",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21645",
+        "21655",
+        "21595",
+        "21655"
+      ],
+      "page_one_based": 630,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2758.5",
+        "2781",
+        "2758.5",
+        "2779.5"
+      ],
+      "daily_ohlc": {
+        "close": "2779.5",
+        "high": "2781",
+        "low": "2739.5",
+        "open": "2767.5"
+      },
+      "date": "2024-03-12",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2767.5",
+        "2767.5",
+        "2739.5",
+        "2755.5"
+      ],
+      "page_one_based": 652,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "40140",
+        "40300",
+        "40020",
+        "40300"
+      ],
+      "daily_ohlc": {
+        "close": "40300",
+        "high": "40300",
+        "low": "39730",
+        "open": "39960"
+      },
+      "date": "2024-03-12",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "39960",
+        "40130",
+        "39730",
+        "40050"
+      ],
+      "page_one_based": 652,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "39940",
+        "40100",
+        "39810",
+        "40090"
+      ],
+      "daily_ohlc": {
+        "close": "40090",
+        "high": "40100",
+        "low": "39540",
+        "open": "39770"
+      },
+      "date": "2024-03-12",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "39770",
+        "39920",
+        "39540",
+        "39840"
+      ],
+      "page_one_based": 652,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2701",
+        "2723",
+        "2701",
+        "2722"
+      ],
+      "daily_ohlc": {
+        "close": "2722",
+        "high": "2723",
+        "low": "2682",
+        "open": "2710"
+      },
+      "date": "2024-03-12",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2710",
+        "2710",
+        "2682",
+        "2698"
+      ],
+      "page_one_based": 653,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21760",
+        "21825",
+        "21755",
+        "21820"
+      ],
+      "daily_ohlc": {
+        "close": "21820",
+        "high": "21825",
+        "low": "21640",
+        "open": "21660"
+      },
+      "date": "2024-03-12",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21660",
+        "21745",
+        "21640",
+        "21730"
+      ],
+      "page_one_based": 657,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2765.5",
+        "2779.5",
+        "2754",
+        "2772"
+      ],
+      "daily_ohlc": {
+        "close": "2772",
+        "high": "2806",
+        "low": "2754",
+        "open": "2806"
+      },
+      "date": "2024-03-13",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2806",
+        "2806",
+        "2768.5",
+        "2770"
+      ],
+      "page_one_based": 679,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "40030",
+        "40270",
+        "39910",
+        "40160"
+      ],
+      "daily_ohlc": {
+        "close": "40160",
+        "high": "40670",
+        "low": "39910",
+        "open": "40670"
+      },
+      "date": "2024-03-13",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "40670",
+        "40670",
+        "40030",
+        "40110"
+      ],
+      "page_one_based": 680,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "39820",
+        "40070",
+        "39710",
+        "39950"
+      ],
+      "daily_ohlc": {
+        "close": "39950",
+        "high": "40450",
+        "low": "39710",
+        "open": "40440"
+      },
+      "date": "2024-03-13",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "40440",
+        "40450",
+        "39820",
+        "39890"
+      ],
+      "page_one_based": 680,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2709",
+        "2721",
+        "2698",
+        "2714"
+      ],
+      "daily_ohlc": {
+        "close": "2714",
+        "high": "2749",
+        "low": "2698",
+        "open": "2749"
+      },
+      "date": "2024-03-13",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2749",
+        "2749",
+        "2712",
+        "2712"
+      ],
+      "page_one_based": 680,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21915",
+        "21985",
+        "21905",
+        "21980"
+      ],
+      "daily_ohlc": {
+        "close": "21980",
+        "high": "21985",
+        "low": "21900",
+        "open": "21980"
+      },
+      "date": "2024-03-13",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21980",
+        "21980",
+        "21900",
+        "21940"
+      ],
+      "page_one_based": 685,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2773",
+        "2788.5",
+        "2773",
+        "2788.5"
+      ],
+      "daily_ohlc": {
+        "close": "2788.5",
+        "high": "2788.5",
+        "low": "2760.5",
+        "open": "2773"
+      },
+      "date": "2024-03-14",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2773",
+        "2777.5",
+        "2760.5",
+        "2773"
+      ],
+      "page_one_based": 707,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "40100",
+        "40310",
+        "40060",
+        "40300"
+      ],
+      "daily_ohlc": {
+        "close": "40300",
+        "high": "40310",
+        "low": "39850",
+        "open": "40060"
+      },
+      "date": "2024-03-14",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "40060",
+        "40110",
+        "39850",
+        "40100"
+      ],
+      "page_one_based": 707,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "39890",
+        "40110",
+        "39890",
+        "40080"
+      ],
+      "daily_ohlc": {
+        "close": "40080",
+        "high": "40110",
+        "low": "39660",
+        "open": "39850"
+      },
+      "date": "2024-03-14",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "39850",
+        "39910",
+        "39660",
+        "39910"
+      ],
+      "page_one_based": 707,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2714",
+        "2730",
+        "2714",
+        "2730"
+      ],
+      "daily_ohlc": {
+        "close": "2730",
+        "high": "2730",
+        "low": "2702",
+        "open": "2714"
+      },
+      "date": "2024-03-14",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2714",
+        "2718",
+        "2702",
+        "2716"
+      ],
+      "page_one_based": 708,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21995",
+        "22025",
+        "21990",
+        "22025"
+      ],
+      "daily_ohlc": {
+        "close": "22025",
+        "high": "22025",
+        "low": "21945",
+        "open": "21975"
+      },
+      "date": "2024-03-14",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21975",
+        "21995",
+        "21945",
+        "21995"
+      ],
+      "page_one_based": 712,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2802.5",
+        "2807",
+        "2787",
+        "2796"
+      ],
+      "daily_ohlc": {
+        "close": "2796",
+        "high": "2807",
+        "low": "2774.5",
+        "open": "2776"
+      },
+      "date": "2024-03-15",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2776",
+        "2804",
+        "2774.5",
+        "2803"
+      ],
+      "page_one_based": 734,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "40210",
+        "40270",
+        "40020",
+        "40160"
+      ],
+      "daily_ohlc": {
+        "close": "40160",
+        "high": "40270",
+        "low": "39960",
+        "open": "39990"
+      },
+      "date": "2024-03-15",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "39990",
+        "40240",
+        "39960",
+        "40210"
+      ],
+      "page_one_based": 734,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "39980",
+        "40060",
+        "39830",
+        "39950"
+      ],
+      "daily_ohlc": {
+        "close": "39950",
+        "high": "40060",
+        "low": "39770",
+        "open": "39790"
+      },
+      "date": "2024-03-15",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "39790",
+        "40040",
+        "39770",
+        "40030"
+      ],
+      "page_one_based": 734,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2746",
+        "2748",
+        "2729",
+        "2737"
+      ],
+      "daily_ohlc": {
+        "close": "2737",
+        "high": "2748",
+        "low": "2717",
+        "open": "2717"
+      },
+      "date": "2024-03-15",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2717",
+        "2744",
+        "2717",
+        "2744"
+      ],
+      "page_one_based": 735,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21985",
+        "22000",
+        "21960",
+        "21960"
+      ],
+      "daily_ohlc": {
+        "close": "21960",
+        "high": "22020",
+        "low": "21960",
+        "open": "21960"
+      },
+      "date": "2024-03-15",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21960",
+        "22020",
+        "21960",
+        "22005"
+      ],
+      "page_one_based": 739,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2838.5",
+        "2851",
+        "2837.5",
+        "2849.5"
+      ],
+      "daily_ohlc": {
+        "close": "2849.5",
+        "high": "2851",
+        "low": "2811",
+        "open": "2814"
+      },
+      "date": "2024-03-18",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2814",
+        "2844",
+        "2811",
+        "2837"
+      ],
+      "page_one_based": 762,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41020",
+        "41220",
+        "41020",
+        "41220"
+      ],
+      "daily_ohlc": {
+        "close": "41220",
+        "high": "41220",
+        "low": "40410",
+        "open": "40450"
+      },
+      "date": "2024-03-18",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "40450",
+        "41110",
+        "40410",
+        "41000"
+      ],
+      "page_one_based": 762,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "40840",
+        "41010",
+        "40820",
+        "41010"
+      ],
+      "daily_ohlc": {
+        "close": "41010",
+        "high": "41010",
+        "low": "40210",
+        "open": "40240"
+      },
+      "date": "2024-03-18",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "40240",
+        "40900",
+        "40210",
+        "40790"
+      ],
+      "page_one_based": 762,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2779",
+        "2791",
+        "2778",
+        "2790"
+      ],
+      "daily_ohlc": {
+        "close": "2790",
+        "high": "2791",
+        "low": "2754",
+        "open": "2760"
+      },
+      "date": "2024-03-18",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2760",
+        "2785",
+        "2754",
+        "2778"
+      ],
+      "page_one_based": 762,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "21990",
+        "22030",
+        "21990",
+        "22015"
+      ],
+      "daily_ohlc": {
+        "close": "22015",
+        "high": "22030",
+        "low": "21940",
+        "open": "21950"
+      },
+      "date": "2024-03-18",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "21950",
+        "22010",
+        "21940",
+        "22000"
+      ],
+      "page_one_based": 767,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2857.5",
+        "2880",
+        "2842",
+        "2880"
+      ],
+      "daily_ohlc": {
+        "close": "2880",
+        "high": "2880",
+        "low": "2840",
+        "open": "2845"
+      },
+      "date": "2024-03-19",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2845",
+        "2856",
+        "2840",
+        "2855"
+      ],
+      "page_one_based": 789,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41150",
+        "41480",
+        "40930",
+        "41460"
+      ],
+      "daily_ohlc": {
+        "close": "41460",
+        "high": "41480",
+        "low": "40880",
+        "open": "41070"
+      },
+      "date": "2024-03-19",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41070",
+        "41100",
+        "40880",
+        "41050"
+      ],
+      "page_one_based": 789,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "40890",
+        "41260",
+        "40730",
+        "41260"
+      ],
+      "daily_ohlc": {
+        "close": "41260",
+        "high": "41260",
+        "low": "40680",
+        "open": "40870"
+      },
+      "date": "2024-03-19",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "40870",
+        "40890",
+        "40680",
+        "40870"
+      ],
+      "page_one_based": 789,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2800",
+        "2820",
+        "2783",
+        "2820"
+      ],
+      "daily_ohlc": {
+        "close": "2820",
+        "high": "2820",
+        "low": "2781",
+        "open": "2788"
+      },
+      "date": "2024-03-19",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2788",
+        "2796",
+        "2781",
+        "2796"
+      ],
+      "page_one_based": 790,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22100",
+        "22265",
+        "22060",
+        "22255"
+      ],
+      "daily_ohlc": {
+        "close": "22255",
+        "high": "22265",
+        "low": "22060",
+        "open": "22080"
+      },
+      "date": "2024-03-19",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22080",
+        "22100",
+        "22060",
+        "22100"
+      ],
+      "page_one_based": 794,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2923",
+        "2929",
+        "2915",
+        "2927.5"
+      ],
+      "daily_ohlc": {
+        "close": "2927.5",
+        "high": "2929.5",
+        "low": "2910.5",
+        "open": "2922.5"
+      },
+      "date": "2024-03-21",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2922.5",
+        "2929.5",
+        "2910.5",
+        "2925.5"
+      ],
+      "page_one_based": 816,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "42220",
+        "42370",
+        "42120",
+        "42320"
+      ],
+      "daily_ohlc": {
+        "close": "42320",
+        "high": "42370",
+        "low": "41960",
+        "open": "42150"
+      },
+      "date": "2024-03-21",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "42150",
+        "42290",
+        "41960",
+        "42220"
+      ],
+      "page_one_based": 816,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "42010",
+        "42150",
+        "41920",
+        "42110"
+      ],
+      "daily_ohlc": {
+        "close": "42110",
+        "high": "42150",
+        "low": "41770",
+        "open": "41920"
+      },
+      "date": "2024-03-21",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41920",
+        "42070",
+        "41770",
+        "41990"
+      ],
+      "page_one_based": 817,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2862",
+        "2869",
+        "2855",
+        "2868"
+      ],
+      "daily_ohlc": {
+        "close": "2868",
+        "high": "2869",
+        "low": "2851",
+        "open": "2861"
+      },
+      "date": "2024-03-21",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2861",
+        "2868",
+        "2851",
+        "2865"
+      ],
+      "page_one_based": 817,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22710",
+        "22810",
+        "22710",
+        "22810"
+      ],
+      "daily_ohlc": {
+        "close": "22810",
+        "high": "22810",
+        "low": "22655",
+        "open": "22740"
+      },
+      "date": "2024-03-21",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22740",
+        "22745",
+        "22655",
+        "22680"
+      ],
+      "page_one_based": 822,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2938.5",
+        "2950.5",
+        "2930",
+        "2946.5"
+      ],
+      "daily_ohlc": {
+        "close": "2946.5",
+        "high": "2953.5",
+        "low": "2930",
+        "open": "2940"
+      },
+      "date": "2024-03-22",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2940",
+        "2953.5",
+        "2930.5",
+        "2940"
+      ],
+      "page_one_based": 844,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "42370",
+        "42560",
+        "42240",
+        "42430"
+      ],
+      "daily_ohlc": {
+        "close": "42430",
+        "high": "42640",
+        "low": "42240",
+        "open": "42550"
+      },
+      "date": "2024-03-22",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "42550",
+        "42640",
+        "42370",
+        "42390"
+      ],
+      "page_one_based": 844,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "42170",
+        "42340",
+        "42040",
+        "42230"
+      ],
+      "daily_ohlc": {
+        "close": "42230",
+        "high": "42420",
+        "low": "42040",
+        "open": "42360"
+      },
+      "date": "2024-03-22",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "42360",
+        "42420",
+        "42170",
+        "42170"
+      ],
+      "page_one_based": 844,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2877",
+        "2888",
+        "2868",
+        "2886"
+      ],
+      "daily_ohlc": {
+        "close": "2886",
+        "high": "2890",
+        "low": "2868",
+        "open": "2880"
+      },
+      "date": "2024-03-22",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2880",
+        "2890",
+        "2868",
+        "2879"
+      ],
+      "page_one_based": 845,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22855",
+        "22880",
+        "22835",
+        "22855"
+      ],
+      "daily_ohlc": {
+        "close": "22855",
+        "high": "22925",
+        "low": "22835",
+        "open": "22900"
+      },
+      "date": "2024-03-22",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22900",
+        "22925",
+        "22860",
+        "22865"
+      ],
+      "page_one_based": 849,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2920",
+        "2922.5",
+        "2907",
+        "2907.5"
+      ],
+      "daily_ohlc": {
+        "close": "2907.5",
+        "high": "2939",
+        "low": "2907",
+        "open": "2938.5"
+      },
+      "date": "2024-03-25",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2938.5",
+        "2939",
+        "2915.5",
+        "2920.5"
+      ],
+      "page_one_based": 871,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "42140",
+        "42200",
+        "41950",
+        "41950"
+      ],
+      "daily_ohlc": {
+        "close": "41950",
+        "high": "42380",
+        "low": "41950",
+        "open": "42330"
+      },
+      "date": "2024-03-25",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "42330",
+        "42380",
+        "42100",
+        "42140"
+      ],
+      "page_one_based": 871,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41960",
+        "41980",
+        "41730",
+        "41730"
+      ],
+      "daily_ohlc": {
+        "close": "41730",
+        "high": "42160",
+        "low": "41730",
+        "open": "42110"
+      },
+      "date": "2024-03-25",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "42110",
+        "42160",
+        "41900",
+        "41930"
+      ],
+      "page_one_based": 871,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2859",
+        "2861",
+        "2846",
+        "2846"
+      ],
+      "daily_ohlc": {
+        "close": "2846",
+        "high": "2879",
+        "low": "2846",
+        "open": "2879"
+      },
+      "date": "2024-03-25",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2879",
+        "2879",
+        "2854",
+        "2858"
+      ],
+      "page_one_based": 872,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22750",
+        "22780",
+        "22740",
+        "22745"
+      ],
+      "daily_ohlc": {
+        "close": "22745",
+        "high": "22800",
+        "low": "22735",
+        "open": "22785"
+      },
+      "date": "2024-03-25",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22785",
+        "22800",
+        "22735",
+        "22745"
+      ],
+      "page_one_based": 876,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2912",
+        "2917",
+        "2904",
+        "2914"
+      ],
+      "daily_ohlc": {
+        "close": "2914",
+        "high": "2917",
+        "low": "2896",
+        "open": "2906.5"
+      },
+      "date": "2024-03-26",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2906.5",
+        "2916",
+        "2896",
+        "2910.5"
+      ],
+      "page_one_based": 898,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "41890",
+        "42000",
+        "41800",
+        "41970"
+      ],
+      "daily_ohlc": {
+        "close": "41970",
+        "high": "42060",
+        "low": "41800",
+        "open": "41920"
+      },
+      "date": "2024-03-26",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "41920",
+        "42060",
+        "41830",
+        "41900"
+      ],
+      "page_one_based": 899,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41700",
+        "41800",
+        "41610",
+        "41740"
+      ],
+      "daily_ohlc": {
+        "close": "41740",
+        "high": "41850",
+        "low": "41610",
+        "open": "41720"
+      },
+      "date": "2024-03-26",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41720",
+        "41850",
+        "41630",
+        "41700"
+      ],
+      "page_one_based": 899,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2850",
+        "2855",
+        "2844",
+        "2854"
+      ],
+      "daily_ohlc": {
+        "close": "2854",
+        "high": "2855",
+        "low": "2835",
+        "open": "2846"
+      },
+      "date": "2024-03-26",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2846",
+        "2853",
+        "2835",
+        "2849"
+      ],
+      "page_one_based": 899,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22770",
+        "22775",
+        "22750",
+        "22775"
+      ],
+      "daily_ohlc": {
+        "close": "22775",
+        "high": "22780",
+        "low": "22745",
+        "open": "22760"
+      },
+      "date": "2024-03-26",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22760",
+        "22780",
+        "22745",
+        "22760"
+      ],
+      "page_one_based": 904,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2939.5",
+        "2943",
+        "2927.5",
+        "2929"
+      ],
+      "daily_ohlc": {
+        "close": "2929",
+        "high": "2943",
+        "low": "2922",
+        "open": "2927"
+      },
+      "date": "2024-03-27",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2927",
+        "2937",
+        "2922",
+        "2936"
+      ],
+      "page_one_based": 926,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "42340",
+        "42500",
+        "42250",
+        "42270"
+      ],
+      "daily_ohlc": {
+        "close": "42270",
+        "high": "42500",
+        "low": "41980",
+        "open": "42030"
+      },
+      "date": "2024-03-27",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "42030",
+        "42330",
+        "41980",
+        "42320"
+      ],
+      "page_one_based": 926,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "42150",
+        "42300",
+        "42070",
+        "42070"
+      ],
+      "daily_ohlc": {
+        "close": "42070",
+        "high": "42300",
+        "low": "41780",
+        "open": "41820"
+      },
+      "date": "2024-03-27",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41820",
+        "42140",
+        "41780",
+        "42140"
+      ],
+      "page_one_based": 926,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2876",
+        "2881",
+        "2866",
+        "2869"
+      ],
+      "daily_ohlc": {
+        "close": "2869",
+        "high": "2881",
+        "low": "2859",
+        "open": "2867"
+      },
+      "date": "2024-03-27",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2867",
+        "2876",
+        "2859",
+        "2875"
+      ],
+      "page_one_based": 927,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22805",
+        "22845",
+        "22800",
+        "22820"
+      ],
+      "daily_ohlc": {
+        "close": "22820",
+        "high": "22845",
+        "low": "22755",
+        "open": "22765"
+      },
+      "date": "2024-03-27",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22765",
+        "22815",
+        "22755",
+        "22805"
+      ],
+      "page_one_based": 931,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2921",
+        "2921.5",
+        "2901.5",
+        "2908.5"
+      ],
+      "daily_ohlc": {
+        "close": "2908.5",
+        "high": "2935.5",
+        "low": "2901.5",
+        "open": "2922"
+      },
+      "date": "2024-03-28",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2922",
+        "2935.5",
+        "2913",
+        "2919"
+      ],
+      "page_one_based": 953,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "42080",
+        "42120",
+        "41830",
+        "41920"
+      ],
+      "daily_ohlc": {
+        "close": "41920",
+        "high": "42270",
+        "low": "41830",
+        "open": "42190"
+      },
+      "date": "2024-03-28",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "42190",
+        "42270",
+        "41990",
+        "42080"
+      ],
+      "page_one_based": 953,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41900",
+        "41910",
+        "41640",
+        "41740"
+      ],
+      "daily_ohlc": {
+        "close": "41740",
+        "high": "42060",
+        "low": "41640",
+        "open": "41980"
+      },
+      "date": "2024-03-28",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41980",
+        "42060",
+        "41790",
+        "41870"
+      ],
+      "page_one_based": 953,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2857",
+        "2859",
+        "2838",
+        "2846"
+      ],
+      "daily_ohlc": {
+        "close": "2846",
+        "high": "2872",
+        "low": "2838",
+        "open": "2866"
+      },
+      "date": "2024-03-28",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2866",
+        "2872",
+        "2851",
+        "2856"
+      ],
+      "page_one_based": 954,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22845",
+        "22870",
+        "22845",
+        "22860"
+      ],
+      "daily_ohlc": {
+        "close": "22860",
+        "high": "22895",
+        "low": "22840",
+        "open": "22845"
+      },
+      "date": "2024-03-28",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22845",
+        "22895",
+        "22840",
+        "22850"
+      ],
+      "page_one_based": 959,
+      "symbol": "2558"
+    },
+    {
+      "afternoon_ohlc": [
+        "2922.5",
+        "2933.5",
+        "2921",
+        "2925.5"
+      ],
+      "daily_ohlc": {
+        "close": "2925.5",
+        "high": "2933.5",
+        "low": "2913",
+        "open": "2915.5"
+      },
+      "date": "2024-03-29",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ ＴＯＰＩＸ連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "2915.5",
+        "2930.5",
+        "2913",
+        "2930.5"
+      ],
+      "page_one_based": 981,
+      "symbol": "1306"
+    },
+    {
+      "afternoon_ohlc": [
+        "42120",
+        "42320",
+        "42060",
+        "42260"
+      ],
+      "daily_ohlc": {
+        "close": "42260",
+        "high": "42320",
+        "low": "42060",
+        "open": "42120"
+      },
+      "date": "2024-03-29",
+      "instrument_name": "ＮＥＸＴ ＦＵＮＤＳ 日経２２５連動型上場投信 受益証券",
+      "morning_ohlc": [
+        "42120",
+        "42250",
+        "42080",
+        "42240"
+      ],
+      "page_one_based": 981,
+      "symbol": "1321"
+    },
+    {
+      "afternoon_ohlc": [
+        "41920",
+        "42120",
+        "41860",
+        "42020"
+      ],
+      "daily_ohlc": {
+        "close": "42020",
+        "high": "42120",
+        "low": "41860",
+        "open": "41900"
+      },
+      "date": "2024-03-29",
+      "instrument_name": "ＭＡＸＩＳ 日経２２５上場投信 受益証券",
+      "morning_ohlc": [
+        "41900",
+        "42060",
+        "41870",
+        "42060"
+      ],
+      "page_one_based": 981,
+      "symbol": "1346"
+    },
+    {
+      "afternoon_ohlc": [
+        "2865",
+        "2871",
+        "2859",
+        "2867"
+      ],
+      "daily_ohlc": {
+        "close": "2867",
+        "high": "2871",
+        "low": "2852",
+        "open": "2855"
+      },
+      "date": "2024-03-29",
+      "instrument_name": "ｉシェアーズ・コア ＴＯＰＩＸ ＥＴＦ 受益証券",
+      "morning_ohlc": [
+        "2855",
+        "2868",
+        "2852",
+        "2867"
+      ],
+      "page_one_based": 981,
+      "symbol": "1475"
+    },
+    {
+      "afternoon_ohlc": [
+        "22880",
+        "22895",
+        "22860",
+        "22895"
+      ],
+      "daily_ohlc": {
+        "close": "22895",
+        "high": "22910",
+        "low": "22855",
+        "open": "22860"
+      },
+      "date": "2024-03-29",
+      "instrument_name": "ＭＡＸＩＳ米国株式（Ｓ＆Ｐ５００）上場投信 受益証券",
+      "morning_ohlc": [
+        "22860",
+        "22910",
+        "22855",
+        "22885"
+      ],
+      "page_one_based": 986,
+      "symbol": "2558"
+    }
+  ],
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "rakuten_sources": [
+    {
+      "comparison_period": [
+        "2024-03-01",
+        "2024-03-29"
+      ],
+      "comparison_rows": 20,
+      "directory": "data/raw/manual-rakuten-1475-20261203-v1",
+      "manifest_sha256": "4091f8ea123bea5bb7191e7610e903fea8f0c0f452a7d64fd2ca4ad7bd7b0ae5",
+      "raw_sha256": "ec48bbba0c2a56ccfc2023fa0adb28bbc8e51ca4c6b921cc9185de69caf6c370",
+      "symbol": "1475"
+    },
+    {
+      "comparison_period": [
+        "2024-03-01",
+        "2024-03-29"
+      ],
+      "comparison_rows": 20,
+      "directory": "data/raw/manual-rakuten-1306-20261203-v1",
+      "manifest_sha256": "2fb2ca01e9f856cbb5ecbd2e2462be10132db8fe82641836f8f13ceecad977d8",
+      "raw_sha256": "c9e1c62020d28cad768a89b0606588254382962892614b2468c835bf9ecd972c",
+      "symbol": "1306"
+    },
+    {
+      "comparison_period": [
+        "2024-03-01",
+        "2024-03-29"
+      ],
+      "comparison_rows": 20,
+      "directory": "data/raw/manual-rakuten-1321-20261203-v1",
+      "manifest_sha256": "00e88d4b99f5893a6824086198893c0d405e760989f22d36512d62489f831d9a",
+      "raw_sha256": "0f4cccb749d9413ffbc5f9ebbd7cfbb227c8cdc3f6f6bef7180b775d985c80bb",
+      "symbol": "1321"
+    },
+    {
+      "comparison_period": [
+        "2024-03-01",
+        "2024-03-29"
+      ],
+      "comparison_rows": 20,
+      "directory": "data/raw/manual-rakuten-1346-20261203-v1",
+      "manifest_sha256": "94df0dd0853d852dc3c57ec65f92d46b301806b141f04fb61d6820ef3cb231b8",
+      "raw_sha256": "e7ceda979130f82cd2ef1b99fbce052fad1bcf21f2b90199bab2e86cadd918c1",
+      "symbol": "1346"
+    },
+    {
+      "comparison_period": [
+        "2024-03-01",
+        "2024-03-29"
+      ],
+      "comparison_rows": 20,
+      "directory": "data/raw/manual-rakuten-2558-20261203-v1",
+      "manifest_sha256": "68d1031d1ca56efa634111f28f9459938288e14dc95efda6dfdd25da406f4c96",
+      "raw_sha256": "4a07cb6cb78d63af338e075bafe2713d8e2525f911d575723712094a129f42f8",
+      "symbol": "2558"
+    }
+  ],
+  "role": "official_jpx_daily_price_certification_without_volume_or_intraday_halt_certification",
+  "sessions": [
+    "2024-03-01",
+    "2024-03-04",
+    "2024-03-05",
+    "2024-03-06",
+    "2024-03-07",
+    "2024-03-08",
+    "2024-03-11",
+    "2024-03-12",
+    "2024-03-13",
+    "2024-03-14",
+    "2024-03-15",
+    "2024-03-18",
+    "2024-03-19",
+    "2024-03-21",
+    "2024-03-22",
+    "2024-03-25",
+    "2024-03-26",
+    "2024-03-27",
+    "2024-03-28",
+    "2024-03-29"
+  ],
+  "source": {
+    "acquired_at": "2026-12-05T07:39:58+09:00",
+    "directory": "data/raw/manual-jpx-daily-prices-202403-20261205-v1",
+    "manifest_sha256": "e79ed48eaa6e28d19b44d2cc2af04d3a820ed903b314f94538a446c49dbd2c67",
+    "pages": 1207,
+    "raw_sha256": "c4a68e659b9b2d467a7407a24c313933a982397080f9e08239fc55041032512f",
+    "source_url": "https://www.jpx.co.jp/markets/statistics-equities/daily/data/202403.pdf"
+  },
+  "year_month": "2024-03"
+}

@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T12:59:25.738414+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v56.json": "eff0102949cb795529b1cd4a4a028597cfcaeed604914119307f8c6cb15385d7",
+    "data/results/progress-separated-2026-11-27-v12.json": "1da8e31db07d59290bdbbf0817fd0938018c881671da5155e83afe8dabaee210",
+    "src/stock_ai/backtest/synthetic_cost_reconciliation.py": "153418e33ca800725ea754625bab27645848009dd8d8060eeb75eb1ae19a170e",
+    "tests/test_synthetic_cost_reconciliation.py": "755ae399dab1b95420355fffe2deb30d98e45061f88cc2c615a192fa72951783",
+    "docs/multi-etf/synthetic-trade-chronology-audit-2026-11-27-v1.md": "e26c39e541d4e6a8f92fa58a47fb459e65c7385f428e38a71d7cbc1c0490fbd3"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 9,
+    "full_passed": 1049,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v56.json",
+  "partial_scope": "D2.5 independent synthetic trade timing and accounting checks; market evidence and legacy paths remain unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v12.json"
+}

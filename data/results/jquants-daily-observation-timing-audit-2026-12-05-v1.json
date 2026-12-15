@@ -1,0 +1,30 @@
+{
+  "adapter_calls": 0,
+  "as_of": "2026-12-05T14:35:00+09:00",
+  "authorized_runs": 0,
+  "content_scope": "individual_issue_daily_ohlcv",
+  "decision_cutoff_jst": "16:00:00",
+  "documented_publication_relation": "around_16_30_jst",
+  "metrics": null,
+  "next_route": "stop_before_signal_state_execution_or_metrics",
+  "observation_loads": 0,
+  "orders_sent": 0,
+  "path_id": "jquants_daily_ohlcv",
+  "pnl_runs": 0,
+  "policy_id": "multi_etf_same_session_close_timing_v1",
+  "qualified_for_real_data": false,
+  "reason_codes": [
+    "documented_update_around_16_30_after_16_00_decision_cutoff"
+  ],
+  "same_session_cutoff_met": false,
+  "schema": "stock-ai-market-observation-timing-path-audit-1",
+  "source": {
+    "manifest_path": "data/raw/manual-jquants-update-schedule-20261205-v1/manifest.json",
+    "manifest_sha256": "04295a5a3bf53cb263f2985692c689a309c2b7dc812d78afa5828253faffae8c",
+    "raw_sha256": "e48bd8c47c98e5b987d7964dd9f519fd79e6e20a8eb569a3323fce965d724933",
+    "retrieved_at_utc": "2026-12-05T05:17:12.234895+00:00",
+    "source_url": "https://jpx-jquants.com/ja/spec/data-update"
+  },
+  "state_initializations": 0,
+  "status": "PATH_NOT_TIMELY_FOR_FIXED_DECISION"
+}

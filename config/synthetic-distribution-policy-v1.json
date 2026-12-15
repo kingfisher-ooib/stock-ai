@@ -1,0 +1,8 @@
+{
+  "schema": "stock-ai-synthetic-distribution-assumption-1",
+  "synthetic": true,
+  "assumption_id": "synthetic_gross_next_session_after_payment_date_v1",
+  "cash_timing": "on_or_after_next_session_and_not_before_observation",
+  "amount_basis": "gross_final_amount_known_when_processed",
+  "tax": "excluded"
+}

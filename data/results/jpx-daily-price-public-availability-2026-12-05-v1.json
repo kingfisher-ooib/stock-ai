@@ -1,0 +1,25 @@
+{
+  "role": "official_jpx_daily_price_public_availability_not_data_certification",
+  "as_of": "2026-12-05T08:50:00+09:00",
+  "source_directory": "data/raw/manual-jpx-daily-price-index-20261205-v1",
+  "source_manifest_sha256": "d7cc1fe30d2b3e629fb990f3773f75e8f40cc986fb2351867ac9e52a2014dd33",
+  "source_raw_sha256": "51a2ce90fe300fc1890e4fc3272276aa7b5ea8530b6a0f4e4c11efde2b5ce109",
+  "published_pdf_month_count": 60,
+  "published_period": ["2020-01", "2024-12"],
+  "fixed_period_price_months_audited": ["2024-01", "2024-12"],
+  "fixed_period_price_symbol_days_matched": 1225,
+  "requested_but_not_published_months": [
+    "2025-01", "2025-02", "2025-03", "2025-04", "2025-05", "2025-06",
+    "2025-07", "2025-08", "2025-09", "2025-10", "2025-11", "2025-12"
+  ],
+  "http_status_for_requested_missing_months": 404,
+  "latest_published_month": "2024-12",
+  "qualified_for_real_data": false,
+  "authorized_runs": 0,
+  "pnl_runs": 0,
+  "limitations": [
+    "The public index snapshot contains no 2025 or 2026 monthly PDF links.",
+    "Absence from this page does not prove that no other official source exists.",
+    "No inquiry was made."
+  ]
+}

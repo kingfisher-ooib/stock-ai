@@ -1,0 +1,17 @@
+{
+  "schema": "stock-ai-marketspeed-post-login-probe-1",
+  "observed_at_jst": "2026-12-09T16:09:22+09:00",
+  "helper": "/Users/yuki/Applications/StockPJMarketspeedCapture.app/Contents/MacOS/StockPJMarketspeedCapture",
+  "helper_sha256": "c35aeb52564daf7a085d784833a03df7c2c9e97f3bf76bfc23808415665bde12",
+  "status": "READY_LOGGED_IN",
+  "time_series_controls": true,
+  "order_controls_touched": 0,
+  "launchd_registered": true,
+  "next_schedule": "weekday 15:25 JST",
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "note": "This post-deadline probe verifies login and UI reachability only; it is not a successful fixed-time observation."
+}

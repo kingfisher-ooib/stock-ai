@@ -1,0 +1,54 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T12:21:45.062576+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.3"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-25-v12.json": "a1702ee5f80b5d0d775082112de757f7dc88c5b279846771d4bfa72e2d6ba4ce",
+    "src/stock_ai/backtest/execution_cost_check.py": "a3cae0d2a7d9a99cd2f495b570d878a46ec460a4a2d59bd2a873912afeb2d7e7",
+    "src/stock_ai/data/preflight_summary.py": "ed3cb5dc9ea2679592f1e8f33585943dd77453514ee1c69427aabd3dbb0323e1",
+    "tests/test_execution_cost_check.py": "042b4e6ad3db5bb487c2b96993b53c9b52daed6f77d563f3d0ddf2ecda62336b",
+    "tests/test_preflight_summary.py": "5bb5a7a689e37cfc67f256c427fbdffccba6efcc8958c739bc8ad4a1c9dfc6d2",
+    "docs/multi-etf/execution-cost-preflight-2026-11-25-v1.md": "b00e47f2316d9a0c9cd861123f8c9b75bba100f821aff10f5f8beb3ccf50e643"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 15,
+    "full_passed": 820,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-25-v12.json",
+  "partial_scope": "D2.3 synthetic entry/exit reconciliation and blocked diagnostic connection; real evidence and enforced execution gate pending"
+}

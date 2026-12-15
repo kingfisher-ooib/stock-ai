@@ -1,0 +1,897 @@
+{
+  "role": "retrospective_diagnostic_not_approval",
+  "raw_sha256": {
+    "1306": "c9e1c62020d28cad768a89b0606588254382962892614b2468c835bf9ecd972c",
+    "1321": "0f4cccb749d9413ffbc5f9ebbd7cfbb227c8cdc3f6f6bef7180b775d985c80bb",
+    "1346": "e7ceda979130f82cd2ef1b99fbce052fad1bcf21f2b90199bab2e86cadd918c1",
+    "1475": "ec48bbba0c2a56ccfc2023fa0adb28bbc8e51ca4c6b921cc9185de69caf6c370",
+    "2558": "4a07cb6cb78d63af338e075bafe2713d8e2525f911d575723712094a129f42f8"
+  },
+  "monthly": [
+    {
+      "symbol": "1306",
+      "year_month": "202401",
+      "first_date": "2024-01-04",
+      "last_date": "2024-01-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202401",
+      "first_date": "2024-01-04",
+      "last_date": "2024-01-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202401",
+      "first_date": "2024-01-04",
+      "last_date": "2024-01-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202401",
+      "first_date": "2024-01-04",
+      "last_date": "2024-01-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202401",
+      "first_date": "2024-01-04",
+      "last_date": "2024-01-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202402",
+      "first_date": "2024-02-01",
+      "last_date": "2024-02-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202402",
+      "first_date": "2024-02-01",
+      "last_date": "2024-02-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202402",
+      "first_date": "2024-02-01",
+      "last_date": "2024-02-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202402",
+      "first_date": "2024-02-01",
+      "last_date": "2024-02-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202402",
+      "first_date": "2024-02-01",
+      "last_date": "2024-02-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202403",
+      "first_date": "2024-03-01",
+      "last_date": "2024-03-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202403",
+      "first_date": "2024-03-01",
+      "last_date": "2024-03-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202403",
+      "first_date": "2024-03-01",
+      "last_date": "2024-03-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202403",
+      "first_date": "2024-03-01",
+      "last_date": "2024-03-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202403",
+      "first_date": "2024-03-01",
+      "last_date": "2024-03-29",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202404",
+      "first_date": "2024-04-01",
+      "last_date": "2024-04-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202404",
+      "first_date": "2024-04-01",
+      "last_date": "2024-04-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202404",
+      "first_date": "2024-04-01",
+      "last_date": "2024-04-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202404",
+      "first_date": "2024-04-01",
+      "last_date": "2024-04-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202404",
+      "first_date": "2024-04-01",
+      "last_date": "2024-04-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202405",
+      "first_date": "2024-05-01",
+      "last_date": "2024-05-31",
+      "status": "DIFFERENCES",
+      "missing_sessions": [],
+      "differences": {
+        "volume": {
+          "official": "36239200",
+          "observed": "36238200",
+          "difference": "-1000"
+        }
+      }
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202405",
+      "first_date": "2024-05-01",
+      "last_date": "2024-05-31",
+      "status": "DIFFERENCES",
+      "missing_sessions": [],
+      "differences": {
+        "volume": {
+          "official": "5625228",
+          "observed": "5625225",
+          "difference": "-3"
+        }
+      }
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202405",
+      "first_date": "2024-05-01",
+      "last_date": "2024-05-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202405",
+      "first_date": "2024-05-01",
+      "last_date": "2024-05-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202405",
+      "first_date": "2024-05-01",
+      "last_date": "2024-05-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202406",
+      "first_date": "2024-06-03",
+      "last_date": "2024-06-28",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202406",
+      "first_date": "2024-06-03",
+      "last_date": "2024-06-28",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202406",
+      "first_date": "2024-06-03",
+      "last_date": "2024-06-28",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202406",
+      "first_date": "2024-06-03",
+      "last_date": "2024-06-28",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202406",
+      "first_date": "2024-06-03",
+      "last_date": "2024-06-28",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202407",
+      "first_date": "2024-07-01",
+      "last_date": "2024-07-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202407",
+      "first_date": "2024-07-01",
+      "last_date": "2024-07-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202407",
+      "first_date": "2024-07-01",
+      "last_date": "2024-07-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202407",
+      "first_date": "2024-07-01",
+      "last_date": "2024-07-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202407",
+      "first_date": "2024-07-01",
+      "last_date": "2024-07-31",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "year_month": "202408",
+      "first_date": "2024-08-01",
+      "last_date": "2024-08-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "year_month": "202408",
+      "first_date": "2024-08-01",
+      "last_date": "2024-08-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "year_month": "202408",
+      "first_date": "2024-08-01",
+      "last_date": "2024-08-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202408",
+      "first_date": "2024-08-01",
+      "last_date": "2024-08-07",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "year_month": "202408",
+      "first_date": "2024-08-08",
+      "last_date": "2024-08-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "year_month": "202408",
+      "first_date": "2024-08-01",
+      "last_date": "2024-08-30",
+      "status": "AGGREGATES_MATCH",
+      "missing_sessions": [],
+      "differences": {}
+    }
+  ],
+  "march": [
+    {
+      "symbol": "1306",
+      "date": "2024-03-01",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-01",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-01",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-01",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-01",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-04",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-04",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-04",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-04",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-04",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-05",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-05",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-05",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-05",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-05",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-06",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-06",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-06",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-06",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-06",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-07",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-07",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-07",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-07",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-07",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-08",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-08",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-08",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-08",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-08",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-11",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-11",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-11",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-11",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-11",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-12",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-12",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-12",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-12",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-12",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-13",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-13",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-13",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-13",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-13",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-14",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-14",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-14",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-14",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-14",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-15",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-15",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-15",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-15",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-15",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-18",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-18",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-18",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-18",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-18",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-19",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-19",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-19",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-19",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-19",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-21",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-21",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-21",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-21",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-21",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-22",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-22",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-22",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-22",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-22",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-25",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-25",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-25",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-25",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-25",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-26",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-26",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-26",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-26",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-26",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-27",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-27",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-27",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-27",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-27",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-28",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-28",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-28",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-28",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-28",
+      "differences": {}
+    },
+    {
+      "symbol": "1306",
+      "date": "2024-03-29",
+      "differences": {}
+    },
+    {
+      "symbol": "1321",
+      "date": "2024-03-29",
+      "differences": {}
+    },
+    {
+      "symbol": "1346",
+      "date": "2024-03-29",
+      "differences": {}
+    },
+    {
+      "symbol": "1475",
+      "date": "2024-03-29",
+      "differences": {}
+    },
+    {
+      "symbol": "2558",
+      "date": "2024-03-29",
+      "differences": {}
+    }
+  ],
+  "qualified_for_real_data": false,
+  "pnl_runs": 0
+}

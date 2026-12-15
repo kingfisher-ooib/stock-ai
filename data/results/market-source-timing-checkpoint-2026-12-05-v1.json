@@ -1,0 +1,39 @@
+{
+  "adapter_calls": 0,
+  "as_of": "2026-12-05T09:10:00+09:00",
+  "authorized_runs": 0,
+  "evidence_sha256": {
+    "official_daily_price": "cbeaf3f1ca3741afb63448fc1c16c8dac91a12baa99224e31cc8efbf3ccae4a2",
+    "official_daily_stock_report": "e5b74a63004abfa1f0033e9dd837c4ff42b9a49cd2cceefe7f82a384a36cafbc",
+    "rakuten_index": "d2621374685b7408b732446489d577779231a0f2053666b315d7aa70037992bd",
+    "readiness": "652276dcffbef515847e551e04949c5533cf46a774c9bc3dfc79abd6d7ab6863"
+  },
+  "historical_publication_time_certified": false,
+  "metrics": null,
+  "next_route": "stop_before_observation_state_execution_or_metrics",
+  "observation_loads": 0,
+  "orders_sent": 0,
+  "pdf_metadata_used_as_publication_time": false,
+  "pins": {
+    "market_preflight": "809699862011b15c7307a08bd84eaf752bd4d344838a67958793f53391dd27f1",
+    "policy": "a2b460d53afa01b296f0fa9c7b2b6728cf17b66472a613ab4632567852a3f1c9"
+  },
+  "pnl_runs": 0,
+  "policy_id": "multi_etf_historical_publication_version_gate_v1",
+  "qualified_for_real_data": false,
+  "reason_codes": [
+    "historical_publication_time_not_independently_verified",
+    "version_available_at_each_decision_not_independently_verified"
+  ],
+  "required_evidence_pins": [
+    "readiness",
+    "rakuten_index",
+    "official_daily_price",
+    "official_daily_stock_report"
+  ],
+  "retrieval_time_used_as_publication_time": false,
+  "schema": "stock-ai-blocked-source-timing-checkpoint-1",
+  "state_initializations": 0,
+  "status": "SOURCE_TIMING_BLOCKED",
+  "version_at_each_decision_certified": false
+}

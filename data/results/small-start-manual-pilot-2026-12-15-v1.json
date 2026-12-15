@@ -1,0 +1,53 @@
+{
+  "schema": "stock-ai-small-start-manual-pilot-audit-1",
+  "completed_at_jst": "2026-12-15T11:12:32+09:00",
+  "scope": "user-selected cash-buy manual-entry pilot, separate from research qualification",
+  "fixed_limits": {
+    "account_capital_reference_yen": 100000,
+    "max_notional_yen": 10000,
+    "max_modeled_loss_yen": 100,
+    "max_open_positions": 1,
+    "max_orders_per_day": 1,
+    "max_holding_calendar_days": 7
+  },
+  "artifacts": {
+    "policy_sha256": "6740b6382c47ae5f388d945b752985931783e8f5dcec29b2cd2e9b8314b4a18e",
+    "intent_template_sha256": "2686d595717875e73b1785df96377ee0f67d65009913340e52c4d1c8424d9a73",
+    "implementation_sha256": "fde93869080af4dab6bd1d14a6f2bc673c73c3e70ea6da32a549ed3cc0d1bd42",
+    "ticket_cli_sha256": "bf9911ca870e2a0eb5be759087c8b32861922d9fca734ff37f6701550364749a",
+    "receipt_cli_sha256": "5fb70b98df35e834a82a2ba368758a2e6e49431b38bbcbf190c51bde43eeee96",
+    "usdm_sha256": "3007c98b0d5cd5f3ee5c50e5fee6a31f6e36d101494b35543dc5b99414014a22"
+  },
+  "verification": {
+    "focused_tests_passed": 20,
+    "full_tests_passed": 1553,
+    "tests_failed": 0,
+    "python_compile": "passed",
+    "git_diff_check": "passed",
+    "cli_fixture_status": "READY_FOR_USER_MANUAL_ENTRY_NOT_STRATEGY_VALIDATION",
+    "cli_fixture_quantity": 10,
+    "cli_fixture_notional_yen": "4010",
+    "cli_fixture_modeled_loss_yen": "100"
+  },
+  "fail_closed_checks": [
+    "cash BUY only",
+    "user-selected symbol only",
+    "fresh quote and market evidence",
+    "certified current lot and tick",
+    "tick-aligned prices inside the current price band",
+    "open unrestricted accepting market",
+    "corporate action and distribution clear through exit deadline",
+    "cash, notional and modeled-loss limits",
+    "one position, one daily order and no unresolved order",
+    "daily loss stop",
+    "gap-risk and non-validated-strategy acknowledgements",
+    "explicit broker outcome only; partial fill and missing exit halt"
+  ],
+  "orders_sent": 0,
+  "broker_adapter_calls": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "research_gate_unchanged": true
+}

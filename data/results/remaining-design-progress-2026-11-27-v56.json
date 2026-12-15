@@ -1,0 +1,67 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T12:55:23.265444+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v55.json": "d6b3fd668581c7d85a353c2148732c669264cf63169afaab46db500b1b869d69",
+    "data/results/progress-separated-2026-11-27-v11.json": "567bdc3fdc642802f4af24033ba8c6a3f261bbb8c265828193a04916bbf37e5c",
+    "src/stock_ai/backtest/execution_cost_check.py": "1cecff9e5a9ced11a55c27276749ea8df3b904448aeb6d005cc076550d1f86c5",
+    "src/stock_ai/backtest/scenario_parent_runner.py": "f54096d7aa07bb76998030183d93f2edfa59535d2af1c2d8f858e79f2f0ca846",
+    "tests/test_execution_cost_check.py": "059f3ee457c35cc540c628c3ee2c039a0271f9a3e4b47481eecd1fa1e0fbbbc9",
+    "tests/test_rehearsal_runner.py": "4d8f88eb78aff2d242cd112cc90976e612a39264da03f32b87b33c77ca1033b1",
+    "tests/test_scenario_parent_runner.py": "ffe701f9ca493e332fec5d16d49dbd4e6120ac1c32f5b6195ecf8757da4c1d7e",
+    "docs/multi-etf/cost-config-binding-2026-11-27-v1.md": "a62a0285182481dd215d8bcdb5be8db66cd101d9a421468734f2068eb81f1b18"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 5,
+    "full_passed": 1040,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v55.json",
+  "partial_scope": "D2.3 synthetic cost audit values bound to config and checker code pinned in scenario path; market evidence remains unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v11.json"
+}

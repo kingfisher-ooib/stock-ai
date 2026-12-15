@@ -1,0 +1,129 @@
+{
+  "role": "partial_pdf_field_audit_not_market_qualification",
+  "reports": [
+    {
+      "schema_version": "stock-ai-maxis-pdf-check-1",
+      "manifest_sha256": "ee613c17029d4014e8080d3c13e1e508f9fe5839054e62f0622281d6fba59b75",
+      "source_sha256": "27223cea4a5cd0592eb28f1c81c2a9ac555df6fcd3644e9b9273c403d462830c",
+      "item_id": "1346-final-202401",
+      "page": 1,
+      "extracted": {
+        "symbol": "1346",
+        "quoted_units": "1",
+        "quoted_amount": "282",
+        "document_date": "2024-01-16",
+        "scheduled_payment_date": "2024-02-22",
+        "record_date": null,
+        "ex_date": null,
+        "cash_available_at": null,
+        "available_at": null
+      },
+      "field_match": true,
+      "reason_code": "declared_fields_match_pdf",
+      "semantic_scope": "final_amount_and_scheduled_payment_only",
+      "publication_time_certification": false,
+      "status": "BLOCKED",
+      "qualified_for_real_data": false,
+      "pnl_runs": 0,
+      "base_preflight": {
+        "schema_version": "stock-ai-market-preflight-report-1",
+        "manifest_sha256": "ee613c17029d4014e8080d3c13e1e508f9fe5839054e62f0622281d6fba59b75",
+        "as_of": "2026-11-24T12:31:20.142207+00:00",
+        "sources_count": 2,
+        "items_count": 2,
+        "findings": [
+          {
+            "scope": "1346-final-202401",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "1346-final-202601",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "1346-final-202401",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "1346-final-202601",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "release",
+            "status": "BLOCKED",
+            "reason_code": "real_market_execution_contract_not_implemented"
+          }
+        ],
+        "status": "BLOCKED",
+        "qualified_for_real_data": false,
+        "pnl_runs": 0
+      }
+    },
+    {
+      "schema_version": "stock-ai-maxis-pdf-check-1",
+      "manifest_sha256": "ee613c17029d4014e8080d3c13e1e508f9fe5839054e62f0622281d6fba59b75",
+      "source_sha256": "7c8b517ba5a2b4b62abb389316c4351b8b340c430cd69a677054c1d3f5bd96a2",
+      "item_id": "1346-final-202601",
+      "page": 1,
+      "extracted": {
+        "symbol": "1346",
+        "quoted_units": "1",
+        "quoted_amount": "368",
+        "document_date": "2026-01-16",
+        "scheduled_payment_date": "2026-02-24",
+        "record_date": null,
+        "ex_date": null,
+        "cash_available_at": null,
+        "available_at": null
+      },
+      "field_match": true,
+      "reason_code": "declared_fields_match_pdf",
+      "semantic_scope": "final_amount_and_scheduled_payment_only",
+      "publication_time_certification": false,
+      "status": "BLOCKED",
+      "qualified_for_real_data": false,
+      "pnl_runs": 0,
+      "base_preflight": {
+        "schema_version": "stock-ai-market-preflight-report-1",
+        "manifest_sha256": "ee613c17029d4014e8080d3c13e1e508f9fe5839054e62f0622281d6fba59b75",
+        "as_of": "2026-11-24T12:31:20.142207+00:00",
+        "sources_count": 2,
+        "items_count": 2,
+        "findings": [
+          {
+            "scope": "1346-final-202401",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "1346-final-202601",
+            "status": "BLOCKED",
+            "reason_code": "historical_availability_unconfirmed"
+          },
+          {
+            "scope": "1346-final-202401",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "1346-final-202601",
+            "status": "BLOCKED",
+            "reason_code": "market_semantics_and_effective_interval_not_audited"
+          },
+          {
+            "scope": "release",
+            "status": "BLOCKED",
+            "reason_code": "real_market_execution_contract_not_implemented"
+          }
+        ],
+        "status": "BLOCKED",
+        "qualified_for_real_data": false,
+        "pnl_runs": 0
+      }
+    }
+  ]
+}

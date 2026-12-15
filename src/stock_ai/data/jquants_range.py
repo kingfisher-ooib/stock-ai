@@ -110,3 +110,69 @@ def audit_jquants_range(directory, *, manifest_sha256, sessions, as_of):
                 unresolved=['independent price checks', 'no-trade reason and trading halts',
                             'corporate actions and lot history', 'distributions and costs',
                             'historical publication timestamps'])
+
+
+def audit_range_decision_availability(directory, *, manifest_sha256, sessions, as_of):
+    """Classify raw observations at the fixed 16:00 JST decision cutoff.
+
+    Observation time is evidence of availability only after that time, not proof
+    of the provider's historical publication time. This diagnostic never grants
+    permission to calculate returns, and never returns historical prices.
+    """
+    source = audit_jquants_range(directory, manifest_sha256=manifest_sha256,
+                                sessions=sessions, as_of=as_of)
+    boundary = timestamp(as_of)
+    start, end = source['period']
+    days = [day for day in sessions if start <= day <= end]
+    records = {(row['symbol'], row['date']): row for row in source['rows']}
+    inventory = []
+    for symbol in CANDIDATES:
+        entries = []
+        for day in days:
+            cutoff = datetime.combine(date.fromisoformat(day), time(7), timezone.utc)
+            row = records.get((symbol, day))
+            if cutoff > boundary:
+                status = 'decision_after_audit_as_of'
+            elif row is None:
+                status = 'missing_source_record'
+            elif timestamp(row['observed_at']) > cutoff:
+                status = 'not_observed_by_decision'
+            elif row['status'] == 'provider_reported_no_trade':
+                status = 'provider_no_trade_unverified'
+            else:
+                status = 'observed_raw_not_independently_verified'
+            entries.append(dict(date=day, decision_at=cutoff.isoformat(), status=status))
+        inventory.append(dict(symbol=symbol, sessions=entries, status='BLOCKED',
+                              qualified_for_real_data=False))
+    return dict(role='decision_time_raw_inventory_not_market_authorization',
+                as_of=boundary.isoformat(), manifest_sha256=manifest_sha256,
+                inventory=inventory, qualified_for_real_data=False, pnl_runs=0,
+                limitations=['Observation time is not historical publication time',
+                             'Calendar provenance and independent price checks remain required'])
+
+
+def decision_availability_diagnostics(audit):
+    """Convert this inventory into blocked preflight findings for all candidates."""
+    if (not isinstance(audit, dict)
+            or audit.get('role') != 'decision_time_raw_inventory_not_market_authorization'
+            or audit.get('qualified_for_real_data') is not False or audit.get('pnl_runs') != 0):
+        raise ValueError('blocked decision availability audit required')
+    items = audit.get('inventory')
+    if not isinstance(items, list) or [r.get('symbol') for r in items] != list(CANDIDATES):
+        raise ValueError('ordered candidate inventory required')
+    findings = []
+    for item in items:
+        if item.get('status') != 'BLOCKED' or item.get('qualified_for_real_data') is not False:
+            raise ValueError('blocked candidate inventory required')
+        entries = item.get('sessions')
+        allowed = {'decision_after_audit_as_of', 'missing_source_record',
+                   'not_observed_by_decision', 'provider_no_trade_unverified',
+                   'observed_raw_not_independently_verified'}
+        if (not isinstance(entries, list) or not entries
+                or any(not isinstance(entry, dict) or entry.get('status') not in allowed for entry in entries)):
+            raise ValueError('session diagnostics required')
+        reasons = sorted({entry['status'] for entry in entries})
+        reasons.append('historical_publication_and_independent_verification_unconfirmed')
+        findings.append(dict(symbol=item['symbol'], category='point_in_time', status='BLOCKED',
+                             reason_code=';'.join(reasons)))
+    return findings

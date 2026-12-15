@@ -90,6 +90,8 @@ def run_swing(data, *, strategy, start, end, config=None, priority=None):
     if not data.get('synthetic') and execution_model_reasons(strategy):
         raise ValueError('legacy swing execution is synthetic-only: '
                          + ', '.join(execution_model_reasons(strategy)))
+    if not data.get('synthetic'):
+        raise ValueError('market preflight is blocked; legacy baseline execution is not authorized')
     cash = cfg.initial_cash
     positions, pending, exits, receivables = {}, {}, set(), []
     trades, curve, rejections, fills = [], [], [], []
@@ -234,7 +236,7 @@ def summarize_swing(result):
         dd = max(dd,(peak-equity)/peak)
         previous = equity
     ci = None
-    if len(pnl)>=30 and len(curve)>=10:
+    if len(pnl)>=30 and len(curve)>=10 and len({t['exit_date'] for t in trades})>=2:
         grouped = [[t['net_pnl'] for t in trades if t['exit_date']==p['date']] for p in curve]
         rng, samples = Random(20261121), []
         for _ in range(1000):
@@ -245,7 +247,7 @@ def summarize_swing(result):
             values=[x for day in days[:len(curve)] for x in day]
             if values:
                 samples.append(mean(values))
-        if samples:
+        if len(samples)==1000:
             samples.sort()
             ci=[samples[int(.025*(len(samples)-1))],samples[int(.975*(len(samples)-1))]]
     net=curve[-1]['equity']-initial

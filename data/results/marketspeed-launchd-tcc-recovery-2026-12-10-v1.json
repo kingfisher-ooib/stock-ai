@@ -1,0 +1,37 @@
+{
+  "schema": "stock-ai-marketspeed-launchd-tcc-recovery-1",
+  "completed_at_jst": "2026-12-10T18:10:19+09:00",
+  "failed_scheduled_run": {
+    "manifest": "data/raw/marketspeed-forward-scheduled-20261210T152509+0900-v1/manifest.json",
+    "manifest_sha256": "9a8d2c75945ce72d61b11ccc4c410f025b64fc10755917fa13d48488d918bfca",
+    "status": "CAPTURE_STOPPED",
+    "reason": "JXA probe timed out before the TCC attribution repair"
+  },
+  "repair": {
+    "helper_kind": "native_mach_o_arm64",
+    "helper_bundle_version": "4",
+    "helper_sha256": "bc04284f0d3a59aefe472606501597807e95aa15aed065f52bef87139f078c5e",
+    "installed_plist_sha256": "55f38492af1f2bc5606d3f34d273997f81eccac81989f8f0a2234bb9f755a77e",
+    "runner_sha256": "a852b44f445a9c5bf2548ef4c24562a04dfa4750dbbbe833da68b74cecb2a151",
+    "apple_events_usage_declared": true,
+    "system_events_automation_enabled": true,
+    "launchservices_invocation": true
+  },
+  "verification": {
+    "direct_app_probe": "READY_LOGGED_IN",
+    "launchd_probe": "READY_LOGGED_IN",
+    "launchd_probe_runs": 1,
+    "launchd_probe_exit_code": 0,
+    "time_series_controls": true,
+    "order_controls_touched": 0,
+    "production_launchd_registered": true,
+    "production_launchd_runs_after_rebootstrap": 0,
+    "next_schedule_jst": "2026-12-11T15:25:00+09:00"
+  },
+  "orders_sent": 0,
+  "demo_orders_sent": 0,
+  "fund_transfers": 0,
+  "pnl_runs": 0,
+  "qualified_for_real_data": false,
+  "note": "The repair validates the launchd UI probe path. It does not retroactively qualify the failed December 10 observation or prove that the same-day daily row will be available before the fixed cutoff."
+}

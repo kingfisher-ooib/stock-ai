@@ -4,8 +4,8 @@ from datetime import date, timedelta
 import pytest
 
 from stock_ai.backtest.paper_forward import (
-    advance_forward_batch,
-    advance_forward_state,
+    advance_forward_batch as raw_advance_forward_batch,
+    advance_forward_state as raw_advance_forward_state,
     append_checkpoint,
     append_checkpoints,
     hash_record,
@@ -14,6 +14,14 @@ from stock_ai.backtest.paper_forward import (
     verify_journal,
     write_initial_checkpoint,
 )
+
+
+def advance_forward_state(*args):
+    return raw_advance_forward_state(*args,synthetic_rehearsal=True)
+
+
+def advance_forward_batch(*args):
+    return raw_advance_forward_batch(*args,synthetic_rehearsal=True)
 
 
 def rising_history(count=61):
@@ -202,9 +210,20 @@ def test_late_bar_is_recorded_as_retrospective_without_trade_or_equity_change():
 def test_same_day_bar_with_prior_decision_is_forward_scored():
     history, state, journal = initialized()
     updated, record = advance_forward_state(state, history, next_bar(), journal)
-    assert record["evidence_class"] == "forward"
+    assert record["evidence_class"] == "synthetic_forward"
+    assert record["synthetic_rehearsal"] is True
     assert record["settlements"]["trend"]["status"] == "traded"
     assert updated["rules"]["trend"]["equity_yen"] != 100_000.0
+
+
+def test_legacy_forward_and_batch_block_by_default_without_mutating_state():
+    history,state,journal=initialized()
+    before=deepcopy(state)
+    with pytest.raises(ValueError,match='synthetic rehearsal only'):
+        raw_advance_forward_state(state,history,next_bar(),journal)
+    with pytest.raises(ValueError,match='synthetic rehearsal only'):
+        raw_advance_forward_batch(state,history,[next_bar()],journal)
+    assert state==before
 
 
 def test_decision_created_after_open_cannot_score_same_day_bar():

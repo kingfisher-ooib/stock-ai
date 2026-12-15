@@ -1,0 +1,220 @@
+{
+  "role": "remaining_design_decisions_not_market_authorization",
+  "created_at": "2026-11-24T11:35:04.398047+00:00",
+  "input_sha256": {
+    "docs/multi-etf/remaining-design-2026-11-24-v1.md": "e12285bd78d2827ed0fe46030ee9ce964168c13f34f60e4c1eb0b61e00592028",
+    "docs/multi-etf/integration-design-2026-11-23-v1.md": "356e65655a7bdf82dee8a88c074c369700fb059b98228ec05da07a32a27d53c7",
+    "docs/multi-etf/plan-v2.md": "c73274b3a80f2a42e27385db6c7ef559d3f229eee9988d5951830b168bb073c3",
+    "config/swing.yaml": "e56eee7a7d6978f2757717bed79e908c9ef0ed1b9b4b5f05d3488e8bce7f57b4",
+    "src/stock_ai/data/swing_v3_schema.py": "bf4d59f216428c530bdc8cdf72b1637261d5180072da4ce447cdd4f98a33dc64",
+    "src/stock_ai/data/market_rules.py": "c791d8e65a07b2fe4dc9f28e2a2eb1ccfd173c9f5270bfb9bd61b2b8057a0af9",
+    "src/stock_ai/backtest/experiment_v3.py": "13de61879ac46481eb348e1e614fd0d96e3ecfca3952165ee02583a721979a4d",
+    "src/stock_ai/backtest/paper_forward.py": "5e0c75e02d428d653a20ab65a2774bd0d9942e40fd53c7382c672e892b71af77",
+    "data/results/research-readiness-2026-11-23-v11.json": "29b473fcad662abfa83be58652e3680ae364bea191cfd06ea72d547dbe8cba77",
+    "data/results/multiyear-distribution-evidence-2026-11-24-v6.json": "698b1daf84c42270631e3d46c447b95b730eaff5b28faf48cf3bebcd5991ddb2"
+  },
+  "requirements": [
+    {
+      "id": "D1.1",
+      "domain": "D1",
+      "specification": "研究用実市場証拠manifestを合成スキーマと別バージョンにする。合成入力へrealフラグを付ける変換は禁止",
+      "implementation_or_evidence_remaining": "新スキーマ・監査器",
+      "acceptance": "旧形式/余剰フィールド/重複JSONキー/不正数値を拒否",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D1.2",
+      "domain": "D1",
+      "specification": "source_id・原本path/URL・取得時刻・SHA・文書日・公開時刻の根拠を保持。レコードごとに監査箇所と単位を紐付ける",
+      "implementation_or_evidence_remaining": "原本抽出と時点監査",
+      "acceptance": "SHA一致だけで意味/PITを合格にしない。パス逸脱・抽出範囲不明・未来情報を拒否",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D1.3",
+      "domain": "D1",
+      "specification": "期間ごとに固定日足と直前60営業日を登録し、重複・欠損・取引なし・停止を区別する",
+      "implementation_or_evidence_remaining": "各銘柄270日不足、追加warmup原本登録経路",
+      "acceptance": "月次合計/NAV/調整済み系列でOHLCVを補間しない。取引なしはゼロ価格にしない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D1.4",
+      "domain": "D1",
+      "specification": "単位・分割・権利日・金額改訂・現金利用日を別イベントとし、初期状態と適用区間・口数基準・出典を照合する",
+      "implementation_or_evidence_remaining": "銘柄別履歴、PIT金額、現金証拠",
+      "acceptance": "区間重複/欠落・不明変換・口座総額と1口額の混同・予定日を現金日にする入力を拒否",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D1.5",
+      "domain": "D1",
+      "specification": "監査結果は項目別PASS/BLOCKED/OUT_OF_SCOPE、reason_code、証拠参照、assumption_idを返す。集計は全必須項目の論理積",
+      "implementation_or_evidence_remaining": "開始条件集約器",
+      "acceptance": "必須項目が1つでも未確認なら評価不可。候補の除外を成績確認前に固定。全除外は指標null・実行0を保存",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D2.1",
+      "domain": "D2",
+      "specification": "ExecutionRuleは銘柄・有効区間・市場・呼値表ID・日次上下限/根拠・停止/規制・受付条件・出典を保持",
+      "implementation_or_evidence_remaining": "個別履歴と実際の値幅、規制情報",
+      "acceptance": "現行表や当日OHLCから過去ルールを認定しない。unknownは不成立扱いにせず停止",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D2.2",
+      "domain": "D2",
+      "specification": "前日16時JSTで注文/数量/資金枠を固定。前日終値101%を有効な呼値で切下げる。翌日の規則不明・企業行動の失効を記録",
+      "implementation_or_evidence_remaining": "価格帯・日付別検査との接続",
+      "acceptance": "境界価格、単位変更、ギャップ、当日資金の二重使用を検査。下方ギャップによる過去注文取消しを禁止",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D2.3",
+      "domain": "D2",
+      "specification": "始値・終値、モデル執行価格、費用を別フィールドに持つ。費用の控除は1回。買いの費用込み執行額が指値/拘束額を超えるなら実行不能",
+      "implementation_or_evidence_remaining": "実市場用費用内訳と検査",
+      "acceptance": "条件付き仮定と実測を分ける。呼値適合の経済的費用と取引所約定値を混同しない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D2.4",
+      "domain": "D2",
+      "specification": "約定仮定にscenario_id、用途、根拠、未再現事項を必須化。日足から部分配分/全量成立を認定しない",
+      "implementation_or_evidence_remaining": "仮定の妥当性監査・実行器接続",
+      "acceptance": "約定根拠が不足する場合はBLOCKED。明示仮定を使う条件付き研究は別登録で合格基準を先に固定し、実行可能性確認済みとは表示しない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D2.5",
+      "domain": "D2",
+      "specification": "終値損切りと保有期限は翌寄付。期末決済は事前予定済みの引け条件。実行根拠が不明な決済を現金化しない",
+      "implementation_or_evidence_remaining": "寄付/引け仮定の裏付け、停止時出力",
+      "acceptance": "損失100円超を保持。停止途中の損益は診断専用で完了指標なし。売れない数量を利益にしない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D3.1",
+      "domain": "D3",
+      "specification": "5設定×5方式×3期間×6銘柄集合を450枠の固定マトリクスにする。全体+単一5、現金/保有/A/B/Cを同条件で列挙",
+      "implementation_or_evidence_remaining": "マトリクス生成器・実市場用登録",
+      "acceptance": "Pythonで重複・欠落・条件一致を照合。単純保有にも同じ資金上限。除外後の銘柄差替え禁止",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D3.2",
+      "domain": "D3",
+      "specification": "各枠にcandidate/period/profile/method、前提・除外理由、入力/設定/コードSHA、親研究IDを固定",
+      "implementation_or_evidence_remaining": "親研究レジストリ",
+      "acceptance": "登録後の変更・同条件のID替え再登録を拒否。候補不適格は結果ではなく事前除外として保存",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D3.3",
+      "domain": "D3",
+      "specification": "親研究単位で排他ロックと原子的排他保存を行い、複数の子登録を通じて予算を数える",
+      "implementation_or_evidence_remaining": "グローバル予算管理",
+      "acceptance": "同時実行・クラッシュ・同名別ディレクトリで回数を増やせない。現行experiment_v3単体の上限を全体予算保証と呼ばない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D3.4",
+      "domain": "D3",
+      "specification": "状態はPLANNED/EXCLUDED/STARTED/COMPLETED/STOPPED/FAILED。STARTEDを永続化してから評価処理。STARTED後の失敗/中断は消費済み",
+      "implementation_or_evidence_remaining": "親子台帳と障害復旧",
+      "acceptance": "EXCLUDEDはPnLなし・試行消費なし。失敗の自動再実行なし。旧無効試行は別履歴として参照し消去しない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D3.5",
+      "domain": "D3",
+      "specification": "主条件と感度結果を全保存し、会計照合・CI・件数・期間区分を報告する。合算スコアで選ばない",
+      "implementation_or_evidence_remaining": "比較報告と監査接続",
+      "acceptance": "0取引/算出不能/null理由/負結果も出す。費用後非正は不採用、未評価は未判定。既視のみで最終採用しない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D4.1",
+      "domain": "D4",
+      "specification": "複数ETF用の別run_idと版で開始する。過去1475の運用/ログへ継ぎ足さず、事前凍結した非AI条件を使う",
+      "implementation_or_evidence_remaining": "新run登録・初期化",
+      "acceptance": "登録の時刻より後の営業日から開始。旧1475実装をそのまま複数銘柄対応済みとしない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D4.2",
+      "domain": "D4",
+      "specification": "開始日は品質/執行条件の監査後に登録。取得・確定・判断・対象セッションの時刻を残す",
+      "implementation_or_evidence_remaining": "適時の無料データ経路",
+      "acceptance": "遅延取得した過去足で同日の発注を再現しない。Freeの遅延原本は過去研究用で、ライブ検証へ転用不可",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D4.3",
+      "domain": "D4",
+      "specification": "日次入力・状態・候補注文・台帳・停止理由をハッシュ鎖で追記。欠測・時刻超過・不明イベント時は停止する",
+      "implementation_or_evidence_remaining": "v3の連続snapshot契約と復旧",
+      "acceptance": "過去注文の書換え/バックフィル採点/二重入金を拒否。欠測日を後から正常稼働へ変更しない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D4.4",
+      "domain": "D4",
+      "specification": "観測営業日数、日付、コスト仮定、銘柄集合、終了後の照合待機期限を開始前に固定する",
+      "implementation_or_evidence_remaining": "具体的な開始日と観測期間の登録",
+      "acceptance": "現時点では日数未登録。利益や件数を見て延長・短縮しない。件数30未満等なら評価不足を正式記録",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    },
+    {
+      "id": "D4.5",
+      "domain": "D4",
+      "specification": "予定終了・データ不備・固定リスク条件の停止を分け、D/R・費用後成績・欠測率・注文不能数を報告",
+      "implementation_or_evidence_remaining": "終了集計・比較器",
+      "acceptance": "シミュレーション仮定と観測事実を別表示。未知の実注文配分を確定しない。利益未確認で採用しない",
+      "design_status": "specified_with_registration_time_fields",
+      "real_market_acceptance_passed": false
+    }
+  ],
+  "domains": 4,
+  "specified_items": 20,
+  "pending_registration_fields": [
+    "forward_start_session",
+    "forward_observation_sessions",
+    "forward_reconciliation_deadline",
+    "real_experiment_source_and_code_pins"
+  ],
+  "next_implementation": "M1_real_market_evidence_preflight_without_execution_release",
+  "real_market_contract_implemented": false,
+  "global_trial_budget_implemented": false,
+  "multi_etf_continuous_forward_implemented": false,
+  "real_experiment_registered": false,
+  "authorized_real_runs": 0,
+  "max_case_slots": 450,
+  "qualified_for_real_data": false,
+  "adopted_strategies": [],
+  "test_status": {
+    "full_last_passed": 618,
+    "full_last_failed": 0,
+    "rerun_this_step": false
+  }
+}

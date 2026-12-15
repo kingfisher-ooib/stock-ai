@@ -1,0 +1,132 @@
+{
+  "role": "static_price_level_diagnostic_not_trading_or_strategy_evaluation",
+  "limitations": [
+    "Fixed initial cash only; actual portfolio equity changes",
+    "Close is not a next-session fill; board lots, costs and corporate actions are not modeled",
+    "Dates use user-supplied source and are not independently certified"
+  ],
+  "results": [
+    {
+      "symbol": "1475",
+      "start": "2024-01-04",
+      "end": "2024-08-30",
+      "raw_sha256": "ec48bbba0c2a56ccfc2023fa0adb28bbc8e51ca4c6b921cc9185de69caf6c370",
+      "initial_allocation_yen": "5000.00",
+      "observations": 163,
+      "close_above_allocation": 0,
+      "close_at_or_below_allocation": 163,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1475",
+      "start": "2026-09-09",
+      "end": "2026-11-13",
+      "raw_sha256": "fa8a843ba2fbc562c1eb3b5e63b882643e3a382c33db86845b96ba1428c8b876",
+      "initial_allocation_yen": "5000.00",
+      "observations": 43,
+      "close_above_allocation": 0,
+      "close_at_or_below_allocation": 43,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1306",
+      "start": "2024-01-04",
+      "end": "2024-08-30",
+      "raw_sha256": "c9e1c62020d28cad768a89b0606588254382962892614b2468c835bf9ecd972c",
+      "initial_allocation_yen": "5000.00",
+      "observations": 163,
+      "close_above_allocation": 0,
+      "close_at_or_below_allocation": 163,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1306",
+      "start": "2026-09-09",
+      "end": "2026-11-13",
+      "raw_sha256": "3a0be977d32c8e46b9c029af2632b27d918b71f27ac63d9e177cc6290678cb90",
+      "initial_allocation_yen": "5000.00",
+      "observations": 43,
+      "close_above_allocation": 0,
+      "close_at_or_below_allocation": 43,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1321",
+      "start": "2024-01-04",
+      "end": "2024-08-30",
+      "raw_sha256": "0f4cccb749d9413ffbc5f9ebbd7cfbb227c8cdc3f6f6bef7180b775d985c80bb",
+      "initial_allocation_yen": "5000.00",
+      "observations": 163,
+      "close_above_allocation": 163,
+      "close_at_or_below_allocation": 0,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1321",
+      "start": "2026-09-09",
+      "end": "2026-11-13",
+      "raw_sha256": "23c1fe5299c096944e73d7ac04aa0d7d0202ba14abbd8848fc303ed2cf78d4a0",
+      "initial_allocation_yen": "5000.00",
+      "observations": 43,
+      "close_above_allocation": 15,
+      "close_at_or_below_allocation": 28,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1346",
+      "start": "2024-01-04",
+      "end": "2024-08-30",
+      "raw_sha256": "e7ceda979130f82cd2ef1b99fbce052fad1bcf21f2b90199bab2e86cadd918c1",
+      "initial_allocation_yen": "5000.00",
+      "observations": 163,
+      "close_above_allocation": 163,
+      "close_at_or_below_allocation": 0,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "1346",
+      "start": "2026-09-09",
+      "end": "2026-11-13",
+      "raw_sha256": "d935644cc099ee3fcfc721e94cae9de29ffa0a2a14e2fff29ca9b2ad85a3bd59",
+      "initial_allocation_yen": "5000.00",
+      "observations": 43,
+      "close_above_allocation": 43,
+      "close_at_or_below_allocation": 0,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "2558",
+      "start": "2024-01-04",
+      "end": "2024-08-30",
+      "raw_sha256": "4a07cb6cb78d63af338e075bafe2713d8e2525f911d575723712094a129f42f8",
+      "initial_allocation_yen": "5000.00",
+      "observations": 163,
+      "close_above_allocation": 163,
+      "close_at_or_below_allocation": 0,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    },
+    {
+      "symbol": "2558",
+      "start": "2026-09-09",
+      "end": "2026-11-13",
+      "raw_sha256": "c19aee618dbc6ed9d944d79fa4d942ec6e2f63bf65c6c643a76bd70d27948a07",
+      "initial_allocation_yen": "5000.00",
+      "observations": 43,
+      "close_above_allocation": 0,
+      "close_at_or_below_allocation": 43,
+      "qualified_for_real_data": false,
+      "pnl_runs": 0
+    }
+  ],
+  "qualified_for_real_data": false,
+  "pnl_runs": 0
+}

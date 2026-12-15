@@ -1,0 +1,49 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-24T13:29:48.913903+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D3.3",
+    "D3.4",
+    "D3.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 17,
+  "partially_implemented": [
+    "D1.2"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-24-v5.json": "a0adc566cc6e9ce2b8008de0281b460fc18847a84ce262e298dcd9ce36dfb39a",
+    "src/stock_ai/backtest/parent_registration.py": "1fc2544330c3bb39b855cc79a4c2619887c2e30034d4a60f4cb06c511b75bf3c",
+    "tests/test_parent_registration.py": "0d8163a8107dbf53fa946e6d02c5e006f7791b60f753074a7dec0aa5fd06141e",
+    "docs/multi-etf/parent-registration-2026-11-24-v1.md": "bd43397edab0ff95535c0a9b06f8548e0331e7c8544434c37fe4490c788a662b"
+  },
+  "completion_scope": "Evidence envelope, fixed matrix and parent registration API; no market registration or global attempt ledger",
+  "tests": {
+    "added_passed": 19,
+    "full_passed": 734,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-24-v5.json",
+  "partial_scope": "D1.2 JSON, narrow PDF and static HTML matching; semantic/PIT and spreadsheet integration pending"
+}

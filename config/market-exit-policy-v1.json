@@ -1,0 +1,15 @@
+{
+  "schema": "stock-ai-market-exit-policy-1",
+  "policy_id": "multi_etf_unresolved_exit_stop_v1",
+  "registered_at": "2026-12-02T00:00:00+09:00",
+  "outcome_source": "explicit_execution_report_only",
+  "infer_outcome_from_ohlcv": false,
+  "not_filled": "retain_position_and_cash_halt_without_metrics",
+  "trading_unavailable": "retain_position_and_cash_halt_without_metrics",
+  "allocation_unknown": "retain_position_and_cash_halt_without_metrics",
+  "partial_fill": "retain_pre_event_state_halt_without_metrics",
+  "terminal_unresolved": "incomplete_not_cash_and_not_profit",
+  "replan": "next_observed_close_with_new_instruction_id_only",
+  "actual_execution_verified": false,
+  "qualified_for_real_data": false
+}

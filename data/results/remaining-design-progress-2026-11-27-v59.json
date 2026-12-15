@@ -1,0 +1,64 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-27T13:35:50.589432+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-27-v58.json": "86d5497e7b4a06ede8d7994f93a4d450a95f6a7819d0b47e1c589ecc3cf9c32b",
+    "data/results/progress-separated-2026-11-27-v14.json": "53f9c00d11815c332da6545b60267c590db3786918850880df72aa9b14c08de1",
+    "src/stock_ai/backtest/positions_v3.py": "baf52b182c3408709e5badcf46d726104064419664a1db9ca9c9ef9537079b23",
+    "tests/test_positions_v3.py": "cac5caaff3de265ef88ce9f8148f265cf0d4204d804b1eace07ab4c6d2df5a2d",
+    "docs/multi-etf/exit-instruction-integrity-2026-11-27-v1.md": "042efd0f478a828e1f816845fc660ab92eacbbc58627d1c0cd7470cb0962bf69"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 5,
+    "full_passed": 1064,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-27-v58.json",
+  "partial_scope": "D2.5 synthetic engine rejects invalid pending exits before sale; market evidence remains unresolved",
+  "separate_progress": "data/results/progress-separated-2026-11-27-v14.json"
+}

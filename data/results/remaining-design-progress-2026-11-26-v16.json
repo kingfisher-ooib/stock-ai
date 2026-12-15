@@ -1,0 +1,53 @@
+{
+  "role": "twenty_item_implementation_progress_not_market_certification",
+  "recorded_at": "2026-11-25T22:31:06.592664+00:00",
+  "total": 20,
+  "completed": [
+    "D1.1",
+    "D3.1",
+    "D3.2",
+    "D3.3",
+    "D3.4",
+    "D3.5"
+  ],
+  "remaining": [
+    "D1.2",
+    "D1.3",
+    "D1.4",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3",
+    "D2.4",
+    "D2.5",
+    "D4.1",
+    "D4.2",
+    "D4.3",
+    "D4.4",
+    "D4.5"
+  ],
+  "remaining_count": 14,
+  "partially_implemented": [
+    "D1.2",
+    "D1.5",
+    "D2.1",
+    "D2.2",
+    "D2.3"
+  ],
+  "input_sha256": {
+    "data/results/remaining-design-progress-2026-11-26-v15.json": "f74a53cdfc95df7ecfd5a5ab9c0a32bd4f9e10b31e7a5f9d0261925d52e83e98",
+    "src/stock_ai/backtest/swing_v4_gated.py": "b81fae4cd1c18c370d16fff88edd84977f9244aef6815265d5b90f14ef284ffa",
+    "tests/test_swing_v4_gated.py": "6dff86ae3c96749ea556238e22458b7e4dd71a1e31942be70b0119b66807e350",
+    "docs/multi-etf/swing-v4-order-gate-2026-11-26-v1.md": "fa224224b32051d08a717bb452aa9aa7a96f4e43af2cd6b65d5a6d30681eb883"
+  },
+  "completion_scope": "D3.5 synthetic comparison reporting only; real-market release and unobserved data remain blocked",
+  "tests": {
+    "added_since_prior": 11,
+    "full_passed": 845,
+    "full_failed": 0
+  },
+  "qualified_for_real_data": false,
+  "pnl_runs": 0,
+  "supersedes": "data/results/remaining-design-progress-2026-11-26-v15.json",
+  "partial_scope": "D2.2 v4 synthetic buy-order mandatory gate; registered runner, exits and market evidence pending"
+}
