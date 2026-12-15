@@ -1,0 +1,79 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "model": "ollama/qwen3-coder:30b",
+  "share": "disabled",
+  "plugins": [
+    "superpowers@git+https://github.com/obra/superpowers.git#522986dabe61efd8bee711a6ffe30df679cf6195"
+  ],
+  "experimental": {
+    "todo": true
+  },
+  "policies": [
+    { "action": "provider.use", "resource": "*", "effect": "deny" },
+    { "action": "provider.use", "resource": "ollama", "effect": "allow" }
+  ],
+  "permissions": [
+    { "action": "external_directory", "resource": "*", "effect": "deny" },
+    { "action": "webfetch", "resource": "*", "effect": "deny" },
+    { "action": "websearch", "resource": "*", "effect": "deny" },
+    { "action": "edit", "resource": "*", "effect": "allow" },
+    { "action": "edit", "resource": "data/raw/**", "effect": "deny" },
+    { "action": "edit", "resource": "data/automation/**", "effect": "deny" },
+    { "action": "read", "resource": ".env", "effect": "deny" },
+    { "action": "read", "resource": ".env.*", "effect": "deny" },
+    { "action": "shell", "resource": "*", "effect": "ask" },
+    { "action": "shell", "resource": "pwd", "effect": "allow" },
+    { "action": "shell", "resource": "ls *", "effect": "allow" },
+    { "action": "shell", "resource": "find *", "effect": "allow" },
+    { "action": "shell", "resource": "rg *", "effect": "allow" },
+    { "action": "shell", "resource": "sed *", "effect": "allow" },
+    { "action": "shell", "resource": "head *", "effect": "allow" },
+    { "action": "shell", "resource": "tail *", "effect": "allow" },
+    { "action": "shell", "resource": "wc *", "effect": "allow" },
+    { "action": "shell", "resource": "git status *", "effect": "allow" },
+    { "action": "shell", "resource": "git diff *", "effect": "allow" },
+    { "action": "shell", "resource": "git log *", "effect": "allow" },
+    { "action": "shell", "resource": "git branch *", "effect": "allow" },
+    { "action": "shell", "resource": "python -m pytest *", "effect": "allow" },
+    { "action": "shell", "resource": "python3 -m pytest *", "effect": "allow" },
+    { "action": "shell", "resource": ".venv/bin/python -m pytest *", "effect": "allow" },
+    { "action": "shell", "resource": "git commit *", "effect": "deny" },
+    { "action": "shell", "resource": "git push *", "effect": "deny" },
+    { "action": "shell", "resource": "git reset *", "effect": "deny" },
+    { "action": "shell", "resource": "git clean *", "effect": "deny" },
+    { "action": "shell", "resource": "rm *", "effect": "deny" },
+    { "action": "shell", "resource": "curl *", "effect": "deny" },
+    { "action": "shell", "resource": "wget *", "effect": "deny" },
+    { "action": "shell", "resource": "osascript *", "effect": "deny" },
+    { "action": "shell", "resource": "open *", "effect": "deny" },
+    { "action": "shell", "resource": "launchctl *", "effect": "deny" }
+  ],
+  "agents": {
+    "build": {
+      "model": "ollama/qwen3-coder:30b",
+      "steps": 30,
+      "system": "Follow AGENTS.md. Work only on local historical research and virtual trading. Never place real or demo orders, move funds, call paid APIs, invent market data, modify originals, or touch the FX project. Use Superpowers planning and TDD. Python and deterministic tests decide numerical correctness; your prose is never evidence of correctness. Do not commit or push."
+    },
+    "plan": {
+      "model": "ollama/qwen3-coder:30b",
+      "steps": 20
+    },
+    "general": {
+      "model": "ollama/qwen3-coder:30b",
+      "steps": 20
+    },
+    "explore": {
+      "model": "ollama/qwen3-coder:30b",
+      "steps": 12
+    }
+  },
+  "watcher": {
+    "ignore": [
+      ".git/**",
+      ".venv/**",
+      "data/raw/**",
+      "data/automation/**",
+      "data/results/**"
+    ]
+  }
+}
