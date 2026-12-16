@@ -464,14 +464,17 @@ realized_modeled_pnl = net_exit_cash - entry_cash + certified_distributions
 
 Webサーバーは `127.0.0.1:8766` のみにbindし、サービスIDを `stock-pj-after-close-paper` とする。v1 APIはGETだけとする。
 
+読取実装は `SYNTHETIC_REHEARSAL` 専用である。`/api/summary` は台帳を再生して一致した追記専用checkpointだけを表示し、checkpointがない・破損している・台帳より古い場合はイベントや損益を表示せず、それぞれの停止状態を返す。ここでいう損益は常に `synthetic_modeled_pnl_only` と明示する。`/api/day`、`/api/positions`、`/api/evidence`、`/api/analysis`、`/api/audit` は、同じ検証済みcheckpointと一致する合成台帳だけを読取る。市場モード、注文、設定変更、原本の書込みを行うendpointは公開しない。
+
 | Method | Path | 内容 |
 |---|---|---|
 | GET | `/api/health` | service ID、状態、禁止操作カウンタ0 |
-| GET | `/api/summary?mode=...` | 最新の検証済みdashboard view |
-| GET | `/api/day/<date>?mode=...` | 日次タイムライン |
-| GET | `/api/positions?mode=...` | モデル建玉とpending状態 |
-| GET | `/api/analysis?mode=...` | 固定分類と件数不足表示 |
-| GET | `/api/evidence/<event-id>` | 秘密情報を除くevent表示 |
+| GET | `/api/summary` | 最新の検証済みdashboard view |
+| GET | `/api/day/<date>` | ISO日付で絞った日次タイムライン |
+| GET | `/api/positions` | モデル建玉、pending、未決済売却代金 |
+| GET | `/api/analysis` | 固定分類と件数不足表示 |
+| GET | `/api/audit` | hash chain、FSM、checkpointの監査結果 |
+| GET | `/api/evidence/<event-id>` | allowlist検査済みevent IDの合成event表示 |
 
 POST、PUT、PATCH、DELETEは405を返す。CSPは`default-src 'self'`、`connect-src 'self'`、`frame-ancestors 'none'`とする。JSONとHTMLは`Cache-Control: no-store`。event IDと日付はallowlistで検査し、パストラバーサルを拒否する。
 
