@@ -45,6 +45,7 @@ def main() -> int:
     print("market_data_used: false")
     print(f"audit_status: {audit.status}")
     print(f"replay_sha256: {audit.replay_sha256}")
+    print(f"semantic_outcome_sha256: {result.require_expected_semantic_outcome()}")
     return 0
 
 

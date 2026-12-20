@@ -27,6 +27,7 @@ from .selection import ConfirmedBar, SymbolHistory
 
 
 SYNTHETIC_FIXTURE_ID = "built-in-after-close-rehearsal-v1"
+EXPECTED_SYNTHETIC_OUTCOME_SHA256 = "306af191681b5fb2b1cb0c063be2c0c3fc281425bd8824c3eb9cdf1afb7d5700"
 
 
 @dataclass(frozen=True)
@@ -38,6 +39,32 @@ class SyntheticRehearsalResult:
     lifecycle_events: tuple[EventEnvelope, ...]
     checkpoint_path: Path
     checkpoint: DashboardCheckpoint
+
+    @property
+    def semantic_outcome_sha256(self) -> str:
+        """Date-independent fingerprint of the fixed fixture's business result."""
+        selected = [
+            {"symbol": item.symbol, "signals": list(item.signals),
+             "prior20_volume_ratio": None if item.prior20_volume_ratio is None else str(item.prior20_volume_ratio),
+             "turnover_yen": None if item.turnover_yen is None else str(item.turnover_yen)}
+            for item in self.plan.selection if item.eligible
+        ]
+        lifecycle = [
+            {"event_type": event.event_type, "payload": {
+                key: event.payload[key] for key in (
+                    "symbol", "quantity", "reference_open_yen", "modeled_effective_price_yen",
+                    "entry_cash_yen", "net_exit_cash_yen", "synthetic_modeled_pnl_yen",
+                ) if key in event.payload
+            }}
+            for event in self.lifecycle_events
+        ]
+        return sha256_hex(canonical_json_bytes({"fixture_sha256": self.fixture_sha256, "selected": selected, "lifecycle": lifecycle}))
+
+    def require_expected_semantic_outcome(self) -> str:
+        actual = self.semantic_outcome_sha256
+        if actual != EXPECTED_SYNTHETIC_OUTCOME_SHA256:
+            raise ValueError("fixed synthetic fixture semantic outcome changed")
+        return actual
 
 
 def _bars(*, selected: bool) -> tuple[ConfirmedBar, ...]:

@@ -5,6 +5,9 @@ import WebKit
 private let repository = URL(fileURLWithPath: "/Users/yuki/dev/stock-pj", isDirectory: true)
 private let dashboardURL = URL(string: "http://127.0.0.1:8766/")!
 private let healthURL = URL(string: "http://127.0.0.1:8766/api/health")!
+// This is a read-only, fail-closed diagnostic input.  It cannot enable market
+// observation: the Python side rejects any preflight with an authorized run.
+private let marketPreflight = "data/results/market-research-preflight-2026-12-02-v2.json"
 
 private struct Health: Decodable {
     let service: String
@@ -72,7 +75,7 @@ final class AfterClosePaperAppDelegate: NSObject, NSApplicationDelegate, WKNavig
     private func createStartingWindow() {
         window = NSWindow(contentRect: NSRect(x: 0, y: 0, width: 1040, height: 760),
             styleMask: [.titled, .closable, .miniaturizable, .resizable], backing: .buffered, defer: false)
-        window.title = "After-close Paper Ledger"; window.collectionBehavior = [.moveToActiveSpace]; window.center()
+        window.title = "After-close Paper Ledger（引け後仮想台帳）"; window.collectionBehavior = [.moveToActiveSpace]; window.center()
         statusLabel = NSTextField(labelWithString: "ローカル研究ダッシュボードを安全確認しています…")
         statusLabel.alignment = .center; statusLabel.font = .systemFont(ofSize: 17, weight: .medium)
         statusLabel.frame = NSRect(x: 30, y: 350, width: 980, height: 40)
@@ -106,7 +109,11 @@ final class AfterClosePaperAppDelegate: NSObject, NSApplicationDelegate, WKNavig
         if !FileManager.default.fileExists(atPath: log.path) { FileManager.default.createFile(atPath: log.path, contents: nil, attributes: [.posixPermissions: 0o600]) }
         let handle = try FileHandle(forWritingTo: log); try handle.seekToEnd(); logHandle = handle
         let process = Process(); process.executableURL = python
-        process.arguments = [runner.path, "--no-browser", "--port", "8766", "--parent-pid", String(ProcessInfo.processInfo.processIdentifier)]
+        process.arguments = [
+            runner.path, "--no-browser", "--port", "8766", "--parent-pid",
+            String(ProcessInfo.processInfo.processIdentifier), "--market-preflight",
+            repository.appendingPathComponent(marketPreflight).path,
+        ]
         process.currentDirectoryURL = repository; process.standardOutput = handle; process.standardError = handle
         try process.run(); ownedProcess = process
         for _ in 0..<50 {

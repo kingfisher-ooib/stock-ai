@@ -78,6 +78,25 @@
         { "action": "glob", "resource": "*", "effect": "allow" },
         { "action": "grep", "resource": "*", "effect": "allow" }
       ]
+    },
+    "paper_loop_implementer": {
+      "description": "Implements one bounded after-close paper-loop slice with focused tests.",
+      "mode": "all",
+      "model": "ollama/qwen3-coder:30b",
+      "steps": 20,
+      "system": "Implement exactly one explicitly scoped paper-loop task using TDD. Preserve existing behavior and all files outside the permitted paper-loop source and test paths. Use only the permitted Superpowers workflow skills when required; do not launch subagents, use execute/code-mode, access networks, create reports, commit, or push. Run only the focused pytest command explicitly requested. Stop and report rather than expanding scope.",
+      "permissions": [
+        { "action": "*", "resource": "*", "effect": "deny" },
+        { "action": "read", "resource": "*", "effect": "allow" },
+        { "action": "glob", "resource": "*", "effect": "allow" },
+        { "action": "grep", "resource": "*", "effect": "allow" },
+        { "action": "skill", "resource": "brainstorming", "effect": "allow" },
+        { "action": "skill", "resource": "test-driven-development", "effect": "allow" },
+        { "action": "skill", "resource": "verification-before-completion", "effect": "allow" },
+        { "action": "edit", "resource": "src/stock_ai/paper_loop/**", "effect": "allow" },
+        { "action": "edit", "resource": "tests/paper_loop/**", "effect": "allow" },
+        { "action": "shell", "resource": ".venv/bin/python -m pytest tests/paper_loop/*", "effect": "allow" }
+      ]
     }
   },
   "watcher": {

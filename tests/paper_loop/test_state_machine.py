@@ -103,8 +103,11 @@ def test_both_resolution_targets(target: PaperState, expected: PaperState) -> No
 def test_every_terminal_state_rejects_every_event(
     state: PaperState, event: TransitionEvent
 ) -> None:
-    with pytest.raises(StateTransitionError, match="terminal state"):
-        transition(state, event)
+    if state is PaperState.CLOSED and event is TransitionEvent.ORDER_INTENT:
+        assert transition(state, event) is PaperState.PENDING_OPEN
+    else:
+        with pytest.raises(StateTransitionError, match="terminal state"):
+            transition(state, event)
 
 
 @pytest.mark.parametrize(

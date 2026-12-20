@@ -63,6 +63,7 @@ _TRANSITIONS = {
         TransitionEvent.POSITION_EVENT_BLOCKED,
     ): PaperState.POSITION_EVENT_BLOCKED,
     (PaperState.PENDING_EXIT, TransitionEvent.MODEL_CLOSED): PaperState.CLOSED,
+    (PaperState.CLOSED, TransitionEvent.ORDER_INTENT): PaperState.PENDING_OPEN,
     (PaperState.PENDING_EXIT, TransitionEvent.TRADING_HALT): PaperState.PENDING_EXIT,
     (
         PaperState.PENDING_EXIT,
@@ -83,7 +84,9 @@ def transition(
         raise StateTransitionError("event must be a TransitionEvent")
     if resolution_target is not None and not isinstance(resolution_target, PaperState):
         raise StateTransitionError("resolution_target must be a PaperState or None")
-    if current_state in _TERMINAL_STATES:
+    if current_state in _TERMINAL_STATES and not (
+        current_state is PaperState.CLOSED and event is TransitionEvent.ORDER_INTENT
+    ):
         raise StateTransitionError(f"terminal state cannot transition: {current_state.value}")
 
     if event is TransitionEvent.RESOLUTION:

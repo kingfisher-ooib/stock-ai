@@ -32,6 +32,18 @@ def append_no_trade(value):
     value.append(event, run_id="web-test")
 
 
+def write_blocked_preflight(path):
+    findings = [
+        {"assumption_id": None, "category": "calendar", "evidence_ids": [],
+         "reason_code": "diagnostic_missing", "status": "BLOCKED", "symbol": symbol}
+        for symbol in ("1475", "1306", "1321", "1346", "2558")
+    ]
+    path.write_text(json.dumps({
+        "status": "ALL_EXCLUDED", "qualified_for_real_data": False,
+        "authorized_runs": 0, "pnl_runs": 0, "diagnostic_findings": findings,
+    }))
+
+
 @pytest.fixture
 def running_server(tmp_path):
     evidence = tmp_path / "evidence"
@@ -77,11 +89,38 @@ def test_dashboard_is_loopback_only_and_market_mode_is_refused(tmp_path):
         server.server_close()
 
 
+def test_dashboard_displays_only_a_fail_closed_market_preflight_summary(tmp_path):
+    preflight = tmp_path / "preflight.json"
+    write_blocked_preflight(preflight)
+    store = DashboardStore(ledger(tmp_path / "evidence"), market_preflight=preflight)
+    summary = store.summary()
+    gate = summary["market_gate"]
+    assert gate["status"] == "BLOCKED"
+    assert gate["authorized_runs"] == gate["pnl_runs"] == 0
+    assert [item["symbol"] for item in gate["symbols"]] == ["1475", "1306", "1321", "1346", "2558"]
+    assert all(len(item["blockers"]) == 1 for item in gate["symbols"])
+    from stock_ai.app.after_close_paper_web import _render_page
+    page = _render_page(summary).decode()
+    assert "calendar（取引日カレンダー）" in page
+    assert "diagnostic_missing" in page
+    assert "ここから市場観測や注文を開始することはできません。" in page
+
+
 def test_dashboard_health_and_empty_summary_are_read_only(running_server):
     response, page = request(running_server, "GET", "/")
     assert response.status == 200
     assert response.getheader("Content-Security-Policy").startswith("default-src 'none'")
     assert b"Paper" in page and b"Ledger" in page and b"Verification trace" in page
+    assert "LOCAL（ローカル）" in page.decode()
+    assert "Verified events（検証済みイベント）" in page.decode()
+    assert "NO_VERIFIED_CHECKPOINT（検証済みチェックポイントなし）" in page.decode()
+    assert "Market gate status（市場ゲート状態）" in page.decode()
+    assert "NOT_CONFIGURED（未設定）" in page.decode()
+    assert "Acceptance record（受入記録）" in page.decode()
+    assert "NO_ACCEPTANCE_RECORD（受入記録なし）" in page.decode()
+    assert "画面を再読み込み（Reload）" in page.decode()
+    assert "画面を再起動（Restart view）" in page.decode()
+    assert "12月の5銘柄観測（訪問実験）" in page.decode()
     assert b'http-equiv="refresh" content="30"' in page
     assert b"https://" not in page and b"http://" not in page
     response, raw = request(running_server, "GET", "/api/health")
@@ -97,9 +136,34 @@ def test_dashboard_health_and_empty_summary_are_read_only(running_server):
     response, raw = request(running_server, "GET", "/api/audit")
     assert response.status == 409
     assert json.loads(raw)["error"] == "audit_unavailable"
+    response, raw = request(running_server, "GET", "/api/market-gate")
+    assert response.status == 200
+    assert json.loads(raw)["status"] == "NOT_CONFIGURED"
+    response, raw = request(running_server, "GET", "/api/acceptance")
+    assert response.status == 200
+    assert json.loads(raw)["status"] == "NO_ACCEPTANCE_RECORD"
     response, raw = request(running_server, "POST", "/api/summary")
     assert response.status == 405
     assert json.loads(raw) == {"error": "read_only"}
+
+
+def test_dashboard_renders_unverified_observations_as_sparse_charts_only():
+    from stock_ai.app.after_close_paper_web import _render_page
+    page = _render_page({
+        "status": "NO_VERIFIED_CHECKPOINT",
+        "visitor_observations": {
+            "status": "UNVERIFIED_EXPERIMENTAL", "month": "2026-12", "point_count": 2,
+            "source_runs_verified": 1, "rejected_runs_or_conflicts": 0,
+            "series": [{"symbol": "1475", "points": [
+                {"date": "2026-12-08", "close": "403.0"},
+                {"date": "2026-12-18", "close": "398.1"},
+            ]}],
+        },
+    }).decode()
+    assert "UNVERIFIED_EXPERIMENTAL（未検証の実験観測）" in page
+    assert "品質認証・市場損益評価・銘柄選定には使用しません。" in page
+    assert "補完しません" in page
+    assert "stroke-dasharray" in page
 
 
 def test_dashboard_shows_only_a_checkpoint_matching_the_current_ledger(tmp_path):
@@ -189,7 +253,8 @@ def test_analysis_api_exposes_only_fixed_exploratory_synthetic_analysis(tmp_path
         assert "台帳再生 SHA-256" in page.decode()
         assert "固定ポリシー SHA-256" in page.decode()
         assert "状態機械の再生" in page.decode()
-        assert "CLOSED" in page.decode()
+        assert "CLOSED（決済済み）" in page.decode()
+        assert "ORDER_INTENT（買付意図）" in page.decode()
         assert "未決済売却代金" in page.decode()
         assert "市場観測の開始条件" in page.decode()
         assert "日足と取引日カレンダー" in page.decode()
@@ -225,11 +290,14 @@ def test_macos_dashboard_app_is_loopback_only_and_has_no_order_or_market_adapter
     build = (root / "scripts/build_after_close_paper_app.sh").read_text()
     runner = (root / "scripts/run_after_close_paper_web.py").read_text()
     assert "http://127.0.0.1:8766/" in source
+    assert "After-close Paper Ledger（引け後仮想台帳）" in source
     assert 'service == "stock-pj-after-close-paper"' in source
     assert 'mode == "SYNTHETIC_REHEARSAL"' in source
     assert 'market_observation == "BLOCKED"' in source
     assert 'url.host == "127.0.0.1" && url.port == 8766' in source
     assert "--no-browser" in source and "--parent-pid" in source
+    assert "--market-preflight" in source
+    assert "market-research-preflight-2026-12-02-v2.json" in source
     assert "guard error == nil, let http = response as? HTTPURLResponse else { result = .closed; return }" in source
     assert "#selector(NSApplication.terminate(_:))" in source
     assert "keyEquivalent: \"q\"" in source

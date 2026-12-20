@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.yuki.stock-pj.utm-experiment</string>
+  <key>ProgramArguments</key><array>
+    <string>/usr/bin/ruby</string>
+    <string>/Volumes/My Shared Files/utm-visitor-bridge/tools/scheduled_capture.rb</string>
+  </array>
+  <key>StartCalendarInterval</key><dict><key>Hour</key><integer>16</integer><key>Minute</key><integer>30</integer></dict>
+  <key>StandardOutPath</key><string>/tmp/stock-pj-utm-experiment.out</string>
+  <key>StandardErrorPath</key><string>/tmp/stock-pj-utm-experiment.err</string>
+</dict></plist>

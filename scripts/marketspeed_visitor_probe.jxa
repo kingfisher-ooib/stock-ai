@@ -1,0 +1,158 @@
+/* Experimental visitor-only entry point; helpers are supplied by the runner. */
+function dismissNoInformationDialog(tradeDateSlash) {
+  // Do not scan the entire market window for an alert on every refresh.
+  const p = systemEvents.processes.byName('MARKETSPEED');
+  for (const w of safe(() => p.windows(), [])) {
+    if (name(w) === 'MARKETSPEED' && safe(() => w.subrole(), '') === 'AXStandardWindow') continue;
+    if (firstElement(w, e => String(value(e) || name(e)) === '該当する情報はありません。'))
+      fail('TRADE_DATE_ROW_NOT_FOUND_' + tradeDateSlash);
+  }
+}
+function run(argv) {
+  const p = systemEvents.processes.byName('MARKETSPEED');
+  if (!p.exists()) fail('MARKETSPEED_NOT_RUNNING');
+  const windows = safe(() => p.windows(), []);
+  if (!windows.length) fail('NO_ACCESSIBLE_WINDOWS');
+  // Do not enumerate the whole MARKETSPEED window for a known toolbar/login
+  // control: in the UTM guest that can exceed a minute. Search breadth-first
+  // and stop on the first match; the bounded traversal remains fail-closed.
+  const firstMatching = (root, predicate, limit = 96) => {
+    const queue = safe(() => root.uiElements(), []).map(e => ({e, depth: 0}));
+    const containers = ['AXGroup', 'AXSplitGroup', 'AXRadioGroup', 'AXSheet',
+      'AXScrollArea', 'AXPopover'];
+    let checked = 0;
+    while (queue.length && checked < limit) {
+      const current = queue.shift();
+      checked += 1;
+      if (safe(() => predicate(current.e), false)) return current.e;
+      if (current.depth >= 4 || !containers.includes(role(current.e))) continue;
+      safe(() => current.e.uiElements(), []).forEach(e =>
+        queue.push({e, depth: current.depth + 1}));
+    }
+    return null;
+  };
+  // `window.buttons()` is backed by the accessibility server's direct role
+  // query.  On the time-series screen this avoids walking the large table
+  // merely to find the persistent Login / Visitor controls in the toolbar.
+  // Keep a small bounded tree fallback for versions that do not expose a
+  // button collection on the login dialog.
+  const directButtons = w => safe(() => w.buttons(), []);
+  const namedButton = (w, title) => firstItem(directButtons(w), e =>
+    name(e) === title) || firstMatching(w, e =>
+      role(e) === 'AXButton' && name(e) === title, 24);
+  const hasLogout = w => namedButton(w, 'ログアウト');
+  for (const w of windows) {
+    if (hasLogout(w)) fail('EXISTING_LOGGED_IN_SESSION_PRESERVED');
+  }
+  // Close only known network/disconnection alerts. Never close an arbitrary
+  // dialog and never interact with authentication or order controls.
+  let recoveredNetworkDialog = false;
+  for (const alertWindow of windows) {
+    // Do not call firstElement here: on the time-series screen it traverses a
+    // large accessibility table even when no alert exists, and that can block
+    // the visitor preflight. Most builds expose the message as a direct
+    // static-text child.  The observed disconnect sheet puts it one bounded
+    // group deeper, so retain the direct query and add only a small,
+    // alert-local tree fallback (never traverse the market table).
+    const hasNetworkMessage = e =>
+      ['サーバから切断されました。', 'ネットワークエラー', '通信エラー',
+       '接続エラー', '接続できません'].some(message =>
+        String(value(e) || name(e)).includes(message));
+    const alertText = firstItem(safe(() => alertWindow.staticTexts(), []),
+      hasNetworkMessage) || firstMatching(alertWindow, hasNetworkMessage, 32);
+    if (!alertText) continue;
+    const buttons = safe(() => alertWindow.buttons(), []).filter(e =>
+      ['OK', '閉じる'].includes(name(e)));
+    if (buttons.length !== 1) fail('NETWORK_ALERT_UNEXPECTED');
+    clickElement(buttons[0], 'NETWORK_ALERT_CLOSE_FAILED');
+    recoveredNetworkDialog = true;
+  }
+  if (recoveredNetworkDialog) {
+    waitFor(() => firstItem(safe(() => p.windows(), []), candidate =>
+      namedButton(candidate, 'ビジター接続')),
+      15, 'VISITOR_RECONNECT_DIALOG_NOT_FOUND');
+  }
+  if (argv[0] === 'recover' && !recoveredNetworkDialog) fail('NO_RECOVERABLE_NETWORK_DIALOG');
+  let visitor = null;
+  for (const w of safe(() => p.windows(), [])) {
+    const button = namedButton(w, 'ビジター接続');
+    if (button && visitor) fail('VISITOR_BUTTON_AMBIGUOUS');
+    if (button) visitor = button;
+  }
+  if (visitor) clickElement(visitor, 'VISITOR_CONNECT_FAILED');
+  // Do not infer visitor status merely from absence of a logout button.
+  const w = waitFor(() => firstItem(safe(() => p.windows(), []), candidate =>
+    name(candidate) === 'MARKETSPEED' && safe(() => candidate.subrole(), '') === 'AXStandardWindow'
+    && !namedButton(candidate, 'ビジター接続')
+    && namedButton(candidate, 'ログイン')
+    && !hasLogout(candidate)),
+    8, 'VISITOR_WINDOW_NOT_FOUND');
+  const login = namedButton(w, 'ログイン');
+  if (!login || hasLogout(w)) fail('VISITOR_STATE_NOT_CONFIRMED');
+  if (argv[0] === 'recover') return JSON.stringify({status:'VISITOR_RECONNECTED',orders:0});
+  // Connection preflight must not enumerate the high-cardinality time-series
+  // panel. Its only contract is the safe visitor-state confirmation above.
+  if (argv[0] === 'probe') return JSON.stringify({status:'VISITOR_READY',orders:0});
+  const individual = firstMatching(w, e => ['AXRadioButton','AXButton'].includes(role(e)) &&
+    (description(e) === '個別銘柄' || name(e) === '個別銘柄'));
+  if (individual) clickElement(individual, 'INDIVIDUAL_TAB_FAILED');
+  let controls = safe(() => w.uiElements(), []);
+  let frontier = controls;
+  for (let depth=0; depth<4; depth++) {
+    const nested = frontier.filter(e => ['AXSplitGroup','AXRadioGroup'].includes(role(e)))
+      .flatMap(e => safe(() => e.uiElements(), []));
+    controls = controls.concat(nested);
+    frontier = nested;
+  }
+  const series = firstItem(controls, e => role(e) === 'AXRadioButton' && description(e) === '時系列');
+  clickElement(series, 'TIME_SERIES_TAB_NOT_FOUND');
+  const panel = marketElements(w);
+  if (argv.length !== 4 || argv[0] !== 'export' || !/^(1475|1306|1321|1346|2558)$/.test(argv[1]) ||
+      !/^\d{4}\/\d{2}\/\d{2}$/.test(argv[2]) || !/^visitor-[a-f0-9]+-\d{4}\.csv$/.test(argv[3]))
+    fail('INVALID_ARGUMENTS');
+  selectSymbol(w, argv[1], panel);
+  selectRawPrices(w, panel);
+  setTradeDateAndRefresh(panel, argv[2]);
+  const share = firstItem(panel, e => role(e) === 'AXButton' &&
+    (name(e) === 'シェア' || helpText(e) === 'シェア'));
+  if (share && safe(() => share.enabled(), false)) {
+    exportCsv(w, argv[3], panel);
+    return JSON.stringify({status:'VISITOR_EXPORTED',symbol:argv[1],price_basis:'原株価',frequency:'日々',orders:0});
+  }
+  // Official UI fallback: read the accessibility table; never OCR prices.
+  const tables = panel.filter(e => role(e) === 'AXTable');
+  // The current visitor build does not expose stable AXIdentifier values on
+  // its columns. Select the table by the requested date in its first cell,
+  // then preserve the already observed visible left-to-right OHLCV order.
+  const matches = tables.filter(t => {
+    const rows = safe(() => t.rows(), []);
+    // The requested range has exactly one trading date. The other panel may
+    // show the same latest date with a different price basis and many rows.
+    if (rows.length !== 1) return false;
+    const cells = safe(() => rows[0].uiElements(), []);
+    if (cells.length < 7) return false;
+    const text = firstElement(cells[0], e => role(e) === 'AXStaticText');
+    return String(name(cells[0]) || value(cells[0]) || (text ? (value(text) || name(text)) : '')) === argv[2];
+  });
+  if (matches.length !== 1) {
+    const details = tables.map(t => {
+      const rows = safe(() => t.rows(), []);
+      const cells = rows.length ? safe(() => rows[0].uiElements(), []) : [];
+      return {rows: rows.length, cells: cells.length,
+        first_name: cells.length ? String(name(cells[0])) : '',
+        first_value: cells.length ? String(value(cells[0])) : ''};
+    });
+    fail('UNIQUE_DAILY_TABLE_REQUIRED', JSON.stringify({matches: matches.length, tables: details}));
+  }
+  const table = matches[0];
+  const expected = ['columnDay','columnStartPrice','columnHighPrice','columnLowPrice',
+    'columnEndPrice','columnBeforeDayDiff','columnVolume'];
+  const rows = table.rows().map(r => r.uiElements().map(cell => {
+    const text = firstElement(cell, e => role(e) === 'AXStaticText');
+    return String(name(cell) || value(cell) || (text ? (value(text) || name(text)) : ''));
+  }));
+  if (!rows.length || rows.some(r => r.length < 7 || r[0] !== argv[2])) fail('AX_DATE_MISMATCH');
+  return JSON.stringify({status:'VISITOR_AX_CAPTURED',symbol:argv[1],columns:expected,rows:rows,
+    column_contract:'observed_ax_row_position_v1',
+    price_basis:'原株価',frequency:'日々',orders:0});
+}

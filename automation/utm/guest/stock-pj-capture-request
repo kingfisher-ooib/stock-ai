@@ -1,0 +1,38 @@
+#!/bin/zsh
+# Restricted SSH command.  Install only through install_host_control.sh.
+set -eu
+
+bridge='/Volumes/My Shared Files/utm-visitor-bridge'
+inbox="$bridge/control/inbox"
+command=${SSH_ORIGINAL_COMMAND:-}
+
+if [[ "$command" != stock-pj-capture-request\ capture\ --date\ 20[0-9][0-9]-[0-9][0-9]-[0-9][0-9] ]]; then
+  print -u2 'HOST_COMMAND_REJECTED'
+  exit 64
+fi
+
+date=${command##*--date }
+mkdir -p "$inbox"
+lock="$inbox/.request-lock"
+if ! mkdir "$lock" 2>/dev/null; then
+  print -u2 'HOST_REQUEST_LOCK_BUSY'
+  exit 75
+fi
+trap 'rmdir "$lock" 2>/dev/null || true' EXIT
+
+# A restricted key can be used repeatedly.  Do not let retries turn into
+# concurrent UI sessions for the same trading day: the guest agent consumes
+# one request at a time and a duplicate is an explicit, recoverable failure.
+if grep -r -q --include='*.json' --include='*.processing-*' \
+    "\"trade_date\":\"$date\"" "$inbox" 2>/dev/null; then
+  print -u2 'HOST_REQUEST_DUPLICATE_ACTIVE'
+  exit 73
+fi
+
+id="$(date -u +%Y%m%dT%H%M%SZ)-${RANDOM}${RANDOM}"
+request="$inbox/$id.json"
+temporary="$inbox/.$id.tmp"
+umask 077
+print -r -- "{\"schema\":\"stock-ai-utm-capture-request-1\",\"id\":\"$id\",\"trade_date\":\"$date\",\"orders\":0,\"qualified_for_real_data\":false}" > "$temporary"
+mv "$temporary" "$request"
+print -r -- "$id"

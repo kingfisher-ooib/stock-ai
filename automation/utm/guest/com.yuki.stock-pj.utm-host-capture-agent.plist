@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+  <key>Label</key><string>com.yuki.stock-pj.utm-host-capture-agent</string>
+  <key>ProgramArguments</key><array><string>/usr/bin/ruby</string><string>/Volumes/My Shared Files/utm-visitor-bridge/tools/automation/utm/guest/host_capture_request_agent.rb</string></array>
+  <key>RunAtLoad</key><true/><key>KeepAlive</key><true/>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardOutPath</key><string>/tmp/stock-pj-utm-host-capture-agent.log</string>
+  <key>StandardErrorPath</key><string>/tmp/stock-pj-utm-host-capture-agent.error.log</string>
+</dict></plist>
